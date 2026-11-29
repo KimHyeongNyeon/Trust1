@@ -3,6 +3,8 @@
 # 모든 telegram 채널은 2026-11-29 기준 t.me/s/ 웹 미리보기 접속, 최근 3일 내 게시물을 확인함
 
 telegram:
+  # --- 사용자 본인 스크랩 채널: 점수와 무관하게 매번 전부 검토 ---
+  - {handle: scrapscraptruth, name: 스크랩(사용자 스크랩),               tier: user,       topics: [전략·시황, 반도체, AI산업, 바이오]}
   # --- 리서치센터 / 전략 ---
   - {handle: HanaResearch,    name: 하나증권 리서치,                     tier: official,   topics: [전략·시황, 반도체, 바이오]}
   - {handle: KiwoomResearch,  name: 키움증권 리서치센터,                 tier: official,   topics: [전략·시황, AI산업]}
@@ -50,7 +52,10 @@ telegram:
   # 주소 미확인(앱에서 링크 필요): 너쟁이의 성실…, 국회제보팅, 버틀러 - 증권사…, 기억보단 기록을, 받밭/백블, 히스토리투자자…
   # 제외: DOC_POOL(소중한추억., 웹 미리보기 꺼짐), 단톡방(메가트랜드, 트릴리온 Chat, 큐리옥스 강성…, Supporters of…, 니체의 시간 대화: 웹 열람 불가), NBA TV(주제 무관)
 
-# 블로그 RSS. 주소를 받으면 여기에 추가 (네트워크 허용 호스트 필요)
+# 네이버 블로그
+# 1) 수집 채널들이 링크로 공유한 네이버 블로그 글은 collect.py가 자동으로 원문을 가져옴 (kind: blog_linked)
+# 2) 꾸준히 볼 블로그는 아래에 RSS로 등록. 예) {name: 블로그이름, rss: "https://rss.blog.naver.com/<블로그ID>.xml", tier: individual}
+# 필요 호스트: blog.naver.com, m.blog.naver.com, rss.blog.naver.com
 # 예) 네이버 블로그: https://rss.blog.naver.com/<블로그ID>.xml
 blogs: []
 

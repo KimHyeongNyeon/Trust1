@@ -62,7 +62,7 @@ def score(p, tier):
     s += min(len(NUM.findall(t)), 10) * 0.3   # 0~3: 구체적 수치
     if p.get("document") or any(REPORT_LINK.search(l) for l in p.get("links", [])):
         s += 1.5                       # 원문(리포트/공시) 첨부·링크
-    s += {"official": 2.0, "individual": 1.0, "aggregator": 0.0}.get(tier, 0)
+    s += {"user": 3.0, "official": 2.0, "individual": 1.0, "aggregator": 0.0}.get(tier, 0)
     if n < 80:
         s -= 2                         # 링크만 있는 단문
     if SPAM.search(t):
@@ -91,6 +91,52 @@ def fetch_rss(url, cutoff):
         posts.append({"url": link, "date": d.isoformat() if d else None, "text": f"{title}\n{body}".strip(),
                       "title": title, "links": [link], "document": None, "views": None})
     return posts
+
+
+BLOG_LINK = re.compile(r"https?://(?:m\.)?blog\.naver\.com/(?:PostView\.naver\?blogId=([A-Za-z0-9_-]+)&(?:amp;)?logNo=(\d+)|([A-Za-z0-9_-]+)/(\d+))")
+
+
+def fetch_naver_post(blog_id, log_no):
+    """네이버 블로그 글 1건의 제목·본문. 모바일 페이지를 읽는다."""
+    url = f"https://m.blog.naver.com/{blog_id}/{log_no}"
+    r = requests.get(url, headers=HEADERS, timeout=20)
+    r.raise_for_status()
+    s = BeautifulSoup(r.text, "html.parser")
+    title = s.select_one(".se-title-text, .tit_h3, title")
+    body = s.select_one(".se-main-container, #viewTypeSelector, .post_ct")
+    date = s.select_one(".blog_date, .se_publishDate, .date")
+    return {
+        "url": f"https://blog.naver.com/{blog_id}/{log_no}",
+        "title": title.get_text(" ", strip=True) if title else "",
+        "text": (title.get_text(" ", strip=True) + "\n" if title else "") + (body.get_text("\n", strip=True) if body else ""),
+        "blog_date": date.get_text(strip=True) if date else None,
+    }
+
+
+def collect_linked_blogs(posts, limit=40):
+    """텔레그램 글이 공유한 네이버 블로그 글의 원문을 가져온다. 공유한 채널 수가 많은 순."""
+    shared = {}
+    for p in posts:
+        for l in p.get("links", []) + re.findall(r"https?://\S+", p["text"]):
+            m = BLOG_LINK.search(l)
+            if not m:
+                continue
+            bid, no = (m.group(1), m.group(2)) if m.group(1) else (m.group(3), m.group(4))
+            lst = shared.setdefault((bid, no), [])
+            if p["url"] not in lst:
+                lst.append(p["url"])
+    out, err = [], None
+    for (bid, no), by in sorted(shared.items(), key=lambda kv: -len(kv[1]))[:limit]:
+        try:
+            b = fetch_naver_post(bid, no)
+        except Exception as e:  # 호스트 차단 등: 한 번 실패하면 나머지도 실패하므로 중단
+            err = {"source": "naver_blog", "error": f"{type(e).__name__}: {e}"[:300], "pending_links": len(shared)}
+            break
+        b.update(source=f"네이버 블로그 {bid}", blog_id=bid, kind="blog_linked", tier="individual",
+                 date=None, links=[b["url"]], document=None, views=None, shared_by=by)
+        out.append(b)
+        time.sleep(1)
+    return out, err, {f"{k[0]}/{k[1]}": v for k, v in shared.items()}
 
 
 def main():
@@ -127,6 +173,11 @@ def main():
             p.update(source=src["name"], kind="blog", tier=src.get("tier", "individual"))
             posts.append(p)
 
+    blog_posts, blog_err, blog_links = collect_linked_blogs(posts)
+    posts.extend(blog_posts)
+    if blog_err:
+        errors.append(blog_err)
+
     for p in posts:
         p["topics"] = tag(p["text"] + " " + (p.get("document") or ""), topic_re)
         p["score"] = score(p, p["tier"])
@@ -144,7 +195,7 @@ def main():
     posts = sorted(seen.values(), key=lambda x: (-x["score"], x.get("date") or ""))
 
     out = {"generated_at": now.astimezone(KST).isoformat(), "window_hours": hours,
-           "n_posts": len(posts), "errors": errors, "posts": posts}
+           "n_posts": len(posts), "errors": errors, "naver_blog_links": blog_links, "posts": posts}
     data = json.dumps(out, ensure_ascii=False, indent=1)
     if a.out:
         os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
