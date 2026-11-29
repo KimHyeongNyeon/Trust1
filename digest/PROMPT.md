@@ -15,7 +15,7 @@
 
 ## 1. 준비
 
-1. 저장소 `KimHyeongNyeon/Trust1`이 작업 디렉터리에 없으면 `add_repo`로 추가하고 clone합니다.
+1. 저장소 `KimHyeongNyeon/Trust1`(`/home/user/Trust1`)에서 작업합니다. 없으면 `add_repo`로 추가하고 clone합니다.
 2. 브랜치 `claude/telegram-stock-analysis-46bbc4`를 checkout하고 `git pull`합니다.
 3. 날짜는 한국시간(KST) 기준으로 씁니다. 이하 `DATE` = 오늘 날짜(YYYY-MM-DD)입니다.
 
@@ -59,6 +59,9 @@ python3 tools/collect.py --out digest/raw/DATE.json
     - 파라미터: `size≤50`, `index`, `startDate`, `endDate`(YYYY-MM-DD), `itemCodes`
   - 상세(원문 PDF `attachUrl` 포함): `https://stock.naver.com/api/stockSecurity/researches/v2/{type}/{nid}`
   - 호출은 필요한 만큼만, 1초 이상 간격으로 합니다.
+- **지수·주가 수치**는 네이버 시세 API로 대조합니다.
+  - 지수: `https://m.stock.naver.com/api/index/{KOSPI|KOSDAQ}/price?pageSize=7&page=1`
+  - 종목: `https://m.stock.naver.com/api/stock/{종목코드}/price?pageSize=6&page=1`
 - **같은 사실이 여러 채널에 있으면** 서로 대조해 ✅로 표시합니다.
 - **출처끼리 수치나 평가가 다르면** ⚠️로 표시하고, 차이를 그대로 적습니다. 기준(연결·별도, 시점 등)이 달라서 생긴 차이라면 그 이유도 설명합니다.
 - **단일 출처뿐이면** ⚠️ 단일 출처로 표시합니다.
@@ -98,8 +101,9 @@ python3 tools/collect.py --out digest/raw/DATE.json
 1. `digest/DATE.md`와 `digest/raw/DATE.json`을 커밋하고, `claude/telegram-stock-analysis-46bbc4` 브랜치에 푸시합니다.
    - 네트워크 오류는 최대 4번 재시도합니다.
    - 원격에 새 커밋이 있으면 merge한 뒤 다시 푸시합니다.
-2. 마지막 메시지에는 다음을 씁니다.
+2. 정리본 파일(`digest/DATE.md`)을 SendUserFile로 사용자에게 보냅니다(status: proactive).
+3. 마지막 메시지에는 다음을 씁니다.
    - 핵심 3줄
    - 관심 종목 소식 유무
    - 정리본 파일 경로
-3. 수집 채널 목록(`digest/sources.yaml`)은 바꾸지 않습니다. 바꿀 만한 후보는 '수집 메모'에 제안으로만 적습니다.
+4. 수집 채널 목록(`digest/sources.yaml`)은 바꾸지 않습니다. 바꿀 만한 후보는 '수집 메모'에 제안으로만 적습니다.

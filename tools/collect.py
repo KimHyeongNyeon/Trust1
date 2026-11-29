@@ -43,6 +43,9 @@ def compile_topics(topics):
             esc = re.escape(k)
             # ASCII keywords need word boundaries ("AI" must not match "SAID")
             parts.append(rf"(?<![A-Za-z]){esc}(?![A-Za-z])" if re.fullmatch(r"[A-Za-z0-9&/ .-]+", k) else esc)
+        # 흔한 오탐 제외 (예: '바이오디젤'·'바이오매스'는 바이오 업종이 아님)
+        if name == "바이오":
+            parts = [f"(?:{x})(?!디젤|매스|연료|에탄올|플라스틱)" for x in parts]
         out[name] = re.compile("|".join(parts))
     return out
 
