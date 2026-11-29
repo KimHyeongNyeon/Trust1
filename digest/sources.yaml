@@ -29,6 +29,27 @@ telegram:
   - {handle: companyreport,   name: "[주식] 증권사 리포트",              tier: aggregator, topics: [전략·시황]}
   - {handle: corevalue,       name: 가치투자클럽,                        tier: aggregator, topics: [전략·시황]}
 
+  # --- 사용자 구독 채널 (2026-11-29 스크린샷 기준, 다른 채널의 전달 원출처 링크로 주소를 찾고 제목·활동을 확인함) ---
+  - {handle: ITforYouFromHana,       name: "하나 IT 김록호·김현수·김민경", tier: official,   topics: [반도체, 기판, AI산업]}
+  - {handle: energy_youn,            name: 하나증권 에너지화학 윤재성,     tier: official,   topics: [전략·시황]}
+  - {handle: ym_research,            name: YM리서치,                       tier: individual, topics: [반도체, AI산업]}
+  - {handle: aiinnovationstudio,     name: AI_Innovation_Studio,           tier: individual, topics: [AI산업]}
+  - {handle: slowstockT,             name: 주식과 부동산,                  tier: individual, topics: [전략·시황, 반도체]}
+  - {handle: free_life59,            name: 프리라이프,                     tier: individual, topics: [반도체, AI산업]}
+  - {handle: idea_memo,              name: 메모장,                         tier: individual, topics: [반도체, AI산업]}
+  - {handle: kimcharger,             name: 김찰저의 관심과 생각 저장소,    tier: individual, topics: [반도체, AI산업]}
+  - {handle: Ten_level,              name: 텐렙,                           tier: individual, topics: [반도체, 기판]}
+  - {handle: stocktrip,              name: Stock Trip,                     tier: individual, topics: [전략·시황]}
+  - {handle: silvermansachs_routine, name: 실버만삭스의 루틴,              tier: individual, topics: [전략·시황]}
+  - {handle: scdzito,                name: 니체의 시간,                    tier: individual, topics: [전략·시황]}
+  - {handle: bbong_tta,              name: 돼지바,                         tier: individual, topics: [전략·시황]}
+  - {handle: jump0000,               name: 점프,                           tier: individual, topics: [전략·시황]}
+  - {handle: cpshelter,              name: "반붐온? 방붐온?",              tier: individual, topics: [전략·시황]}
+  - {handle: koreajjirasi,           name: 지옥에서 돌아온 받/돌았슈,      tier: individual, topics: [전략·시황]}
+  - {handle: hankyung_fin,           name: 한국경제,                       tier: aggregator, topics: [전략·시황]}
+  # 주소 미확인(앱에서 링크 필요): 너쟁이의 성실…, 국회제보팅, 버틀러 - 증권사…, 기억보단 기록을, 받밭/백블, 히스토리투자자…
+  # 제외: DOC_POOL(소중한추억., 웹 미리보기 꺼짐), 단톡방(메가트랜드, 트릴리온 Chat, 큐리옥스 강성…, Supporters of…, 니체의 시간 대화: 웹 열람 불가), NBA TV(주제 무관)
+
 # 블로그 RSS. 주소를 받으면 여기에 추가 (네트워크 허용 호스트 필요)
 # 예) 네이버 블로그: https://rss.blog.naver.com/<블로그ID>.xml
 blogs: []
