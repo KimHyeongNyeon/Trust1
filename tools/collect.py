@@ -177,6 +177,16 @@ def main():
             errors.append({"source": src["name"], "error": str(e)})
             continue
         for p in items:
+            # 네이버 블로그 RSS는 본문 일부만 주므로 원문 전체를 다시 가져옴
+            m = BLOG_LINK.search(p["url"] or "")
+            if m:
+                bid, no = (m.group(1), m.group(2)) if m.group(1) else (m.group(3), m.group(4))
+                try:
+                    full = fetch_naver_post(bid, no)
+                    p.update(url=full["url"], text=full["text"] or p["text"], title=full["title"] or p["title"])
+                except Exception as e:
+                    errors.append({"source": src["name"], "error": f"full text: {e}"[:300]})
+                time.sleep(1)
             p.update(source=src["name"], kind="blog", tier=src.get("tier", "individual"))
             posts.append(p)
 

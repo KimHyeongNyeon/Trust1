@@ -56,8 +56,11 @@ telegram:
 # 1) 수집 채널들이 링크로 공유한 네이버 블로그 글은 collect.py가 자동으로 원문을 가져옴 (kind: blog_linked)
 # 2) 꾸준히 볼 블로그는 아래에 RSS로 등록. 예) {name: 블로그이름, rss: "https://rss.blog.naver.com/<블로그ID>.xml", tier: individual}
 # 필요 호스트: blog.naver.com, m.blog.naver.com, rss.blog.naver.com
+#    사용자 지정 블로그는 점수와 무관하게 새 글을 매번 전부 검토 (tier: user)
 # 예) 네이버 블로그: https://rss.blog.naver.com/<블로그ID>.xml
-blogs: []
+blogs:
+  - {name: 알바트로스의 파생 이야기, blog_id: pillion21,  rss: "https://rss.blog.naver.com/pillion21.xml",  tier: user}
+  - {name: KK Kontemporaries,        blog_id: kk_kontemp, rss: "https://rss.blog.naver.com/kk_kontemp.xml", tier: user}
 
 topics:
   반도체: [반도체, HBM, DRAM, D램, NAND, 낸드, 메모리, 파운드리, TSMC, 삼성전자, SK하이닉스, 하이닉스, 마이크론, Micron, 소부장, 전공정, 후공정, 웨이퍼]
