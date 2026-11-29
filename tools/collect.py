@@ -4,7 +4,8 @@
 Usage:
     python3 tools/collect.py [--hours N] [--out FILE]
 
-Default window: 24h, or 72h on Mondays (KST) to cover the weekend.
+Default window: since the previous run (latest digest/raw/*.json generated_at) plus 15 min overlap,
+clamped to 6~72h; 24h if there is no previous run.
 Output: JSON {generated_at, window_hours, posts: [...]} sorted by score, newest first within ties.
 Each post gets topic tags (keyword match) and a heuristic quality score; the final
 selection is done by a person or Claude reading the posts (see digest/PROMPT.md).
@@ -146,13 +147,35 @@ def collect_linked_blogs(posts, limit=40):
     return out, err, {f"{k[0]}/{k[1]}": v for k, v in shared.items()}
 
 
+def since_last_run(now):
+    """직전 정리 이후 시간(+15분 겹침). 직전 기록이 없으면 24시간."""
+    raw_dir = os.path.join(ROOT, "digest", "raw")
+    last = None
+    for f in os.listdir(raw_dir) if os.path.isdir(raw_dir) else []:
+        if not f.endswith(".json"):
+            continue
+        try:
+            with open(os.path.join(raw_dir, f), encoding="utf-8") as fh:
+                head = fh.read(400)
+            m = re.search(r'"generated_at":\s*"([^"]+)"', head)
+            g = dt.datetime.fromisoformat(m.group(1)) if m else None
+        except Exception:
+            g = None
+        if g and (last is None or g > last):
+            last = g
+    if last is None:
+        return 24.0
+    h = (now - last).total_seconds() / 3600 + 0.25
+    return round(min(max(h, 6.0), 72.0), 2)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--hours", type=float)
     ap.add_argument("--out")
     a = ap.parse_args()
     now = dt.datetime.now(dt.timezone.utc)
-    hours = a.hours or (72 if now.astimezone(KST).weekday() == 0 else 24)
+    hours = a.hours or since_last_run(now)
     cutoff = now - dt.timedelta(hours=hours)
 
     cfg = yaml.safe_load(open(os.path.join(ROOT, "digest", "sources.yaml"), encoding="utf-8"))

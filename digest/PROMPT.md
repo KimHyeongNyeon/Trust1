@@ -17,7 +17,8 @@
 
 1. 저장소 `KimHyeongNyeon/Trust1`(`/home/user/Trust1`)에서 작업합니다. 없으면 `add_repo`로 추가하고 clone합니다.
 2. 브랜치 `claude/telegram-stock-analysis-46bbc4`를 checkout하고 `git pull`합니다.
-3. 날짜는 한국시간(KST) 기준으로 씁니다. 이하 `DATE` = 오늘 날짜(YYYY-MM-DD)입니다.
+3. 날짜는 한국시간(KST) 기준으로 씁니다. 정리는 하루 두 번(오전 7:30, 오후 7:00)입니다.
+   - 이하 `DATE` = `YYYY-MM-DD-AM`(오전 정리) 또는 `YYYY-MM-DD-PM`(오후 정리)입니다.
 
 ## 2. 수집
 
@@ -25,7 +26,8 @@
 python3 tools/collect.py --out digest/raw/DATE.json
 ```
 
-- 기본 수집 범위는 24시간이고, 월요일에는 주말을 포함해 72시간입니다.
+- 기본 수집 범위는 직전 정리 이후(15분 겹침)이고, 6~72시간 사이로 맞춰집니다. 직전 기록이 없으면 24시간입니다.
+- 직전 정리본에 이미 넣은 글은 다시 넣지 않습니다(필요하면 "직전 정리 참고"로 한 줄만).
 - 결과 JSON의 `errors`에 실패한 채널이 있으면 정리본 맨 아래에 적습니다.
 - 호스트 차단이 원인이면 차단된 호스트 이름도 함께 적습니다.
 
@@ -83,7 +85,7 @@ python3 tools/collect.py --out digest/raw/DATE.json
 ## 5. 작성: `digest/DATE.md`
 
 ```markdown
-# 양질의 글 모음: DATE (수집 범위: ○시간, 검토 ○건 → 선별 ○건)
+# 양질의 글 모음: YYYY-MM-DD 오전/오후 (수집 범위: ○시간, 검토 ○건 → 선별 ○건)
 
 ## 오늘의 핵심 3줄
 - ...
@@ -115,12 +117,14 @@ python3 tools/collect.py --out digest/raw/DATE.json
 
 ## 6. 마무리
 
-1. `digest/DATE.md`와 `digest/raw/DATE.json`을 커밋하고, `claude/telegram-stock-analysis-46bbc4` 브랜치에 푸시합니다.
+1. HTML 정리본을 만듭니다: `python3 tools/render_html.py digest/DATE.md` → `digest/DATE.html`
+   - 표는 목록(`- `) 안에 넣지 말고, 목록 밖에 빈 줄을 두고 씁니다(HTML에서 들여쓰기가 깨짐).
+2. `digest/DATE.md`, `digest/DATE.html`, `digest/raw/DATE.json`을 커밋하고, `claude/telegram-stock-analysis-46bbc4` 브랜치에 푸시합니다.
    - 네트워크 오류는 최대 4번 재시도합니다.
    - 원격에 새 커밋이 있으면 merge한 뒤 다시 푸시합니다.
-2. 정리본 파일(`digest/DATE.md`)을 SendUserFile로 사용자에게 보냅니다(status: proactive).
-3. 마지막 메시지에는 다음을 씁니다.
+3. **HTML 정리본(`digest/DATE.html`)**을 SendUserFile로 사용자에게 보냅니다(status: proactive). 더블클릭으로 브라우저에서 열립니다.
+4. 마지막 메시지에는 다음을 씁니다.
    - 핵심 3줄
    - 관심 종목 소식 유무
    - 정리본 파일 경로
-4. 수집 채널 목록(`digest/sources.yaml`)은 바꾸지 않습니다. 바꿀 만한 후보는 '수집 메모'에 제안으로만 적습니다.
+5. 수집 채널 목록(`digest/sources.yaml`)은 바꾸지 않습니다. 바꿀 만한 후보는 '수집 메모'에 제안으로만 적습니다.
