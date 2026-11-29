@@ -1,0 +1,159 @@
+#!/usr/bin/env python3
+"""Collect recent posts from the sources in digest/sources.yaml and score them.
+
+Usage:
+    python3 tools/collect.py [--hours N] [--out FILE]
+
+Default window: 24h, or 72h on Mondays (KST) to cover the weekend.
+Output: JSON {generated_at, window_hours, posts: [...]} sorted by score, newest first within ties.
+Each post gets topic tags (keyword match) and a heuristic quality score; the final
+selection is done by a person or Claude reading the posts (see digest/PROMPT.md).
+"""
+import argparse
+import datetime as dt
+import json
+import os
+import re
+import sys
+import time
+from email.utils import parsedate_to_datetime
+
+import requests
+import yaml
+from bs4 import BeautifulSoup
+
+sys.path.insert(0, os.path.dirname(__file__))
+from tg_fetch import fetch as tg_fetch  # noqa: E402
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+KST = dt.timezone(dt.timedelta(hours=9))
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; digest-reader)"}
+
+SPAM = re.compile(r"리딩방|무료\s*방|VIP|수익\s*인증|입장\s*하기|추천\s*종목\s*받|카톡\s*상담|오픈채팅|급등\s*예정|광고|AD\b|이벤트\s*참여")
+NUM = re.compile(r"\d[\d,.]*\s*(%|억|조|원|달러|배|bp|pt|p\b|만)")
+REPORT_LINK = re.compile(r"\.pdf|stock\.pstatic\.net|research|report|dart\.fss|sec\.gov|clinicaltrials", re.I)
+
+
+def compile_topics(topics):
+    out = {}
+    for name, kws in topics.items():
+        parts = []
+        for k in kws:
+            k = str(k)
+            esc = re.escape(k)
+            # ASCII keywords need word boundaries ("AI" must not match "SAID")
+            parts.append(rf"(?<![A-Za-z]){esc}(?![A-Za-z])" if re.fullmatch(r"[A-Za-z0-9&/ .-]+", k) else esc)
+        out[name] = re.compile("|".join(parts))
+    return out
+
+
+def tag(text, topic_re):
+    return [name for name, rx in topic_re.items() if rx.search(text)]
+
+
+def score(p, tier):
+    t = p["text"]
+    s = 0.0
+    n = len(t)
+    s += min(n, 2000) / 400            # 0~5: 분량
+    s += min(len(NUM.findall(t)), 10) * 0.3   # 0~3: 구체적 수치
+    if p.get("document") or any(REPORT_LINK.search(l) for l in p.get("links", [])):
+        s += 1.5                       # 원문(리포트/공시) 첨부·링크
+    s += {"official": 2.0, "individual": 1.0, "aggregator": 0.0}.get(tier, 0)
+    if n < 80:
+        s -= 2                         # 링크만 있는 단문
+    if SPAM.search(t):
+        s -= 5
+    return round(s, 2)
+
+
+def fetch_rss(url, cutoff):
+    r = requests.get(url, headers=HEADERS, timeout=20)
+    r.raise_for_status()
+    soup = BeautifulSoup(r.content, "xml")
+    posts = []
+    for it in soup.find_all(["item", "entry"]):
+        title = it.find("title").get_text(strip=True) if it.find("title") else ""
+        link_el = it.find("link")
+        link = (link_el.get("href") or link_el.get_text(strip=True)) if link_el else ""
+        d_el = it.find(["pubDate", "published", "updated"])
+        try:
+            d = parsedate_to_datetime(d_el.get_text(strip=True)) if d_el else None
+        except Exception:
+            d = dt.datetime.fromisoformat(d_el.get_text(strip=True).replace("Z", "+00:00")) if d_el else None
+        if d and d < cutoff:
+            continue
+        body_el = it.find(["description", "content", "summary"])
+        body = BeautifulSoup(body_el.get_text(), "html.parser").get_text("\n", strip=True) if body_el else ""
+        posts.append({"url": link, "date": d.isoformat() if d else None, "text": f"{title}\n{body}".strip(),
+                      "title": title, "links": [link], "document": None, "views": None})
+    return posts
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--hours", type=float)
+    ap.add_argument("--out")
+    a = ap.parse_args()
+    now = dt.datetime.now(dt.timezone.utc)
+    hours = a.hours or (72 if now.astimezone(KST).weekday() == 0 else 24)
+    cutoff = now - dt.timedelta(hours=hours)
+
+    cfg = yaml.safe_load(open(os.path.join(ROOT, "digest", "sources.yaml"), encoding="utf-8"))
+    topic_re = compile_topics(cfg["topics"])
+    posts, errors = [], []
+
+    for src in cfg.get("telegram", []):
+        try:
+            items = tg_fetch(src["handle"], hours / 24, 300)
+        except Exception as e:
+            errors.append({"source": src["handle"], "error": str(e)})
+            continue
+        for p in items:
+            p.update(source=src["name"], handle=src["handle"], kind="telegram", tier=src["tier"])
+            posts.append(p)
+        time.sleep(1)
+
+    for src in cfg.get("blogs") or []:
+        try:
+            items = fetch_rss(src["rss"], cutoff)
+        except Exception as e:
+            errors.append({"source": src["name"], "error": str(e)})
+            continue
+        for p in items:
+            p.update(source=src["name"], kind="blog", tier=src.get("tier", "individual"))
+            posts.append(p)
+
+    for p in posts:
+        p["topics"] = tag(p["text"] + " " + (p.get("document") or ""), topic_re)
+        p["score"] = score(p, p["tier"])
+        if p.get("date"):
+            p["date_kst"] = dt.datetime.fromisoformat(p["date"]).astimezone(KST).strftime("%Y-%m-%d %H:%M")
+
+    # 같은 글이 여러 채널에 재게시된 경우: 본문 앞 120자가 같으면 점수 높은 것만 남김
+    seen = {}
+    for p in sorted(posts, key=lambda x: -x["score"]):
+        key = re.sub(r"\s+", "", p["text"])[:120]
+        if key and key in seen:
+            seen[key].setdefault("also_in", []).append(p["url"])
+            continue
+        seen[key or p["url"]] = p
+    posts = sorted(seen.values(), key=lambda x: (-x["score"], x.get("date") or ""))
+
+    out = {"generated_at": now.astimezone(KST).isoformat(), "window_hours": hours,
+           "n_posts": len(posts), "errors": errors, "posts": posts}
+    data = json.dumps(out, ensure_ascii=False, indent=1)
+    if a.out:
+        os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
+        open(a.out, "w", encoding="utf-8").write(data)
+        topics = {}
+        for p in posts:
+            for t in p["topics"]:
+                topics[t] = topics.get(t, 0) + 1
+        print(f"{len(posts)} posts ({hours:.0f}h), errors={len(errors)}, by topic={topics} -> {a.out}", file=sys.stderr)
+    else:
+        print(data)
+
+
+if __name__ == "__main__":
+    main()
