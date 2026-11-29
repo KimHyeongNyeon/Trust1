@@ -105,10 +105,17 @@ def fetch_naver_post(blog_id, log_no):
     title = s.select_one(".se-title-text, .tit_h3, title")
     body = s.select_one(".se-main-container, #viewTypeSelector, .post_ct")
     date = s.select_one(".blog_date, .se_publishDate, .date")
+    ttl = re.sub(r"\s*:\s*네이버 블로그\s*$", "", title.get_text(" ", strip=True)) if title else ""
+    txt = body.get_text("\n", strip=True) if body else ""
+    # 모바일 화면 머리말(카테고리·작성자·'이웃추가 본문 기타 기능' 등) 제거
+    cut = txt.find("기타 기능")
+    if 0 <= cut < 400:
+        txt = txt[cut + len("기타 기능"):].strip()
+    txt = txt.replace("\u200b", "").strip()
     return {
         "url": f"https://blog.naver.com/{blog_id}/{log_no}",
-        "title": title.get_text(" ", strip=True) if title else "",
-        "text": (title.get_text(" ", strip=True) + "\n" if title else "") + (body.get_text("\n", strip=True) if body else ""),
+        "title": ttl,
+        "text": f"{ttl}\n{txt}".strip(),
         "blog_date": date.get_text(strip=True) if date else None,
     }
 
