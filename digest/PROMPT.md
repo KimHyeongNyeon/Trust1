@@ -17,8 +17,8 @@
 
 1. 저장소 `KimHyeongNyeon/Trust1`(`/home/user/Trust1`)에서 작업합니다. 없으면 `add_repo`로 추가하고 clone합니다.
 2. 브랜치 `claude/telegram-stock-analysis-46bbc4`를 checkout하고 `git pull`합니다.
-3. 날짜는 한국시간(KST) 기준으로 씁니다. 정리는 하루 두 번(오전 7:30, 오후 7:00)입니다.
-   - 이하 `DATE` = `YYYY-MM-DD-AM`(오전 정리) 또는 `YYYY-MM-DD-PM`(오후 정리)입니다.
+3. 날짜는 한국시간(KST) 기준으로 씁니다. 정리는 하루 세 번(오전 7:30, 낮 11:50, 오후 7:00)입니다.
+   - 이하 `DATE` = `YYYY-MM-DD-AM`(오전), `YYYY-MM-DD-NOON`(낮), `YYYY-MM-DD-PM`(오후)입니다.
 
 ## 2. 수집
 
@@ -78,6 +78,11 @@ python3 tools/collect.py --out digest/raw/DATE.json
 - **지수·주가 수치**는 네이버 시세 API로 대조합니다.
   - 지수: `https://m.stock.naver.com/api/index/{KOSPI|KOSDAQ}/price?pageSize=7&page=1`
   - 종목: `https://m.stock.naver.com/api/stock/{종목코드}/price?pageSize=6&page=1`
+- **공시(DART)**: 공시를 인용한 글은 원문과 대조합니다. 관심 종목은 정리 때마다 최근 공시 목록을 확인합니다.
+  - `python3 tools/dart.py list <회사명> <YYYYMMDD시작>`: 공시 목록(접수일·rcpNo·보고서명)
+  - `python3 tools/dart.py read <rcpNo> [섹션키워드]`: 본문, `grep <rcpNo> <키워드>`: 키워드 문맥
+  - 각주 링크는 `https://dart.fss.or.kr/dsaf001/main.do?rcpNo=<rcpNo>`
+- **FDA**: 허가·가이드라인·CRL 관련 글은 `www.fda.gov`, `accessdata.fda.gov`(Drugs@FDA) 원문을 찾아 대조합니다. 못 찾으면 미검증으로 둡니다.
 - **같은 사실이 여러 채널에 있으면** 서로 대조해 ✅로 표시합니다.
 - **출처끼리 수치나 평가가 다르면** ⚠️로 표시하고, 차이를 그대로 적습니다. 기준(연결·별도, 시점 등)이 달라서 생긴 차이라면 그 이유도 설명합니다.
 - **단일 출처뿐이면** ⚠️ 단일 출처로 표시합니다.
