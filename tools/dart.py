@@ -33,7 +33,8 @@ def get(url, **kw):
     raise RuntimeError(f"DART 접속 실패: {url}")
 
 
-def list_filings(name, start="20260101", end="20991231"):
+def list_filings(name, start="20260101", end=None):
+    end = end or time.strftime("%Y%m%d")  # DART는 미래 날짜를 끝으로 주면 빈 결과를 돌려줌
     get("https://dart.fss.or.kr/dsab007/main.do")
     data = {"currentPage": "1", "maxResults": "100", "maxLinks": "10", "sort": "date", "series": "desc",
             "textCrpNm": name, "startDate": start, "endDate": end, "reportNamePopYn": "N"}
