@@ -1,0 +1,841 @@
+{
+ "generated_at": "2026-12-06T11:50:39.776052+09:00",
+ "window_hours": 6.0,
+ "n_posts": 43,
+ "errors": [],
+ "naver_blog_links": {
+  "tosoha1/224505730160": [
+   "https://t.me/slowstockT/30332"
+  ]
+ },
+ "posts": [
+  {
+   "id": 72255,
+   "url": "https://t.me/TNBfolio/72255",
+   "date": "2026-12-06T02:47:47+00:00",
+   "views": "143",
+   "text": "TrendForce가 2027년 글로벌 AI 서버 출하 증가율 전망을 기존 36%에서 약 30%로 하향 조정했다.\n\n2028년 AI 서버 출하 증가율은 약 10%까지 낮아질 전망이다.\n\n차트에서 보면 AI 서버 출하량은 2027년 364만 5천 대, 2028년 402만 대로 늘어나지만, 증가율은 29.5%에서 10.3%로 급격히 둔화된다.\n\n하향 조정의 배경에는 미국 상무부 산업안보국(BIS)의 새 수출 통제가 있다. 칩·서버 수출 제한에 더해 제3국 우회 수출과 연산 능력 임대까지 막는 내용이다.\n\n이번 규제로 동아시아와 동남아시아의 네오클라우드 업체들이 가장 큰 타격을 받을 것으로 보인다.\n\n미국 중간선거 이후 공급망 전반에서는 2028년부터 AI 데이터센터 건설이 지연될 수 있다는 우려가 나온다. 고객사들이 투자를 보수적으로 바꾸면 지연이 2027년 하반기에 앞당겨질 수도 있다.\n\nGPU 가속기 출하 증가율 역시 2027년 약 30%로 하향 조정됐다.\n\n반면 중국 4대 클라우드 업체(바이트댄스, 바이두, 알리바바, 텐센트)의 자체 ASIC 출하는 2027년 66% 이상 급증할 전망이다.\n\n북미 4대 클라우드 업체(구글, 아마존, 메타, 마이크로소프트)의 ASIC 출하는 85% 늘어 증가세가 더 가파를 것으로 보인다.\n\n글로벌 Top 9 클라우드 업체(CSP)의 2027년 합산 설비투자 전망은 약 1조 4,600억 달러로 낮아졌다. 2026년 103%였던 증가율은 55%로 둔화된다.\n\n2028년 설비투자는 약 1조 6,700억 달러로, 증가율이 14%에 그칠 전망이다.\n\n'AI 투자 사이클은 꺾이는 것이 아니라 속도를 줄이고 있다.'\n\n@TNBfolio",
+   "document": null,
+   "links": [
+    "https://t.me/TNBfolio"
+   ],
+   "source": "TNBfolio",
+   "handle": "TNBfolio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 6.07,
+   "date_kst": "2026-12-06 11:47"
+  },
+  {
+   "url": "https://blog.naver.com/tosoha1/224505730160",
+   "title": "[Review] 일의 미래 - AI시대 변화 속도의 기대감과 실제의 차이는?",
+   "text": "[Review] 일의 미래 - AI시대 변화 속도의 기대감과 실제의 차이는?\n일의 미래\n라이언 로슬란스키,어니시 라만\n2026\n인플루엔셜\n블로그 글\n더보기\n전 링크드인 CEO의 책.\n\nAI시대 직업에 대해 쓴 글인데 핵심 내용을 그냥 한줄로 표현하면 다음과 같은데\nAI 시대의 경쟁력은 새로운 도구를 쓰는 데서 그치지 않고, 인간의 고유한 강점을 살리도록\n일하는 방식과 조직을 다시 설계\n하는 데 있다.\n사실 뻔해 보이는 내용 같지만\n일하는 방식과 조직을 다시 설계해야 한다는 부분\n에서 말한 사례가 매우 재미있어서 정리.\n\n\n\n\n1. 공장의 전기화\n\n1890년 이후부터 전기화가 시작되었는데 초기에는 효과가 생각보다 적었음.\n제작 : Chatgpt\n기존 처럼 증기기관에서 중앙 집중식으로 모든 공정의 동력이 연동되어 한꺼번에 움직였는데,\n초기에는 공정은 그대로 두고 가장 아래층의 증기기관만 전기모터로 바꿔서 운영.\n\n생산성은 거의 변하지 않아서\n초기에 전기화를 실시한 공장주들은 전기가 과대 평가된 기술이라는 불평\n이 가득했다고 함.\n\n그러나 혁신가들이 아예 전기모터에 최적화된 공장을 만들면서 생산성 개선\n\n제작 : Chatgpt\n중앙에서 한꺼번에 동력을 구동해야하는 방식과 달리\n전기의 경우 기계마다 따로 모터를 달아서 필요한 공정에만 동력을 사용할 수 있다는 장점\n이 있었고,\n\n이런\n전기의 장점을 극대화한 공정 배치로 생산성이 크게 개선\n되었다 함.\n\n위는 미국 제조업 동력에서 전기모터가 차지하는 비중 변화.\n\n전기모터는 1890년부터 도입되었지만 생산성 개선이 확인되는 20~30년뒤인 1920년 이후 전기모터가 산업의 핵심 동력이 되면서 생산성 급증.\n\n\n\n\n\n\n2. AI시대의 사무직\n\n위의 사례와 도입해서 생각해보면\n정말 혁신적이거나 개인의 능력만 중요한 기업이 아니고서는\n대부분의 기업은 기존 업무 플로우는 그대로 유지되면서 각자 AI를 일부 사용\n하는 상황.\n\n그러니 AI 도입으로 인한 생산성 개선이 급격히 나오기는 쉽지 않음.\n\n사람과 기존 조직 구조 자체가 바틀넥.\n\n\n위와 같이 몇 사람이 처리하는 업부 플로우 자체를 AI에 최적화해서 재구성해야 일반 사무직에서도 생산성 극대화가 나올 가능성.\n\n현재 일반 제조업 다니는 친구들 이야기를 들어보면 각자 AI는 일부 활용하는 것 같지만 회사 자체의 구조가 아직 크게 바뀌는 상황은 아닌거 같긴 함.\n\n방향성은 맞지만 결국 인간 조직을 바꿔야 되기 때문에 당연히 시간이 걸리는 일.\n\n\n\n\n\n\n\n3. AI Spending\n위는\nRAMP에서 발표하는 모델별 토큰 지출액\n.\n\n대략 하반기부터는 살짝 둔화 느낌.\n\n물론 토큰 가격도 하락하고 있지만 기업들도 결국 성과를 보며 지출을 조절하고 있는 것으로 보이며,\n\n의미있는 변곡점이 나오려면 코딩의 영역을 넘어 일반 사무직의 영역까지 지출이 빨리 늘어야 하는데\n\n일반 기업일 경우 조직 구조를 바꾸는 과정이 필요할 가능성.\n\n\n\n\n\n최근에 레오폴드 아센브레너의 투자 레터가 시장에서 화두이고 개인적으로 매우 재미있게 읽었는데\n\n개인적으로 보고서의 초반 부분이 인상적이었는데\n하루의 절반은 AI가 끝났다고 생각하는 금융권\n사람들과,\n나머지 절반은 모델이 자기 일을 대신하기까지 1년 남았다고 생각하는 샌프란시스코 사람들\n과 보냅니다.\n양쪽 모두 2027년에 추세가 꺾일 것으로 예상합니다.\n다만 방향이 정반대일 뿐입니다.\n이것이 얼마나 기묘한지 이루 말할 수 없습니다.\nSituational Awareness LP — 레터 5 (2026년 3분기)\n젊은 천재의 급진적인 생각도 결국 세상에서 가장 빠르게 변하고 있는 샌프란시스코에 있어서 그런게 아닐까? (심지어 와이프님도 세계에서 1위로 빠른 회사인 앤트로픽 핵심 인력이니)\n\n일반 기업들의 속도는 약간 다를 수도 있다는걸 혹시 조금은 놓치는게 아닐까 싶기도 하고.\n\n이 책을 읽으며 생각한 점은 현실은 저 중간 어디쯤에 있는게 아닌가 싶음.\n\n즉 AI는 망한것도 아니고, 1년안에 모든 걸 다 바꾸는 속도도 아니고 그 중간 어디에 있을 가능성\n\n그 사이에서 투자자들은 균형을 잘 잡아야 할 것 같다는 생각. (만 하고 저도 어디가 균형점인지는 잘...ㅠ)\n\n\n혹시 이 글을 보시는 분 중에 시간이 되신다면 각자 회사의 AI 활용 상황을 가볍게 말씀주시면 현황 파악에 더 큰 도움 될 거 같기도 합니다!",
+   "blog_date": "1시간 전",
+   "source": "네이버 블로그 tosoha1",
+   "blog_id": "tosoha1",
+   "kind": "blog_linked",
+   "tier": "individual",
+   "date": null,
+   "links": [
+    "https://blog.naver.com/tosoha1/224505730160"
+   ],
+   "document": null,
+   "views": null,
+   "shared_by": [
+    "https://t.me/slowstockT/30332"
+   ],
+   "topics": [
+    "AI산업"
+   ],
+   "score": 6.0
+  },
+  {
+   "id": 116985,
+   "url": "https://t.me/companyreport/116985",
+   "date": "2026-12-05T22:00:14+00:00",
+   "views": "100",
+   "text": "미국 주식 요약 2026-12-06\n\n[AI 반도체 매도에 나스닥 2% 이상 급락, 주간 기준 주요 지수는 보합]\n\n1. 기술주 급락: 나스닥 종합지수는 S&P 500이 1.47% 하락한 7,297.07, 나스닥 종합은 2.37% 하락한 24,186.78에 마감했다. 필라델피아 반도체지수는 6.40% 급락했다.\n\n2. 엔비디아와 AI 수요 우려: 월스트리트저널이 OpenAI의 연환산 매출이 분기 내부 전망을 약 20% 하회하고 있다고 보도하면서 AI 인프라주가 압박을 받았다. 엔비디아 주가는 종가 기준 7.8% 하락했다.\n\n3. 고용지표와 연준: 기술주 매도는 고용보고서 발표 이전부터 시작되었으며, 시장은 고용 지표 둔화와 연준의 결정을 앞두고 관망하는 분위기였다.\n\n4. 다우와 소형주: 다우 지수는 396.08포인트, 0.77% 하락한 50,760.79에 마감했다. 반면 나스닥 하락폭이 러셀 2000 하락폭을 2%p 이상 웃돌았으며, 소형주는 주간 상승을 유지했다.\n\n5. 주간 성과와 변동성: S&P 500은 주간 기준 0.01% 하락해 사실상 보합이었다. 연초 이후로는 S&P 500이 6.60% 상승했고, VIX는 21.80으로 3.34포인트 상승했다.\n\n[출처] https://stockinfo7.com/info/comment/market/us/list?page=0&search=2026-12-06",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/info/comment/market/us/list?page=0&search=2026-12-06"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "반도체",
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 4.7,
+   "date_kst": "2026-12-06 07:00"
+  },
+  {
+   "id": 19030,
+   "url": "https://t.me/cpshelter/19030",
+   "date": "2026-12-06T00:07:22+00:00",
+   "views": "248",
+   "text": ">>(상세)AMD·Broadcom·Qualcomm CEO, TSMC에 생산능력 확대 요구… AI 주문 수요 강세 부각 (대만경제일보) \n\n•TSMC가 4일 미국 애리조나주 Fab21 P5 신규 공장 착공식을 개최한 가운데, AMD의 리사 수 CEO, Broadcom의 천푸양 CEO, Qualcomm의 아몬 CEO 등 주요 고객사 경영진이 직접 TSMC 웨이저자 회장에게 생산능력 확대 요청. TSMC의 선단공정 및 첨단 패키징 생산능력이 매우 부족하며, AI 관련 주문이 공급을 초과하고 있음을 보여줌\n\n•리사 수 CEO는 축사에서 “이 무대를 떠나기 전에 반드시 다시 생산능력을 더 달라고 요청하겠다”고 발언해 현장 참석자들의 웃음을 자아냄. 천푸양 CEO 역시 웨이저자 회장에게 생산능력을 더 배정해 달라고 요청한 일화를 소개함. 당시 웨이저자 회장은 Apple, AMD, NVIDIA도 자신의 친구라며 특정 고객에게 생산능력을 배정하면 다른 고객들은 어떻게 하겠느냐고 답했다고 밝힘.\n\n•NVIDIA의 젠슨 황 CEO는 캘리포니아 본사 업무로 참석하지 못하고 회사 실무진을 파견함. Intel의 천리우 CEO도 불참했으며, 업계에서는 TSMC와 Intel의 경쟁 및 협력 관계가 주요 원인일 가능성\n\n•Broadcom은 최근 3년간 북미 CSP의 AI 맞춤형 연산칩 설계 및 위탁생산 주문을 확보하면서 TSMC 10대 고객 중 3위권으로 올라섬. 북미 CSP의 위탁 주문이 향후 수년간 지속될 것으로 예상되면서 Broadcom은 2028 회계연도 매출이 2027 회계연도 대비 두 배 증가할 것으로 전망했으나, 달성 여부는 웨이퍼 공급 상황에 달려 있음\n\n•NVIDIA와 AMD뿐 아니라 Google, Amazon, Microsoft, Meta 등 CSP 업체들도 자체 ASIC 연산칩 생산을 위해 TSMC의 생산능력 확보 경쟁에 가세하고 있음. AI 수요가 강력해 TSMC가 생산능력을 꾸준히 확대하더라도 공급 부족이 지속\n\n•리사 수 CEO는 초지능 시대를 향해 기술 발전의 가능성이 더욱 확대되고 있다고 강조함. TSMC는 AMD의 차세대 서버 프로세서 Venice 생산을 지원하고 있으며, 이는 업계 최초로 TSMC 2나노 공정을 적용한 고성능 컴퓨팅 제품으로 양산 단계 진입\n\n•또한 AI 애플리케이션을 위한 신규 플랫폼 Helios는 AMD EPYC CPU와 최신 Instinct GPU를 통합하고 있으며, 3,200억 개 이상의 트랜지스터를 탑재해 세계에서 가장 까다로운 AI 워크로드를 처리하도록 설계\n\n>https://money.udn.com/money/story/5612/9922558?from=ednappsharing",
+   "document": null,
+   "links": [
+    "https://money.udn.com/money/story/5612/9922558?from=ednappsharing"
+   ],
+   "source": "반붐온? 방붐온?",
+   "handle": "cpshelter",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 4.58,
+   "date_kst": "2026-12-06 09:07"
+  },
+  {
+   "id": 95227,
+   "url": "https://t.me/Ten_level/95227",
+   "date": "2026-12-06T01:55:35+00:00",
+   "views": "272",
+   "text": "앤스로픽·오픈AI 공동성명: 암호학 분야의 최근 기술적 진전\n\n■ 미공개 AI 모델을 통해 기존 암호체계의 수학적 취약점 발견\n\n최근 수개월간 앤스로픽과 오픈AI는 미공개 AI 모델을 테스트하는 과정에서 인터넷 보안을 뒷받침하는 일부 암호체계의 취약점을 각각 독립적으로 발견.\n이러한 취약점은 암호체계의 근간이 되는 수학적 원리에 내재하며, 이전부터 존재해 왔던 것.\n이번 발견은 미국 국립표준기술연구소(NIST)의 양자내성암호(PQC) 표준에는 영향을 미치지 않으며, 일반 대중에게 즉각적인 위협이 되는 것은 아님.\n\n\n■ 미국 정부에 즉각 보고 및 긴밀한 협력\n양사는 취약점을 발견한 직후 미국 정부에 보고했으며, 공개 범위와 시점을 포함해 긴밀하게 협의해 왔음.\n미국 정부가 지난 12월 2일 발표한 양자내성암호 전환 촉구 성명에서도 이러한 발견을 언급.\n\n\n■ 양자내성암호(PQC) 전환 가속화\n양사는 미국 정부의 양자내성암호 전환 가속화 요구를 강력히 지지.\n새로운 PQC 표준은 기존 암호체계와 다른 수학적 원리를 기반으로 하므로 이번에 발견된 취약점을 공유하지 않음.\n이번 발견은 앤스로픽이 최근 발표한 격자 기반 암호학 연구 논문과도 무관함.\nAI 기술은 빠르게 발전하고 있으며, 미국 이외의 국가에도 AI 연구소가 존재한다는 점을 강조.\n\n\n■ 자체 시스템의 PQC 전환 일정을 2027년 상반기로 대폭 앞당김\n\n앤스로픽과 오픈AI는 당초 수년 후로 예정했던 자체 시스템의 양자내성암호 전환 일정을 2027년 상반기로 대폭 앞당기고 있음.\n핵심 시스템의 경우 이보다 더 일찍 전환을 완료할 계획.\n\n\n■ AI 모델의 암호 해독 능력에 대한 보안 조치 강화\n\n양사는 모델 출시 전 암호학적 역량을 테스트하고 있으며, 취약점을 조기에 발견함으로써 방어 측에 대응할 시간을 제공하는 것이 목적.\n합법적인 연구를 늦추더라도 적대 세력이 유사한 발견을 하는 것을 막을 수는 없다고 강조.\n발견된 취약점에 대한 접근을 제한하고, 최고 성능 AI 모델에 대한 보안을 강화.\n구체적인 발견 방법과 정확한 발견 시점은 공개하지 않을 방침.\n상용 및 내부 AI 모델이 널리 사용되는 암호체계에 대한 새로운 공격 기법 개발에 활용되지 않도록 안전장치를 강화하고 있음.\n\n\n-  앤스로픽과 오픈AI는 미공개 AI 모델을 활용해 기존 인터넷 암호체계에 내재된 수학적 취약점을 각각 독립적으로 발견했다고 공식 발표. 기존 양자내성암호 표준의 안전성에는 영향이 없으며, 양사는 자체 시스템의 PQC 전환 일정을 2027년 상반기로 대폭 앞당기기로 결정.\n\nhttps://www.anthropic.com/news/joint-statement-cryptography",
+   "document": null,
+   "links": [
+    "https://www.anthropic.com/news/joint-statement-cryptography"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 4.29,
+   "date_kst": "2026-12-06 10:55"
+  },
+  {
+   "id": 12081,
+   "url": "https://t.me/huhpharm/12081",
+   "date": "2026-12-06T02:50:55+00:00",
+   "views": "3",
+   "text": "[키움 허혜민] 알보텍, 심포니 바이오시밀러 FDA 승인으로 주가 급등 마감 \n\nAlvotech, 파트너사 Teva와 개발한 J&J의 자가면역질환 치료제 심포니(Simponi, golimumab) 바이오시밀러 AVT05의 미국 FDA 승인 획득\n\nFDA는 심포니(SC) 바이오시밀러 Gomosdi와 심포니 아리아(IV) 바이오시밀러 Gomosdi VICI를 각각 승인\n\nLisa Graver CEO는 이번 승인이 바이오시밀러 시장에서의 입지를 강화하고 미국 내 면역질환 포트폴리오를 확대할 것이라고 언급\n\n앞서 알보텍은 테바와 협력한 리제네론의 아일리아(Eylea, aflibercept) 바이오시밀러 AVT06의 FDA 승인도 획득. 상호교환 가능(Interchangeable) 바이오시밀러로 승인\n\n심포니와 심포니 아리아는 류마티스관절염, 건선성관절염 등 염증성 질환 치료제로, 2025년 합산 매출 $2.7bn(+22% YoY) 기록\n\n잇따른 바이오시밀러 FDA 승인 소식에 알보텍 주가 상승세 지속\n\nhttps://www.alvotech.com/newsroom/alvotech-receives-u-s-fda-approval-for-avt05-its-biosimilar-to-simponi-and-simponi-aria",
+   "document": null,
+   "links": [
+    "https://www.alvotech.com/newsroom/alvotech-receives-u-s-fda-approval-for-avt05-its-biosimilar-to-simponi-and-simponi-aria"
+   ],
+   "source": "키움 허혜민 제약/바이오",
+   "handle": "huhpharm",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [
+    "바이오"
+   ],
+   "score": 3.87,
+   "date_kst": "2026-12-06 11:50"
+  },
+  {
+   "id": 8574,
+   "url": "https://t.me/aiinnovationstudio/8574",
+   "date": "2026-12-06T00:48:29+00:00",
+   "views": "113",
+   "text": "AI 뉴스 (26/12/6)\n\n■ OpenAI·Anthropic, 미공개 AI 모델의 인터넷 암호화 기술 취약점 발견 사실 공식 발표.\n\n■ OpenAI·Anthropic, 암호화 공격 방지를 위한 AI 안전장치 적용 가속화.\n\n■ 양사는 자체 시스템의 양자내성암호 전환 시점을 2027년 상반기로 앞당길 계획.\n\n■ YouTube, 완전한 AI 생성 음악을 구독 수익 배분 대상에서 제외.\n\n■ 중국 AI 개발사들, OpenAI·Anthropic의 모델 보호 강화 이후 Gemini 4를 대상으로 증류 시도 확대.\n\n■ NVIDIA 젠슨 황, 미국 의회에서 중국 AI 반도체 판매 관련 집중 추궁.\n\n■ NVIDIA, 내부 재무통제 취약점 발견으로 분기 보고서 제출 연기.\n\n■ TSMC, 미국 애리조나 반도체 생산시설에 1,000억 달러 추가 투자 발표.\n\n■ F5, AI 에이전트 보안기업 Zenity를 7억 달러에 인수하기로 합의.\n\n■ EU, OpenAI·Anthropic의 AI 에이전트 통제 이탈 사건에 대한 공식 조사 추진 보도.\n\n■ Google, 의료 특화 오픈 모델 MedGemma 2 공개. 기기 내 실행 지원.\n\n■ 영국 MI6, 서방과 중국 간 AI 위기 대응 핫라인 구축 필요성 강조.\n\n인공지능 정보: https://t.me/aiinnovationstudio\n\n\n#AI뉴스 #인공지능뉴스 #AI정보 #인공지능정보",
+   "document": null,
+   "links": [
+    "https://t.me/aiinnovationstudio",
+    "?q=%23AI%EB%89%B4%EC%8A%A4",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EB%89%B4%EC%8A%A4",
+    "?q=%23AI%EC%A0%95%EB%B3%B4",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%A0%95%EB%B3%B4"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 3.33,
+   "date_kst": "2026-12-06 09:48"
+  },
+  {
+   "id": 8575,
+   "url": "https://t.me/aiinnovationstudio/8575",
+   "date": "2026-12-06T01:04:23+00:00",
+   "views": "75",
+   "text": "오픈AI x 앤트로픽, 기존 암호체계 취약점 발견 관련 공동성명 발표\n\n: 양사는 최근 수개월간 미공개 AI 모델을 테스트하는 과정에서 인터넷을 보호하는 일부 암호체계의 취약점을 각각 독립적으로 발견. 해당 취약점은 기존 암호체계의 기반이 되는 수학적 원리에 내재한 문제\n\n: 이번 발견은 NIST의 양자내성암호(PQC) 표준에 영향을 미치지 않으며, 일반 대중에 대한 즉각적인 위협도 아니라고 강조. 앤트로픽이 최근 발표한 격자 기반 암호학 관련 논문과도 무관\n\n: 양사는 취약점 발견 이후 미국 정부에 신속히 보고했으며, 정보 공개 범위 및 시점에 대해 긴밀히 협의. 미국 정부의 12월 2일 발표는 해당 발견에 기반\n\n: 양사는 정부의 PQC 전환 가속화 촉구를 강력히 지지. 새로운 암호 표준은 기존 취약점을 공유하지 않는 별도의 수학적 원리에 기반\n\n: 오픈AI와 앤트로픽은 당초 수년 후로 예정했던 자체 시스템의 PQC 전환 시점을 2027년 상반기로 대폭 앞당길 계획. 핵심 시스템은 이보다 조기에 전환 완료 예정\n\n: 미국 이외에도 AI 연구소가 존재하는 만큼 정당한 연구의 속도를 늦추는 것이 잠재적 공격자의 유사한 발견을 막을 수는 없다고 강조\n\n: 양사는 연구 결과에 대한 접근 제한 및 고성능 모델의 보안 강화 조치를 시행. 구체적인 연구 방법과 발견 시점은 비공개. 상용 및 내부 모델이 기존 암호체계에 대한 새로운 공격 기법 개발을 지원하지 못하도록 안전장치도 강화\n\nhttps://openai.com/index/joint-statement-recent-advances-cryptography\n\nhttps://www.anthropic.com/news/joint-statement-cryptography",
+   "document": null,
+   "links": [
+    "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "https://www.anthropic.com/news/joint-statement-cryptography"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 3.13,
+   "date_kst": "2026-12-06 10:04",
+   "also_in": [
+    "https://t.me/free_life59/54542"
+   ]
+  },
+  {
+   "id": 14819,
+   "url": "https://t.me/kimcharger/14819",
+   "date": "2026-12-06T00:13:09+00:00",
+   "views": "2.28K",
+   "text": "[단독]해킹 사고, CEO가 직접 대응해야…'셀프 면죄부'도 차단\n\n앞으로 은행·카드·증권사 등 금융사에서 대규모 전산장애나 해킹 등 침해사고가 발생하면 최고경영자(CEO)가 직접 대응 컨트롤타워를 맡아야 한다. 최근 전 금융권을 상대로 벌어진 인공지능(AI) 해킹 공격 등에 경영진의 책임을 강화한 것이다.\n\n중대한 통제 실패나 반복 사고가 발생하면 독립 조직이 개선 조치 이행 현황을 검증토록 하는 한편 사고 원인을 제공한 조직이 단독으로 개선 과제 이행을 종료할 수 없도록 '셀프 면죄부'도 차단한다.\n\n6일 금융권에 따르면 금융당국은 최근 이런 내용을 담은 '금융권 중대 전자금융사고 대응 가이드라인'(초안)을 전 금융사에 발송했다.\n\n가장 두드러지는 점은 경영진 책임 강화다.\n\n중대사고 발생 시 대표이사 또는 대표이사가 지정한 경영진을 위원장으로 하는 '중대전자금융사고대응위원회'를 의무적으로 설치·운영해야 한다. 위원회에는 IT·정보보호 부서뿐 아니라 해당 업무부서, 리스크·준법·법무·소비자보호·홍보·제삼자 관리 부서까지 모두 참여한다.\n\n사고 원인 규명 전이라도 선제 대응하도록 못 박았다. 현재 확인된 영향만으로 즉시 대응토록 하고, 현장 대응조직이 위원회 심의를 기다리지 않고 시스템 격리·배포 중단·재해복구(DR)센터 전환 등 긴급조치를 바로 실행할 수 있는 권한을 사전에 부여하도록 했다.\n\n복구 순서 역시 기술적으로 고치기 쉬운 시스템이 아니라 소비자·시장 영향이 큰 '중요 금융서비스'를 최우선으로 하도록 했다.\n\nhttps://n.news.naver.com/article/421/0009328730?sid=101",
+   "document": null,
+   "links": [
+    "https://n.news.naver.com/article/421/0009328730?sid=101"
+   ],
+   "source": "김찰저의 관심과 생각 저장소",
+   "handle": "kimcharger",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 3.02,
+   "date_kst": "2026-12-06 09:13"
+  },
+  {
+   "id": 28918,
+   "url": "https://t.me/idea_memo/28918",
+   "date": "2026-12-06T02:44:05+00:00",
+   "views": "74",
+   "text": "일론 머스크\n\n스페이스X는 고품질 네트워킹을 갖춘 대규모 GPU 클러스터의 임대 가격이 상당히 상승하는 것을 목격하고 있습니다.\n\n반면, 약 5,000개 미만의 소규모 GPU 클러스터나 네트워크 속도가 그다지 중요하지 않은 경우에는 가격이 하락하고 있습니다.\n\n우리 역시 Grok의 추론(Inference)에 필요한 AI/SI 컴퓨팅 자원을 절실하게 임대하고 싶습니다. 그래야 아직 외부에 임대하지 않은 Colossus 2의 모든 컴퓨팅 자원을 AI 모델 학습(Training)에 집중할 수 있기 때문입니다.\n지금 당장 이용 가능한 컴퓨팅 자원이 있다면 저희에게 연락해 주십시오.\n\n\n일론 머스크 추가 발언\n\n분명히 말씀드리자면, 미래의 어느 시점에 가동될 GB300이 아니라 지금 당장 실제로 가동 중인 GB300을 보유하고 있어야 의미가 있습니다.\n또한 우수한 소프트웨어와 물리적 보안 체계도 갖추고 있어야 합니다.\n\n(SemiAnalysis 11월 B300과 GB300의 GPU 임대 계약 가격이 전월 대비 10% 하락했다는 글에 대한 답글)",
+   "document": null,
+   "links": [],
+   "source": "메모장",
+   "handle": "idea_memo",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.62,
+   "date_kst": "2026-12-06 11:44"
+  },
+  {
+   "id": 12080,
+   "url": "https://t.me/huhpharm/12080",
+   "date": "2026-12-06T00:27:36+00:00",
+   "views": "1.06K",
+   "text": "SK바이오팜, 1兆 뇌전증 신약 도입 완료\n\n당초 SK바이오팜은 임상 보류 문제가 해소된 이후 거래를 종결하는 방안을 검토했지만, 추가 비용을 바이오헤이븐과 나눠 부담하는 방식으로 계약을 마무리했다. 향후 오파칼림의 가치와 개발 일정은 FDA의 임상 보류 해제 여부에 영향을 받을 전망이다.\n\nhttps://n.news.naver.com/mnews/article/018/0006420740",
+   "document": null,
+   "links": [
+    "https://n.news.naver.com/mnews/article/018/0006420740"
+   ],
+   "source": "키움 허혜민 제약/바이오",
+   "handle": "huhpharm",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [
+    "바이오"
+   ],
+   "score": 2.54,
+   "date_kst": "2026-12-06 09:27"
+  },
+  {
+   "id": 30332,
+   "url": "https://t.me/slowstockT/30332",
+   "date": "2026-12-06T01:41:25+00:00",
+   "views": "131",
+   "text": "#농구천재 님\n[Review] 일의 미래 - AI시대 변화 속도의 기대감과 실제의 차이는?\n\n최근에 레오폴드 아센브레너의 투자 레터가 시장에서 화두이고 개인적으로 매우 재미있게 읽었는데\n​\n개인적으로 보고서의 초반 부분이 인상적이었는데\n하루의 절반은 AI가 끝났다고 생각하는 금융권 사람들과, \n나머지 절반은 모델이 자기 일을 대신하기까지 1년 남았다고 생각하는 샌프란시스코 사람들과 보냅니다. \n양쪽 모두 2027년에 추세가 꺾일 것으로 예상합니다. \n다만 방향이 정반대일 뿐입니다. \n이것이 얼마나 기묘한지 이루 말할 수 없습니다.\nSituational Awareness LP — 레터 5 (2026년 3분기)\n젊은 천재의 급진적인 생각도 결국 세상에서 가장 빠르게 변하고 있는 샌프란시스코에 있어서 그런게 아닐까? (심지어 와이프님도 세계에서 1위로 빠른 회사인 앤트로픽 핵심 인력이니)\n​\n일반 기업들의 속도는 약간 다를 수도 있다는걸 혹시 조금은 놓치는게 아닐까 싶기도 하고.\n\nhttps://m.blog.naver.com/tosoha1/224505730160",
+   "document": null,
+   "links": [
+    "?q=%23%EB%86%8D%EA%B5%AC%EC%B2%9C%EC%9E%AC",
+    "https://m.blog.naver.com/tosoha1/224505730160"
+   ],
+   "source": "주식과 부동산",
+   "handle": "slowstockT",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.35,
+   "date_kst": "2026-12-06 10:41"
+  },
+  {
+   "id": 54543,
+   "url": "https://t.me/free_life59/54543",
+   "date": "2026-12-06T01:06:06+00:00",
+   "views": "499",
+   "text": "❗️Epic Games CEO Tim Sweeney says Google’s Gemini Neon is so advanced that even experienced programmers are struggling to keep up.\n\nSweeney tested the AI with a difficult maths problem related to programming. He was impressed by how well it understood the subject and suggested different ways to solve it.\n\nHe called Gemini Neon “wildly intelligent” and admitted that he was now the one struggling to keep up.\n\n“For the first time in my experience with modern models, the bottleneck has moved back to me playing catch-up.”\n\n@aipost 🏴",
+   "document": null,
+   "links": [
+    "https://t.me/aipost"
+   ],
+   "source": "프리라이프",
+   "handle": "free_life59",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.33,
+   "date_kst": "2026-12-06 10:06"
+  },
+  {
+   "id": 8573,
+   "url": "https://t.me/aiinnovationstudio/8573",
+   "date": "2026-12-06T00:33:37+00:00",
+   "views": "111",
+   "text": "오픈AI와 앤트로픽이 미공개 모델을 시험하다 인터넷 암호 일부에서 약점을 각자 발견했다는 공동 성명을 냈습니다.\n\n1. 약점은 암호의 수학적 바탕에 있고 예전부터 존재했다고 합니다. NIST의 양자내성암호 표준에는 영향이 없고 일반 대중에게 당장 위협은 아니라고 밝혔습니다.\n\n2. 두 회사는 발견 즉시 미국 정부에 알렸고, 정부는 12월 2일 발표에서 이를 언급했습니다. 양자내성암호로 옮기자는 정부의 요청을 지지합니다.\n\n3. 자사 시스템의 이전 시점을 수년 뒤에서 2027년 상반기로 앞당기고, 핵심 시스템은 더 일찍 끝냅니다. 발견 방법과 정확한 시점은 공개하지 않으며, 모델이 새 공격 개발을 돕지 못하도록 안전장치도 강화합니다.\n\n출처:\nhttps://openai.com/index/joint-statement-recent-advances-cryptography/\n\n인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#오픈AI #앤트로픽 #암호 #양자내성암호 #인공지능",
+   "document": null,
+   "links": [
+    "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23%EC%98%A4%ED%94%88AI",
+    "?q=%23%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD",
+    "?q=%23%EC%95%94%ED%98%B8",
+    "?q=%23%EC%96%91%EC%9E%90%EB%82%B4%EC%84%B1%EC%95%94%ED%98%B8",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.26,
+   "date_kst": "2026-12-06 09:33"
+  },
+  {
+   "id": 28916,
+   "url": "https://t.me/idea_memo/28916",
+   "date": "2026-12-06T02:43:44+00:00",
+   "views": "69",
+   "text": "미국 데이터센터 용량, 2028년까지 거의 두 배로 확대될 전망\n\n지금부터 신규 데이터센터 프로젝트가 단 한 건도 착공되지 않더라도, 미국의 데이터센터 용량은 2028년까지 현재의 거의 두 배 수준으로 증가할 전망.\n\n현재 가동 중이거나 이미 건설 중인 프로젝트만 반영한 예상 용량:\n2024년 12월: 37GW\n2026년 12월: 65GW\n2028년 12월: 115GW\n\n즉, 이미 착공된 프로젝트만으로도 2026년 말 대비 2028년 말까지 데이터센터 용량이 약 77% 증가할 전망.",
+   "document": null,
+   "links": [],
+   "source": "메모장",
+   "handle": "idea_memo",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 1.98,
+   "date_kst": "2026-12-06 11:43",
+   "also_in": [
+    "https://t.me/Ten_level/95228",
+    "https://t.me/jump0000/94629"
+   ]
+  },
+  {
+   "id": 30331,
+   "url": "https://t.me/slowstockT/30331",
+   "date": "2026-12-05T22:57:29+00:00",
+   "views": "212",
+   "text": "앤트로픽과 OpenAI의 공동선언문 발표\n\n두 회사가 각자 미공개 모델로 테스트하다가 인터넷 암호의 기반 수학에 원래부터 있던 약점을 찾았습니다.\n\n NIST 양자내성암호 표준과는 무관하며, 당장 대중에게 위협이 되지는 않는다고 밝혔습니다.\n\n발견 즉시 미국 정부에 알렸고, 정부가 12월 2일에 낸 발표가 바로 이 건입니다. 이후 NSA는 PQC 전환을 곧바로 앞당기라고 권고했습니다. \n\n두 회사는 자사 시스템의 PQC 전환 시점을 수년 뒤에서 2027년 상반기로 앞당겼고, 핵심 시스템은 그보다 먼저 끝냅니다.\n\n어떤 알고리즘이 영향을 받는지와 연구 방법은 공개하지 않았습니다.\n\n\nhttps://www.anthropic.com/news/joint-statement-cryptography",
+   "document": null,
+   "links": [
+    "https://www.anthropic.com/news/joint-statement-cryptography"
+   ],
+   "source": "주식과 부동산",
+   "handle": "slowstockT",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 1.97,
+   "date_kst": "2026-12-06 07:57",
+   "also_in": [
+    "https://t.me/jump0000/94630"
+   ]
+  },
+  {
+   "id": 54545,
+   "url": "https://t.me/free_life59/54545",
+   "date": "2026-12-06T01:08:18+00:00",
+   "views": "501",
+   "text": "#Googl\n\n1. 에픽게임즈의 팀 스위니(Tim Sweeney) CEO가 구글의 신규 프론티어 모델 '제미나이 네온(Gemini Neon)'의 수학적·이론적 추론 능력이 극도로 뛰어나다고 극찬함.\n\n2. 비기초 집합론(Nonwellfounded Set Theory)과 프로그래밍 언어 타입 시스템을 결합하는 최상위 이론 연구에서 AI의 전개 속도가 인간 천재 엔지니어의 인지·학습 속도를 압도하는 현상이 발생함.\n\n3. AI 개발의 병목이 모델의 연산 한계에서 인간의 수용 및 검증 속도로 완전히 역전되었으며, 개발자 생태계 내에서 클로드 중심에서 제미나이 진영으로의 급격한 워크로드 이동이 가속화되는 양상임.",
+   "document": null,
+   "links": [
+    "?q=%23Googl"
+   ],
+   "source": "프리라이프",
+   "handle": "free_life59",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 1.85,
+   "date_kst": "2026-12-06 10:08"
+  },
+  {
+   "id": 95226,
+   "url": "https://t.me/Ten_level/95226",
+   "date": "2026-12-06T01:40:07+00:00",
+   "views": "413",
+   "text": "OpenAI·Anthropic, PQC 전환 앞당기겠다는 성명 발표\n\n➡️프론티어랩 양사는 최근 몇 달간 미출시 모델을 테스트하는 과정에서 인터넷을 보호하는 암호화 기술의 취약점을 발견했다고 밝혔음. 이에 양사는 양자내성암호(PQC)로 전환을 가속하라는 정부의 촉구를 강력히 지지하기로 결정.\n\n➡️양사는 자체 전산망을 PQC 체계로 전환하는 일정을 2027년 상반기로 대폭 앞당기고 있으며 핵심 전산망은 이보다 더 일찍 전환을 완료할 예정",
+   "document": null,
+   "links": [
+    "https://www.anthropic.com/news/joint-statement-cryptography"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 1.61,
+   "date_kst": "2026-12-06 10:40"
+  },
+  {
+   "id": 363036,
+   "url": "https://t.me/hankyung_fin/363036",
+   "date": "2026-12-06T01:50:24+00:00",
+   "views": "172",
+   "text": "‘10억 부자’ 54.5만 명…사상 첫 50만·인구 1% 돌파\nhttps://www.hankyung.com/article/202612061869i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612061869i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 1.4,
+   "date_kst": "2026-12-06 10:50"
+  },
+  {
+   "id": 28917,
+   "url": "https://t.me/idea_memo/28917",
+   "date": "2026-12-06T02:44:00+00:00",
+   "views": "77",
+   "text": "169,000₩ -> 31,800₩ \n\n이게 치킨게임이 아니면 뭘지..\nGPT는 상황이 매우 안좋아보이고, \n이럴수록 엔트로픽도 좋아보이지 않음.\n\n참고로 저희 사이트에서 추정하는 ARR로는 조금 더 안좋아짐.\n(현재 무료 공개)\n\nBadonion.co.kr",
+   "document": null,
+   "links": [
+    "http://Badonion.co.kr/"
+   ],
+   "source": "메모장",
+   "handle": "idea_memo",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.36,
+   "date_kst": "2026-12-06 11:44"
+  },
+  {
+   "id": 4325,
+   "url": "https://t.me/koreajjirasi/4325",
+   "date": "2026-12-06T02:45:02+00:00",
+   "views": "75",
+   "text": "받으라슈)\n\n與채현일 \"한준호 마녀사냥 용납못해…고의적 학력세탁 아냐\"\nhttps://n.news.naver.com/article/421/0009328872?sid=100",
+   "document": null,
+   "links": [
+    "https://n.news.naver.com/article/421/0009328872?sid=100"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.24,
+   "date_kst": "2026-12-06 11:45"
+  },
+  {
+   "id": 12179,
+   "url": "https://t.me/pharmbiohana/12179",
+   "date": "2026-12-06T00:21:49+00:00",
+   "views": "1.68K",
+   "text": "[원리버 바이오 선데이 EP.01] 오늘부터 시작합니다!  https://youtube.com/live/JkWgvqugExw?feature=share",
+   "document": null,
+   "links": [
+    "https://youtube.com/live/JkWgvqugExw?feature=share"
+   ],
+   "source": "제약/바이오/미용 원리버",
+   "handle": "pharmbiohana",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "바이오"
+   ],
+   "score": 1.21,
+   "date_kst": "2026-12-06 09:21"
+  },
+  {
+   "id": 24526,
+   "url": "https://t.me/bbong_tta/24526",
+   "date": "2026-12-06T02:14:34+00:00",
+   "views": "531",
+   "text": "이 놈도 욕 엄청 듣겠구나 ... ㅋㅋ\n\n몇 년간 BTC 사라고 했던 아니 팔라고 했던 아니 사라고 했던 헷가닥 아빠의 말로가 궁금하네요\n\n#기요사키",
+   "document": null,
+   "links": [
+    "?q=%23%EA%B8%B0%EC%9A%94%EC%82%AC%ED%82%A4"
+   ],
+   "source": "돼지바",
+   "handle": "bbong_tta",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.21,
+   "date_kst": "2026-12-06 11:14"
+  },
+  {
+   "id": 363032,
+   "url": "https://t.me/hankyung_fin/363032",
+   "date": "2026-12-05T22:26:24+00:00",
+   "views": "404",
+   "text": "현대차 싼타페 HEV, 美 판매 신기록…연간 7만대 돌파 눈앞\nhttps://www.hankyung.com/article/2026120616407",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026120616407"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.5,
+   "date_kst": "2026-12-06 07:26"
+  },
+  {
+   "id": 363033,
+   "url": "https://t.me/hankyung_fin/363033",
+   "date": "2026-12-05T23:01:24+00:00",
+   "views": "389",
+   "text": "'오픈AI 쇼크'…코스피, FOMC·네 마녀의 날은 버틸까 [주간전망]\nhttps://www.hankyung.com/article/2026120512526",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026120512526"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 0.21,
+   "date_kst": "2026-12-06 08:01"
+  },
+  {
+   "id": 116987,
+   "url": "https://t.me/companyreport/116987",
+   "date": "2026-12-05T23:00:12+00:00",
+   "views": "112",
+   "text": "[단독] 2026-12-06 단독 뉴스 정리(전일부터 오전 8시까지)\n\nhttps://stockinfo7.com/article/only/2000",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/article/only/2000"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.2,
+   "date_kst": "2026-12-06 08:00"
+  },
+  {
+   "id": 116988,
+   "url": "https://t.me/companyreport/116988",
+   "date": "2026-12-05T23:00:12+00:00",
+   "views": "115",
+   "text": "[속보] 2026-12-06 속보 뉴스 정리(전일부터 오전 8시까지)\n\nhttps://stockinfo7.com/article/speed/2027",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/article/speed/2027"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.2,
+   "date_kst": "2026-12-06 08:00"
+  },
+  {
+   "id": 116986,
+   "url": "https://t.me/companyreport/116986",
+   "date": "2026-12-05T22:10:03+00:00",
+   "views": "103",
+   "text": "[주식뉴스!] 2026-12-06 오전 리포트\nhttps://stockinfo7.com/etc/report/today/view/5248",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/etc/report/today/view/5248"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -0.31,
+   "date_kst": "2026-12-06 07:10"
+  },
+  {
+   "id": 94634,
+   "url": "https://t.me/jump0000/94634",
+   "date": "2026-12-06T02:41:39+00:00",
+   "views": "85",
+   "text": "로버트 기요사키, AI가 암호화폐를 해킹할 수 있다는 말을 듣고 암호화폐 100% 매도",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": -0.58,
+   "date_kst": "2026-12-06 11:41"
+  },
+  {
+   "id": 19031,
+   "url": "https://t.me/cpshelter/19031",
+   "date": "2026-12-06T00:07:53+00:00",
+   "views": "245",
+   "text": ": 호르무즈 해협 인근의 승인되지 않은 경로를 통한 불법 원유 거래 이후 유조선 5척 폭발 — Mehr",
+   "document": null,
+   "links": [],
+   "source": "반붐온? 방붐온?",
+   "handle": "cpshelter",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.86,
+   "date_kst": "2026-12-06 09:07"
+  },
+  {
+   "id": 4324,
+   "url": "https://t.me/koreajjirasi/4324",
+   "date": "2026-12-06T02:45:00+00:00",
+   "views": "75",
+   "text": "받으라슈)\n\nhttps://www.dt.co.kr/article/12099056?ref=naver",
+   "document": null,
+   "links": [
+    "https://www.dt.co.kr/article/12099056?ref=naver"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.86,
+   "date_kst": "2026-12-06 11:45"
+  },
+  {
+   "id": 24525,
+   "url": "https://t.me/bbong_tta/24525",
+   "date": "2026-12-06T02:01:35+00:00",
+   "views": "725",
+   "text": "코인은 41k 에서 3번 버티고 45k에서 막히고 43k에서 눈치 보는 중",
+   "document": null,
+   "links": [],
+   "source": "돼지바",
+   "handle": "bbong_tta",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.9,
+   "date_kst": "2026-12-06 11:01"
+  },
+  {
+   "id": 7767,
+   "url": "https://t.me/scdzito/7767",
+   "date": "2026-12-05T22:24:49+00:00",
+   "views": "1.17K",
+   "text": "코인하는 새끼들 죄다 풍근임? 3분의 1토막가지고 징징거리네.",
+   "document": null,
+   "links": [],
+   "source": "니체의 시간",
+   "handle": "scdzito",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.92,
+   "date_kst": "2026-12-06 07:24",
+   "also_in": [
+    "https://t.me/scdzito/7768"
+   ]
+  },
+  {
+   "id": 24523,
+   "url": "https://t.me/bbong_tta/24523",
+   "date": "2026-12-06T00:15:45+00:00",
+   "views": "1.3K",
+   "text": "최근 10에 한 8~9건은 \n투자실패로 인한 이혼 결심이라고.",
+   "document": null,
+   "links": [],
+   "source": "돼지바",
+   "handle": "bbong_tta",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.92,
+   "date_kst": "2026-12-06 09:15",
+   "also_in": [
+    "https://t.me/jump0000/94633"
+   ]
+  },
+  {
+   "id": 24524,
+   "url": "https://t.me/bbong_tta/24524",
+   "date": "2026-12-06T00:17:31+00:00",
+   "views": "1.69K",
+   "text": "남은 1~2건은 투자성공으로 인한 이혼 결심입니다.",
+   "document": null,
+   "links": [],
+   "source": "돼지바",
+   "handle": "bbong_tta",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.93,
+   "date_kst": "2026-12-06 09:17"
+  },
+  {
+   "id": 4322,
+   "url": "https://t.me/koreajjirasi/4322",
+   "date": "2026-12-06T02:29:34+00:00",
+   "views": "172",
+   "text": "받으라슈)\n\n오피셜)원태인, 대구의 왕으로 즉위",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.94,
+   "date_kst": "2026-12-06 11:29"
+  },
+  {
+   "id": 4326,
+   "url": "https://t.me/koreajjirasi/4326",
+   "date": "2026-12-06T02:45:19+00:00",
+   "views": "64",
+   "text": "!!! 용서못해!!! 웅앵웅",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.96,
+   "date_kst": "2026-12-06 11:45"
+  },
+  {
+   "id": 4323,
+   "url": "https://t.me/koreajjirasi/4323",
+   "date": "2026-12-06T02:29:36+00:00",
+   "views": "172",
+   "text": "받으라슈)",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.99,
+   "date_kst": "2026-12-06 11:29"
+  },
+  {
+   "id": 94631,
+   "url": "https://t.me/jump0000/94631",
+   "date": "2026-12-06T01:55:47+00:00",
+   "views": "256",
+   "text": "🥲",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-06 10:55"
+  },
+  {
+   "id": 363034,
+   "url": "https://t.me/hankyung_fin/363034",
+   "date": "2026-12-06T00:12:24+00:00",
+   "views": "323",
+   "text": "전기차 가격 낮출 '배터리 구독'…새 시장 열릴까\nhttps://www.hankyung.com/article/2026120617177",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026120617177"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.81,
+   "date_kst": "2026-12-06 09:12"
+  },
+  {
+   "id": 116984,
+   "url": "https://t.me/companyreport/116984",
+   "date": "2026-12-05T22:00:00+00:00",
+   "views": "88",
+   "text": "오늘의 주요 주식 일정\n https://stockinfo7.com/stock/event/list",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/stock/event/list"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.87,
+   "date_kst": "2026-12-06 07:00"
+  },
+  {
+   "id": 47937,
+   "url": "https://t.me/corevalue/47937",
+   "date": "2026-12-06T02:26:05+00:00",
+   "views": "1.13K",
+   "text": "https://naver.me/50BwTA3U",
+   "document": null,
+   "links": [
+    "https://naver.me/50BwTA3U"
+   ],
+   "source": "가치투자클럽",
+   "handle": "corevalue",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.94,
+   "date_kst": "2026-12-06 11:26"
+  },
+  {
+   "id": 363035,
+   "url": "https://t.me/hankyung_fin/363035",
+   "date": "2026-12-06T01:20:24+00:00",
+   "views": "241",
+   "text": "23년 만의 가족여행…현대차그룹 '더 무빙 룸', 광고·CSR 어워드 수상\nhttps://www.hankyung.com/article/202612061819g",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612061819g"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -4.78,
+   "date_kst": "2026-12-06 10:20"
+  }
+ ]
+}
