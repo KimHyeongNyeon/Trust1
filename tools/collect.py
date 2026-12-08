@@ -24,7 +24,7 @@ import yaml
 from bs4 import BeautifulSoup
 
 sys.path.insert(0, os.path.dirname(__file__))
-from tg_fetch import fetch as tg_fetch  # noqa: E402
+from tg_fetch import fetch as tg_fetch, fetch_by_embed, PreviewOff  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KST = dt.timezone(dt.timedelta(hours=9))
@@ -147,6 +147,19 @@ def collect_linked_blogs(posts, limit=40):
     return out, err, {f"{k[0]}/{k[1]}": v for k, v in shared.items()}
 
 
+def last_seen_id(handle):
+    """digest/raw/*.json 에 남은 해당 채널의 가장 큰 글 번호 (대체 수집 시작점)."""
+    raw_dir = os.path.join(ROOT, "digest", "raw")
+    best = None
+    rx = re.compile(rf"https://t\.me/{re.escape(handle)}/(\d+)")
+    for f in os.listdir(raw_dir) if os.path.isdir(raw_dir) else []:
+        if f.endswith(".json"):
+            for m in rx.finditer(open(os.path.join(raw_dir, f), encoding="utf-8").read()):
+                n = int(m.group(1))
+                best = n if best is None or n > best else best
+    return best
+
+
 def since_last_run(now):
     """직전 정리 이후 시간(+15분 겹침). 직전 기록이 없으면 24시간."""
     raw_dir = os.path.join(ROOT, "digest", "raw")
@@ -185,6 +198,19 @@ def main():
     for src in cfg.get("telegram", []):
         try:
             items = tg_fetch(src["handle"], hours / 24, 300)
+        except PreviewOff as e:
+            # 웹 미리보기가 꺼진 채널: 글 번호를 하나씩 열고, 본문이 가려진 글은 공개 원출처에서 가져옴
+            start = last_seen_id(src["handle"])
+            if start is None:
+                errors.append({"source": src["handle"], "error": f"{e}; 이전 글 번호 기록이 없어 대체 수집 불가"})
+                continue
+            try:
+                items, st = fetch_by_embed(src["handle"], hours / 24, start)
+            except Exception as e2:
+                errors.append({"source": src["handle"], "error": f"{e}; 대체 수집 실패: {e2}"[:300]})
+                continue
+            errors.append({"source": src["handle"], "error": "웹 미리보기 꺼짐 → 글별 위젯으로 대체 수집",
+                           "fallback": st})
         except Exception as e:
             errors.append({"source": src["handle"], "error": str(e)})
             continue
