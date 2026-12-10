@@ -92,10 +92,13 @@ python3 tools/collect.py --out digest/raw/DATE.json
 - **지수·주가 수치**는 네이버 시세 API로 대조합니다.
   - 지수: `https://m.stock.naver.com/api/index/{KOSPI|KOSDAQ}/price?pageSize=7&page=1`
   - 종목: `https://m.stock.naver.com/api/stock/{종목코드}/price?pageSize=6&page=1`
-  - **종가 주의**(2026-12-09 추가): 당일 `price`·`basic` 값은 NXT 애프터마켓(20:00 종료) 거래가 섞여 20시 이후까지 바뀔 수 있습니다.
-    - 확정 KRX 종가는 `https://m.stock.naver.com/api/stock/{종목코드}/integration`의 `dealTrendInfos`(bizdate, closePrice)로 확인합니다.
-    - `basic`의 전일 대비 값은 NXT 종가 기준일 수 있으니 쓰지 않고, 등락률은 확정 종가로 직접 계산합니다.
-    - 오후 정리의 당일 종가는 '잠정'으로 표시하고, 다음 정리에서 확정치와 대조해 다르면 정정합니다.
+  - **종가 주의**(2026-12-09 추가, 2026-12-10 수정): 네이버 `price`·`integration`(dealTrendInfos)의 일별 `closePrice`는 KRX 종가가 아니라, NXT 애프터마켓(20:00 종료)까지 반영한 최종 체결가입니다.
+    - 각 행의 `compareToPreviousClosePrice`는 KRX 기준가(=전일 KRX 종가) 대비 값입니다.
+    - **KRX 종가**는 다음 거래일 `https://m.stock.naver.com/api/stock/{종목코드}/integration`의 `totalInfos` 중 '전일'(lastClosePrice) 값으로 확인합니다.
+      - 과거 날짜는 다음 날 행의 `closePrice − compareToPreviousClosePrice`로 구합니다.
+    - 장중 등락률은 `basic`의 `fluctuationsRatio`(KRX 기준가 대비)를 그대로 씁니다.
+    - 오후 정리의 당일 종가는 '잠정'으로 표시하고, 다음 정리에서 '전일' 값과 대조해 다르면 정정합니다.
+    - 검증 사례(12/9): 키움 데일리의 한미약품 +3.13%, 한올바이오파마 +3.71%, 디앤디파마텍 -6.02%가 이 방법으로 구한 값과 일치했습니다.
 - **공시(DART)**: 공시를 인용한 글은 원문과 대조합니다. 관심 종목은 정리 때마다 최근 공시 목록을 확인합니다.
   - `python3 tools/dart.py list <회사명> <YYYYMMDD시작>`: 공시 목록(접수일·rcpNo·보고서명)
   - `python3 tools/dart.py read <rcpNo> [섹션키워드]`: 본문, `grep <rcpNo> <키워드>`: 키워드 문맥
