@@ -1,0 +1,1038 @@
+{
+ "generated_at": "2026-12-13T11:50:37.996582+09:00",
+ "window_hours": 6.0,
+ "n_posts": 55,
+ "errors": [
+  {
+   "source": "scrapscraptruth",
+   "error": "웹 미리보기 꺼짐 → 글별 위젯으로 대체 수집",
+   "fallback": {
+    "scanned_from": 41574,
+    "hidden": 0,
+    "resolved": 0,
+    "unresolved": 0,
+    "unresolved_from": {},
+    "last_id": 41574,
+    "last_url": "https://t.me/scrapscraptruth/41574"
+   }
+  }
+ ],
+ "naver_blog_links": {
+  "tosoha1/224513704105": [
+   "https://t.me/slowstockT/30395",
+   "https://t.me/jump0000/95830"
+  ]
+ },
+ "posts": [
+  {
+   "id": 95810,
+   "url": "https://t.me/jump0000/95810",
+   "date": "2026-12-13T01:42:23+00:00",
+   "views": "147",
+   "text": "J.P. Morgan: 글로벌 메모리 시장 \n\n장기 사이클 관점은 유효하며, AI가 사이클 전반의 높은 수익성을 견인\n\n-2027년 공급 부족 이후 2028년 수급이 보다 균형을 이루는 흐름을 반영해 글로벌 메모리 모델(GMM)을 업데이트함.\n\n-이번 수정은 메모리 업황 자체의 요인에 따른 것이며, 탑다운(Top-down) 관점의 AI 하드웨어 설비투자(Capex) 전망 변화에 따른 것이 아님.\n\n-가파른 가격 상승 이후 기기당 메모리 탑재량(콘텐츠) 증가세에 역풍이 예상됨. 이에 따라 AI 시스템의 탑재량 증가 속도는 둔화되고, 비(非)AI 시스템의 성장세는 부진할 것으로 가정함. 결과적으로 DRAM과 NAND 모두 2년간의 공급 부족을 거친 뒤 균형 또는 소폭의 공급 과잉 상태로 전환될 전망임.\n\n-다만 이러한 변화가 기존 투자 논리를 훼손하지는 않음. 장기공급계약(LTA)과 구조적으로 높아진 서버 컴퓨팅 비중 덕분에, 사이클 전반에 걸친 마진은 과거 하락기(2018년 하반기~2019년, 2022년 상반기~2023년 상반기)보다 훨씬 높은 수준을 유지할 것으로 판단함.\n\n-단기 주가 변동성은 지속될 수 있으나, 향후 2년간 40%를 웃도는 총주주수익률(TSR)이 현 주가에는 과도하게 할인되어 있음. 메모리 섹터에 대한 비중확대(OW) 의견을 유지함.\n\n\n1. 가격 전망: 2027년 상반기 정점 도달 및 NAND 우선 조정\n\n가격 모멘텀 둔화: 가격은 2027년 상반기에 정점을 찍고 2분기부터 상승세가 약화되며, 하반기부터는 작은 수급 변화에도 점점 더 민감하게 반응할 전망임.\n\nNAND 및 소비자가전(CE) 취약: 중국 시장과 비(非)중국 시장 간의 수급 불균형 때문에 NAND와 소비자가전 부문이 가장 먼저, 크게 영향을 받을 것으로 보임.\n\n우려보다 완만한 조정: 시장 일각의 비관론(2028년 전년 대비 50% 이상 하락)과 달리 조정 폭은 완만할 전망임. 장기공급계약(LTA)이 비트(bit) 기준으로 DRAM의 50%, NAND의 40% 이상을 커버하고 있으며, AI 시스템의 메모리 업그레이드 수요도 이어지기 때문임.\n\n\n연간 평균판매가격(ASP) 변동률 전망 (2027년 / 2028년, 전년 대비):\n범용 DRAM: +38% / -10%\nHBM: +96% / +15%\nNAND: +24% / -23%\n\n\n2. 높은 수익성을 지지하는 요인과 남은 과제\n사이클 전반의 높은 수익성을 뒷받침하는 세 가지 요인은 다음과 같음.\n\n장기공급계약(LTA): 선수금을 포기하는 비용이 시장가와의 격차보다 크기 때문에 고객사들이 계약을 이행할 것으로 예상함.\n\n 2027년 하반기~2028년은 LTA 메커니즘의 첫 실질적 시험대가 될 것이며, 그 결과가 밸류에이션 배수(멀티플) 확장의 핵심 동력이 될 수 있음.\n\nHBM 비중 확대: HBM 매출 비중 상승과 수익성 개선에 따라 HBM 쪽으로 웨이퍼 배정이 지속되면서 범용 DRAM 공급이 타이트하게 유지될 전망임.\n\nMATCH 법안: 제정 시 DUV, TSV, 본딩(Bonding) 등 핵심 장비에 대한 규제가 2028년 이후 중국의 메모리 공급을 제약할 것임(한국 메모리 제조사의 생산 거점은 예외 적용).\n\n남은 과제(공급 규율): 수요 급감이나 LTA 계약 파기 같은 뚜렷한 징후가 나타나지 않는 한, 향후 12개월 내 메모리 업체들이 적극적인 공급 조절이나 웨이퍼 팹 장비(WFE) 투자 감축에 나설 가능성은 낮음.\n\nDRAM 생산능력 전망: 2026년 말 대비 2027년 말과 2028년 말 DRAM 생산능력(CAPA)은 각각 370k WSPM, 390k WSPM(월간 웨이퍼 투입량 기준) 증가할 것으로 추산함.\n\n\n3. 밸류에이션 및 주주환원(TSR)\n\n평가 기준 전환 (P/E → P/B): 이익 추정치 하향 국면에서의 메모리 주가 거래 패턴을 반영하고 적정 하단(바닥) 가치를 설정하기 위해 밸류에이션 지표를 다시 P/B(주가순자산비율)로 전환함.\n\nP/E 복귀 조건: 시장이 LTA 메커니즘의 실효성, 적극적인 TSR 관리, 공급 규율을 확인하고 나면 투자자들이 점차 P/E(주가수익비율) 기준으로 회귀할 것으로 예상함.\n\n막대한 현금흐름과 환원 여력: 주요 5개 공급사(삼성전자, SK하이닉스, 마이크론, 키옥시아, 샌디스크)는 2027~2028회계연도(FY27E~28E) 동안 누적 잉여현금흐름(FCF) 1조 5,000억 달러를 창출하고, 9,000억 달러를 환원할 것으로 추정함",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업",
+    "바이오",
+    "전략·시황"
+   ],
+   "score": 9.0,
+   "date_kst": "2026-12-13 10:42"
+  },
+  {
+   "id": 4807,
+   "url": "https://t.me/koreajjirasi/4807",
+   "date": "2026-12-13T02:21:17+00:00",
+   "views": "137",
+   "text": "받으라슈)\n\n고려대에 시국선언문이 밤새 찢겨나갔다. 상대의 다른 주장을 이토록 모욕하고 물리력으로 틀어막는 자들이 민주라는 이름을 쓰는 비극을 마주한 느낌은 충격을 넘어 절망에 가깝다.\n\n글을 읽을 줄 아는 최소한의 지능과 양심이 아직 남아 있는 민주당 지지자들이 있다면, 잠시만 진영의 색안경을 벗고 지금부터 내가 펼쳐 놓는 문장들을 똑똑히 읽어 보라. 그리고 스스로의 양심에 물어보라. 2년 전인 2024년 12월 그날 밤에 울려 퍼졌던 비상계엄 담화문이 과연 권력을 탐한 내란범의 궤변이었는지, 아니면 오늘 당신들이 만든 정권의 폭주를 한 글자도 틀리지 않고 미리 내다본 예언자의 경고장이었는지 말이다.\n\n2024년 12월의 담화문은 사법부를 향해 이렇게 외쳤다. \"판사를 겁박하고 다수의 검사를 탄핵하는 등 사법 업무를 마비시키고, 이화영 보복 탄핵, 이재명 방탄 탄핵에 이어 이제는 판사들을 겁박하는 지경에 이르렀습니다. 이재명 대표의 유죄 선고를 막기 위해 사법부를 겁박하고 탄핵을 남발했습니다.\"\n\n2년 전 당신들은 이 말을 두고 독재자의 망상이라 비웃었다. 그런데 지난 2년 동안 당신들이 지지한 권력이 실제로 무슨 짓을 저질렀는지 똑똑히 보라. 이재명이 취임하자마자 본인의 5개 형사재판이 일제히 멈춰 섰다. 판사의 법 해석에 징역 10년의 형사처벌 족쇄를 채우는 법왜곡죄를 만들고, 대법관을 14명에서 26명으로 늘려 사법부를 권력의 시녀로 재편하는 법안을 밀어붙였다. 대북송금 사건을 수사한 박상용 검사는 8개월 동안 직무를 박탈당한 채 짜깁기된 녹취록으로 징계위에 불려 나갔다. 그리고 마침내 2026년 12월 10일, 당신들이 뽑은 의원 169명은 대법원 판결이 마음에 안 든다는 이유로 1985년 군사정권도 차마 못 했던 조희대 대법원장 탄핵안을 통과시켜 대한민국 사법부 수장의 직무를 정지시켰다. 2년 전 담화문이 경고한 사법 마비를 당신들 손으로 토씨 하나 안 빼고 완성해 낸 것이다.\n\n담화문의 그다음 문장도 읽어 보라. \"감사원장 탄핵 시도로 행정부마저 마비시키고 있습니다. 간첩 사건, 문재인 정권의 통계 조작 사건 등을 조사한 감사원장을 탄핵하겠다고 나섰습니다.\"\n\n이 경고가 어떻게 현실이 됐는가. 친여권 인사로 재편된 감사원은 불과 열흘 전인 2026년 12월 1일, 문재인 정부의 부동산 통계 조작을 적발했던 감사원 실무 직원 10명 전원을 파면과 해임 등 중징계로 숙청하고 9명을 경찰에 고발하며 과거 감사 보고서를 스스로 찢어버렸다. 도둑을 잡은 감시자 열 명의 목을 쳐서 도둑의 죄를 세탁하겠다는 이 야만 앞에서, 2년 전의 경고가 과연 거짓이었다고 말할 수 있는가.\n\n국가 곳간을 향한 경고는 또 어떠했는가. \"국가 본질 기능과 마약범죄 단속, 민생치안 유지를 위한 모든 주요 예산을 전액 삭감하여 국가 본질 기능을 훼손하고, 이러한 예산 폭거는 한마디로 대한민국 국가 재정을 농락하는 것입니다.\"\n\n야당 시절엔 마약 수사비와 국가 예비비 등 4조 1천억 원을 일방적으로 잘라내며 정부의 손발을 묶더니, 정권을 잡자마자 소비쿠폰과 150조 원대 기금으로 돈잔치를 벌여 올해 국가채무를 사상 처음 1,415조 원으로 폭증시켰다. 한 해 나라살림 적자가 109조 원대에 달하는데도, 민간 반도체 기업들이 피땀 흘려 낸 법인세로 또다시 K-보너스 현금을 살포하겠다며 미래 세대의 곳간을 문자 그대로 약탈하고 있다.\n\n담화문의 이 마지막 문장 앞에서 당신들은 과연 부끄러움 없이 고개를 들 수 있는가. \"입법 독재를 통해 국가의 사법·행정 시스템을 마비시키고, 자유민주주의의 기반이 되어야 할 국회가 자유민주주의 체제를 붕괴시키는 괴물이 된 것입니다.\"\n\n2년 전에는 이 문장을 두고 거친 핑계라 손가락질했을 것이다. 그런데 지금 전 세계 문명국이 대한민국 국회를 무엇이라 부르고 있는지 귀를 열고 들어 보라. 유엔 특별보고관이 한국 정부에 사법 독립 파괴를 경고하는 공식 서한을 보냈다. 세계 170개국 변호사 8만 명이 모인 세계변호사협회와 90개국 법관들의 국제법관협회가 탄핵 중단을 촉구했다. 영국 로이터통신은 군사정권도 못 한 대법원장 탄핵이 통과됐다고 타전했고, 파이낸셜타임스와 미국 블룸버그, 프랑스 AFP가 일제히 한국에서 삼권분립이 무너지고 있다고 긴급 경보를 울렸다. 2년 전 담화문이 가리킨 그 입법 독재 괴물의 정체를 이제는 유엔과 전 세계 외신이 한목소리로 증언하고 있다.\n\n비상계엄이라는 수단이 헌법적 요건을 갖추었는지를 따지는 법정의 시간은 이미 지나갔고, 당사자는 구치소에서 1년 넘게 혹독한 대가를 치르고 있다. 내가 지금 묻는 것은 그날 밤의 수단이 아니라 그날 밤의 진단이다.\n\n어쩌면 그렇게 당신들과 더불어민주당은 지난 2년 동안 윤석열의 계엄 담화문에 적혀 있던 최악의 시나리오를 단 한 줄도 빠뜨리지 않고 성실하게 현실로 만들어 놓았는가. 담화문 전문을 오늘 다시 펼쳐 읽으면, 그것은 내란의 모의가 아니라 브레이크 없는 입법 권력이 나라의 모든 기둥을 삼켰을 때 어떤 재앙이 덮칠지를 미리 내다본 광야의 선지자, 혹은 고독한 예언자의 피맺힌 절규에 가깝다.\n\n2년 전 계엄 담화문에 적힌 사법 마비와 입법 독재라는 문장을 그때는 과장이라 불렀지만, 대법원장이 탄핵당하고 감사관 열 명이 파면된 오늘 다시 읽어 보니 한 글자도 틀리지 않은 예언서였다. 아직도 눈과 귀를 닫은 채 빛의 혁명이라는 주술만 외울 것인가, 아니면 당신들이 떠받든 권력이 삼권분립을 삼키는 괴물이 되었다는 진실 앞에 멈춰 설 것인가. 그가 내란범인지 예언자인지, 글을 읽을 줄 아는 최소한의 지능과 한 줌의 양심이 남았다면 이제 당신들 스스로 답해 보라.",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "전략·시황"
+   ],
+   "score": 7.5,
+   "date_kst": "2026-12-13 11:21"
+  },
+  {
+   "id": 30394,
+   "url": "https://t.me/slowstockT/30394",
+   "date": "2026-12-13T00:28:59+00:00",
+   "views": "177",
+   "text": ">>삼성전자·SK hynix 합산 시가총액 비중 50% 하회…5월 이후 최저 (중국언론) \n\n•최근 삼성전자와 SK hynix 주가 급락으로 KOSPI 내 양사의 합산 시가총액 비중이 50% 아래로 하락하며 7개월 만에 최저. 양사의 합산 시가총액은 1,851조 7,813억 원으로, KOSPI 전체 시가총액 4,152조 3,463억 원의 44.5%를 차지함. 이는 5월 6일 기록한 44.5% 이후 가장 낮은 수준\n\n•반도체 고점론과 성장 둔화 우려에 더해 젠슨황 관련 부정적 소문까지 겹치면서 투자자들의 매도세가 집중된 것으로 분석됨. 증권업계는 데이터센터 투자 지연이 장기화될 경우 반도체 수요에 영향을 줄 수 있어 지속적인 모니터링이 필요하다고 평가함. 다만 현재로서는 내년 반도체 이익 전망이 훼손됐다고 판단할 충분한 근거는 없다고 지적\n\n>随着近期三星电子与SK海力士股价暴跌，两家公司在韩国综合指数（KOSPI）中的合计市值占比跌破50%，创下7个月以来最低水平。 据数据统计，三星电子与SK海力士合计市值达1851兆7813亿韩元。 在KOSPI总市值4152兆3463亿韩元当中，两家企业合计占比为44.5961%。 该数值创下自5月6日录得44.5085%之后的低点。",
+   "document": null,
+   "links": [],
+   "source": "주식과 부동산",
+   "handle": "slowstockT",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 5.47,
+   "date_kst": "2026-12-13 09:28"
+  },
+  {
+   "id": 117171,
+   "url": "https://t.me/companyreport/117171",
+   "date": "2026-12-12T22:00:12+00:00",
+   "views": "112",
+   "text": "미국 주식 요약 2026-12-13\n\n[미국 증시 기술주 반등에도 주간 하락 마감, 연준 긴축 경계와 유가 급락 혼재]\n\n1. 지수 마감: 12월 11일(금) 뉴욕 증시에서 나스닥 종합지수는 1.09% 오른 23,587.96으로 마쳤고, S&P 500은 7,066.17(+0.28%), 다우는 48,993.88(-0.31%)을 기록했다.\n\n2. 주간 약세: 전날 급락의 여파로 S&P 500은 2.91% 하락했고 전체 종목의 거의 95%가 하락 마감했다. 이번 주 전체로는 S&P 500 3.2%, 다우 3.5%, 나스닥 2.5% 하락하며 주간 손실을 기록했다.\n\n3. 반도체 반등: 필라델피아 반도체 지수는 전날 4.7% 하락한 뒤 4.2% 상승하며 반등을 주도했다. 다만 엔비디아는 10월 6일 사상 최고치 대비 49% 하락한 상태여서 AI 투자 및 자금 조달에 대한 우려는 완전히 해소되지 않았다.\n\n4. 유가 급락과 업종 차별화: 원유 가격이 8월 이후 최저 수준으로 떨어지면서 에너지 주가 약세를 보였고, 이는 다우지수의 상대적 부진으로 이어졌다. 반면 유가 하락으로 항공주는 상승했다.\n\n5. 연준 및 금리 경계: 연준 위원들은 금리 인하 기대를 일축하고 추가 금리 인상 가능성을 시사했으며, 10년물 국채금리는 4.8830% 수준에서 마감했다. 시장 공포 지표인 VIX는 23.31로 하락해 전날의 패닉 심리는 다소 완화되었다.\n\n[출처] https://stockinfo7.com/info/comment/market/us/list?page=0&search=2026-12-13",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/info/comment/market/us/list?page=0&search=2026-12-13"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "반도체",
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 4.94,
+   "date_kst": "2026-12-13 07:00"
+  },
+  {
+   "id": 4813,
+   "url": "https://t.me/koreajjirasi/4813",
+   "date": "2026-12-13T02:22:02+00:00",
+   "views": "168",
+   "text": "받으라슈)\n\n<오세훈 서울시장 대법원장 탄핵 규탄 민주주의 수호 성명 전문>\n\n존경하는 국민 여러분.\n\n대한민국 헌정사상 처음으로\n대법원장에 대한 탄핵소추안이 가결됐습니다.\n\n비통하고도 참담한 심정으로 이 자리에 섰습니다.\n\n국민이 국회에 탄핵소추권을 부여한 것은\n헌법을 지키라는 것이지,\n헌법을 파괴하라는 것이 아닙니다\n\n이번 탄핵소추는 판결에 대한 불만에서 비롯되었고,\n따라서 법관을 겁박해서 원하는 판결을 얻어내기 위해\n국민이 맡긴 권한을 오∙남용한다면, 그것이 바로 ‘독재’입니다.\n\n이번 탄핵에 찬성표를 던진 169명의 의원들 역시\n독재를 위한 내란에 부역한 책임을 결코 면할 수 없을 것입니다.\n\n무엇보다 삼권분립은\n권력의 폭주로부터 국민의 자유와 권리를 지키기 위해\n우리 헌법이 마련한 안전장치입니다.\n\n입법부와 행정부에 이어\n사법부마저 대통령에게 예속된다면,\n헌법 정신은 완전히 무너져 내리는 것이며,\n우리 국민은 결코 이를 용납할 수 없습니다.\n\n대한민국은 이재명 대통령 한 사람을 위한 나라가 아닙니다.\n\n권력자가 법의 심판을 두려워하는 나라가 정상국가이며,\n법관이 권력자의 보복을 두려워하는 나라는\n‘폭정과 독재 국가’입니다.\n\n대통령 개인의 유불리를 따져 헌법마저 유린하는\n이 오만하고 무도한 내란 정권을 더 이상 좌시할 수 없습니다.\n\n헌법재판소는 오직 헌법과 법률에 따라\n이번 탄핵심판 청구를 신속히 심리하고 기각해서\n내란 시도를 무산시켜 주시기 바랍니다.\n\n대법원장은 조속히 직무에 복귀해야하며\n헌법정신의 존엄함은 헌재의 판결에 의해서 되찾아져야 합니다.\n\n국민 여러분,\n삼권분립과 사법부의 독립은 이념의 문제일 수 없습니다.\n대통령이 바뀌고 정권이 바뀌어도\n누구도 헌법정신 위에 군림할 수 없다는 대원칙은\n결코 무너져서는 안 됩니다.\n\n법관이 권력의 눈치를 보지 않고 소신껏 판결하는 나라,\n국민 누구나 공정한 재판을 받을 수 있는 나라.\n그것이 우리가 지켜내야 할 대한민국입니다.\n\n국민 앞에 무거운 책무를 지고 있는 공인으로서\n제가 감당해야 할 책임을 다하겠습니다.\n\n헌법정신과 법치주의를 지키려는 모든 분들과\n정파와 이념을 넘어 연대하겠습니다.\n\n국민 무서운 줄 모르는 권력이\n어떤 결말을 맞는지 국민과 함께 보여드리겠습니다.\n\n우리 국민이 피땀으로 일궈온\n민주공화국을 지키는 일에 제 모든 힘을 쏟겠습니다.\n\n부디 우리의 자랑스러운 헌법정신과 자유민주주의가\n바로 설 수 있도록\n국민 여러분께서 힘을 모아주시기를 간곡히 호소드립니다.\n\n감사합니다.",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 4.05,
+   "date_kst": "2026-12-13 11:22"
+  },
+  {
+   "id": 8815,
+   "url": "https://t.me/aiinnovationstudio/8815",
+   "date": "2026-12-13T00:43:04+00:00",
+   "views": "114",
+   "text": "AI 뉴스 (26/12/13)\n\n■ OpenAI, 첫 AI 하드웨어 기기 공개 일정을 2027년으로 연기.\n\n■ OpenAI, 11월 기업용 AI 매출 목표 대비 42% 미달 보도.\n\n■ OpenAI, 기업 고객 대상 매출의 월간 성장률이 1% 수준으로 둔화된 것으로 알려짐.\n\n■ 캘리포니아주, 고위험 AI 시스템의 긴급 중단 체계 구축 추진.\n\n■ 미국 하원, NVIDIA 젠슨 황 CEO 복귀 결정에 대한 SEC 조사 요구.\n\n■ AI 자동화 연구 기술 발전으로 주요 AI 기업들의 모델 개발 주기 단축.\n\n■ OpenAI·Anthropic 출신 안전 연구진, AI 규제 입법을 추진하는 Encode에 합류.\n\n■ 미국 앨런 AI 연구소, 3D 공간 이해에 특화된 오픈 모델 Molmo 3 공개.\n\n■ Google DeepMind, 전력망 과부하를 줄이는 AI 최적화 모델 CANOS 공개.\n\n■ Huawei, 2026년 Ascend AI 컴퓨팅 제품 출하량 100만 개 돌파 발표.\n\n■ Hedra, 기업 맞춤형 AI 모델 학습 플랫폼 Model Factory 출시.\n\n■ NVIDIA, AI 데이터센터 협력사들의 자금조달 지연 문제 경고.\n\n■ Adobe, 연간 반복매출 성장률이 목표치를 밑돌며 AI 사업 수익성 우려 확대.\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n\n#AI뉴스 #AI정보 #인공지능뉴스 #인공지능정보",
+   "document": null,
+   "links": [
+    "https://t.me/aiinnovationstudio",
+    "?q=%23AI%EB%89%B4%EC%8A%A4",
+    "?q=%23AI%EC%A0%95%EB%B3%B4",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EB%89%B4%EC%8A%A4",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%A0%95%EB%B3%B4"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 3.67,
+   "date_kst": "2026-12-13 09:43"
+  },
+  {
+   "id": 30181,
+   "url": "https://t.me/silvermansachs_routine/30181",
+   "date": "2026-12-13T02:40:53+00:00",
+   "views": "74",
+   "text": "피노체트의 유령이 세계 연금을 떠돈다(존 오서스)\n\n칠레 민간연금(AFP)은 GDP의 62% 규모로 신흥국 연금의 모범이었지만, 첫 세대 은퇴자의 연금이 월 약 $200에 그치며 2019년 폭동의 원인이 됐습니다. 보험료율은 10%→16%로 올렸지만 은퇴 연령은 그대로입니다. 올해는 '안전한' E펀드가 미 금리 하락에 건 스와프로 손실을 봐(11개월 −8.3%, 위험한 A펀드는 +6.9%) 위험과 수익이 뒤집혔습니다. 오서스는 2022년 영국 LDI 사태와 같은 구조라고 봅니다.\n\nhttps://www.bloomberg.com/opinion/articles/2026-12-11/pinochet-s-ghost-haunts-global-pensions",
+   "document": null,
+   "links": [
+    "https://www.bloomberg.com/opinion/articles/2026-12-11/pinochet-s-ghost-haunts-global-pensions"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 3.41,
+   "date_kst": "2026-12-13 11:40"
+  },
+  {
+   "id": 30180,
+   "url": "https://t.me/silvermansachs_routine/30180",
+   "date": "2026-12-13T02:40:41+00:00",
+   "views": "71",
+   "text": "아이코닉, 차기 벤처펀드 $56.6억 조성\n\n운용자산 $1,000억 이상인 아이코닉(Iconiq)이 새 플래그십 벤처펀드로 $56.6억을 모았습니다(미확정). 앤트로픽 상장 전 $60억 넘게 투자한 곳입니다. 2024년 펀드($57.5억)와 비슷한 크기로, 올해 펀드를 크게 키운 스라이브·a16z와 대조됩니다.\n\nhttps://www.bloomberg.com/news/articles/2026-12-12/iconiq-raises-5-66-billion-for-its-next-flagship-venture-fund",
+   "document": null,
+   "links": [
+    "https://www.bloomberg.com/news/articles/2026-12-12/iconiq-raises-5-66-billion-for-its-next-flagship-venture-fund"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 3.22,
+   "date_kst": "2026-12-13 11:40"
+  },
+  {
+   "id": 19117,
+   "url": "https://t.me/cpshelter/19117",
+   "date": "2026-12-13T00:12:20+00:00",
+   "views": "277",
+   "text": "현재 심각한 미국 사이버 보안 상황\n\n\n11/12 - 마이크로소프트 서비스 중단\n\n11/13 - 미국 전역 항공편 운항 중단\n\n11/13 - 급여 시스템 중단\n\n11/15- AWS 클라우드 서비스 중단\n\n11/16 - 미국 주요 은행 서비스 중단\n\n11/16 - 유나이티드 항공 시스템 중단\n\n11/17 - 애플 서비스 중단\n\n11/17 - NSA 내부 네트워크 중단\n\n11/19 - JP모건, 비자, 마스터카드 협력업체 해킹\n\n11/20 - FBI 범죄 데이터베이스 해킹 보도\n\n11/20 - 미국 농무부 지급 시스템 해킹\n\n11/24 - CIA + 미국 정보기관 시스템 해킹\n\n11/24 - 미국 재무부 해킹 보도\n\n11/27 - 미국 공군 클라우드 플랫폼 해킹\n\n12/1 - 칼리지 보드 SAT 시스템 해킹\n\n12/1 - 텍사스주 환경청 시스템 해킹\n\n12/2 - 프린시펄 파이낸셜 그룹 시스템 중단\n\n12/3 - 도어대시, AI 기반 해킹 공개\n\n12/4 - 퍼플렉시티 AI 플랫폼 해킹\n\n12/4 - 쿡 카운티 법원 시스템 중단\n\n12/4 - NRG 에너지 고객 데이터 유출\n\n12/6 - 테슬라용 배터리를 생산하는 LG 공장 해킹으로 가동 중단\n\n12/7 - 미국 국무부 지급 시스템 해킹\n\n12/8 - 애플 해킹으로 애플 페이, 애플 스토어 및 기타 서비스 중단\n\n12/9 - 17개 주 실업급여 지급 시스템 해킹\n\n12/9 - 호주 은행 해킹\n\n12/10 - 미국 사이버사령부와 펜타곤 해킹",
+   "document": null,
+   "links": [],
+   "source": "반붐온? 방붐온?",
+   "handle": "cpshelter",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.83,
+   "date_kst": "2026-12-13 09:12"
+  },
+  {
+   "id": 30177,
+   "url": "https://t.me/silvermansachs_routine/30177",
+   "date": "2026-12-13T01:41:59+00:00",
+   "views": "254",
+   "text": "ECB·BOE·BOJ 인상으로 G7 긴축 '싹쓸이' 마감(주간 전망)\n\n12/17(목) BOE(두 번째)·ECB(세 번째), 12/18(금) BOJ(1.5%)가 인상할 것으로 보입니다. BOE는 47명 중 30명만 인상 예상으로 박빙입니다. 미국은 PPI(15일)·소매판매(16일)·주택착공(17일), 일본은 단칸·전국 CPI, 중국은 11월 실물지표가 나옵니다. 콜롬비아(12.5% 인상 가능성), 노르웨이(4.5% 동결) 등 20여 개 중앙은행이 결정합니다.\n\nhttps://www.bloomberg.com/news/articles/2026-12-12/ecb-boe-boj-rate-hikes-to-complete-g-7-sweep-in-finale-of-2026",
+   "document": null,
+   "links": [
+    "https://www.bloomberg.com/news/articles/2026-12-12/ecb-boe-boj-rate-hikes-to-complete-g-7-sweep-in-finale-of-2026"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 2.83,
+   "date_kst": "2026-12-13 10:41"
+  },
+  {
+   "id": 30179,
+   "url": "https://t.me/silvermansachs_routine/30179",
+   "date": "2026-12-13T02:36:33+00:00",
+   "views": "167",
+   "text": "폭스바겐, 자체 차량용 칩 설계 착수\n\n폭스바겐이 파트너와 함께 차세대 차량용 맞춤 칩(Lambda 51°)을 설계해 2030년대 전반에 탑재합니다. 드레스덴의 옛 페이톤 공장을 반도체 연구 거점으로 바꿉니다. 테슬라·니오·샤오펑처럼 자체 칩으로 운전보조·인포테인먼트를 통제하려는 것입니다. 동시에 1만5천 명 감원(2030년까지 10만 명 목표)도 진행 중입니다.\n\nhttps://www.bloomberg.com/news/articles/2026-12-11/vw-pushes-into-chip-design-in-global-race-for-car-computing",
+   "document": null,
+   "links": [
+    "https://www.bloomberg.com/news/articles/2026-12-11/vw-pushes-into-chip-design-in-global-race-for-car-computing"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체"
+   ],
+   "score": 2.39,
+   "date_kst": "2026-12-13 11:36",
+   "also_in": [
+    "https://t.me/jump0000/95832"
+   ]
+  },
+  {
+   "id": 30178,
+   "url": "https://t.me/silvermansachs_routine/30178",
+   "date": "2026-12-13T01:42:50+00:00",
+   "views": "263",
+   "text": "텍사스 데이터센터, 물 아끼면 전기가 더 든다\n\nERCOT 보고서에 따르면 텍사스 데이터센터 계획의 약 70%가 냉각수를 거의 쓰지 않는 공랭·폐쇄형(closed-loop) 냉각을 택했습니다. 대신 '초저수량' 시설은 같은 연산에 약 12% 더 많은 전력이 필요합니다. 발전소에서 쓰는 간접 용수가 늘 수도 있습니다.\n\nhttps://www.bloomberg.com/news/articles/2026-12-11/for-texas-data-centers-saving-water-means-using-more-power",
+   "document": null,
+   "links": [
+    "https://www.bloomberg.com/news/articles/2026-12-11/for-texas-data-centers-saving-water-means-using-more-power"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.32,
+   "date_kst": "2026-12-13 10:42"
+  },
+  {
+   "id": 30176,
+   "url": "https://t.me/silvermansachs_routine/30176",
+   "date": "2026-12-13T01:40:09+00:00",
+   "views": "259",
+   "text": "비트코인 '존버(HODL)' 신자들이 떠난다\n\n비트코인은 12/5 $40,876으로 약 3년 만의 최저를 찍은 뒤 $45,000~51,000에서 움직입니다. 2025년 10월 고점($126,000+) 이후 14개월째로, 사상 가장 긴 약세장입니다. 마크 큐번(80% 매도), 로버트 기요사키(전량 매도) 등이 떠났고, AI·양자컴퓨팅이 암호를 깰 수 있다는 우려에 2009년에 만들어진 코인까지 기록적으로 움직였습니다. 코인베이스는 1/19까지 지갑 보안 개편을 약속했습니다.\n\nhttps://www.bloomberg.com/news/articles/2026-12-12/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out",
+   "document": null,
+   "links": [
+    "https://www.bloomberg.com/news/articles/2026-12-12/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.25,
+   "date_kst": "2026-12-13 10:40"
+  },
+  {
+   "id": 4802,
+   "url": "https://t.me/koreajjirasi/4802",
+   "date": "2026-12-13T01:09:31+00:00",
+   "views": "314",
+   "text": "받으라슈)\n\n@한준호\n\n<검증은 사실에 기초해야 합니다>\n\n저는 인사청문회에서 제 잘못을 인정하고 국민 여러분께 사과드렸습니다. 이에 따른 책임 역시 온전히 제 몫이라고 생각합니다.\n\n최근 제가 가지도 않은 피부과에 다녀왔다는 주장부터 이른바 스폰서 의혹, 저와 관련된 유흥업소 동영상이 존재한다는 주장까지 확산되고 있습니다.\n\n분명히 말씀드립니다.\n모두 사실무근입니다.\n\n공직자로서 검증을 받는 것은 당연합니다. 국민 앞에서 모든 질문에 성실히 답하고, 제 잘못에 대해서는 책임지겠습니다.\n\n그러나 허위사실을 만들어 퍼뜨리는 행위에 대해서는 그에 상응하는 책임을 반드시 묻겠습니다.\n\nhttps://www.facebook.com/share/p/1CktVTieh5",
+   "document": null,
+   "links": [
+    "https://www.facebook.com/share/p/1CktVTieh5"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.93,
+   "date_kst": "2026-12-13 10:09"
+  },
+  {
+   "url": "https://blog.naver.com/tosoha1/224513704105",
+   "title": "[Review] 인피니티 머신 - 구글AI 수장 데미스 허사비스 이야기",
+   "text": "[Review] 인피니티 머신 - 구글AI 수장 데미스 허사비스 이야기\n인피니티 머신\nMallaby, Sebastian\n2026\n위즈덤하우스\n블로그 글\n더보기\n구글의 AI를 이끄는 데미스 허사비스의 이야기.\n\n허사비스는 어릴 적부터 체스 신동이었는데 그 당시부터 가장 큰 호기심은 다음과 같았다고 함.\n\n\"뇌는 어떻게 다음 수를 만들어 낼까. 생각이라고 부르는 이 현상의 이면에는 무엇이 있을까?\"\n\n그래서 허사비스를 한 문장으로 정의 내리면\n\n\"지능의 본질을 이해하려는 평생의 지적 호기심을, AI를 통해 해결하려는 과학자형 기업가\"\n\n라고 할 수 있을 듯.\n\n\n\n1. 허사비스의 어린시절\n\n1976년생. 그리스인 아버지와 중국계 싱가포르인 어머니.\n\n4세부터 체스 신동으로 체스 상금으로 컴퓨터 구입해서 프로그래밍 독학.\n\n지능을 체스 외에 다른 곳에 쓰고 싶다는 생각에 게임으로 관심사를 이동.\n\n17세때부터 게임 회사에 입사해서 \"Theme Park\"라는 게임 개발에 참여. 이때부터 인공지능에 대한 관심 - 게임 내 가상 손님들의 행동 알고리즘을 개발하며\n\n이후 엘릭서 스튜디오라는 게임 회사를 창업해서(1988년, 22살) 정치 시뮬레이션 게임도 개발했지만 결국 실패.\n\n\n\n\n\n2. 딥마인드 창업과 구글 피인수\n\n2010년 샌프란시스코 싱큘래러티 서밋에서 피터틸과 이야기할 기회를 잡고\n피터틸의 파운더스 펀드 투자\n를 받게 되어 창업한 딥마인드 사업 본격 시작.\n\n딥러닝과 강화학습 결합해서 아타리 벽돌깨기로 AI 발전 시켜서 주목 받음.\n\n그러나 2012년 피터틸은 제품도 없이 연산비용만 크다며 후속 투자 철회.\n\n2014년에 구글에 피인수 - 650 mil. usd(대략 9000억원)\n\n구글이라는 울타리 안에서 독립성과 컴퓨팅 자원을 얻게 됨.\n\nhttps://www.popularmechanics.com/technology/a19844/googles-alphago-ai-wins-first-round-against-go-champion/\n\n2016년 알파고 개발로 이세돌을 꺾음.\n\n2024년에 단백질 구조 예측하는 모델 알파폴드로 허사비스 노벨화학상 수상.\n\n\n\n\n\n\n\n\n3. ChatGPT에 대한 과소평가. 그리고 구글의 실수.\n위는 주요 AI 회사들의 모델 개발, 서비스 출시 히스토리.\n\n2022년 11월 OpenAI는 챗봇 서비스인 chatGPT를 과감하게 대중에 공개하고 큰 성공을 거두기 시작함\n.\n\n구글은 이미 기술은 있음에도 환각현상 등에 대한 문제를 먼저 걱정하며 주저함. (심지어 LLM의 기본이 된 트랜스포머 기술까지 발명한 곳인데도)\n\n당시 구글의 주저한 이유에 대해 책에서 말하는 내용은\n\n이미 검색 신뢰성을 기반으로 광고 매출을 크게 일으키고 있는 구글의 입장에서는 챗봇 서비스로 환각이나 논란이 된 답변을 하게 되면 기존 사업에 대한 신뢰성이나 평판이 훼손될까 주저했다고 함.\n\n그 뒤로 부랴부랴 나온 Bard는 형편없는 실력으로 실제 구글 이미지에 악영향.\n\n항상 혁신은 잃을게 없는 기업으로부터 나오게 됨. 기존 강자가 자기 파괴적 혁신을 거둔 사례를 거의 없음.\n\n어차피 아무 것도 없었던 OpenAI의 진격과 이미 배부른 구글의 속도와 전략차이가 여기서 드러남. (\n일단 진격하고 문제가 있으면 고친다 전략이 우위\n)\n\n\n\n\n\n\n4. 각 AI랩 수장들의 사업 동기.\n\n결국 어떤 회사든 창업자의 성향이 그 회사의 문화와 철학에 중요한 역할.\n\n샘 올트먼에 대한 책은 그래도 아래 책이 나름 자세한 편.\n\nhttps://blog.naver.com/tosoha1/223956733344\n[Review] 미래를 사는 사람 샘 올트먼\n현재 AI시대의 최고 앞에 서 있는 Open AI의 얼굴인 샘 올트먼에 대한 책. 개인적으로 빌 게이츠나 마...\nblog.naver.com\n아직 책으로 따로 자세한 내용이 나오지 않은 아모데이의 경우 많은 기사와 인터뷰를 참조해서 만들어본 AI랩 수장 3명의 가상 인터뷰.\n\nhttps://www.bigtechnology.com/p/the-making-of-dario-amodei\nThe Making Of Dario Amodei\nAI’s most outspoken leader found direction in a personal tragedy.\nwww.bigtechnology.com\n제작 : chatGPT\n\n허사비스는 과학적 동기(진리 탐구자), 샘 올트먼은 사업적 동기(사업적 관종)가 강했던 것으로 보이고, 아모데이의 경우 뭔가 둘 사이에 복합적인 느낌.\n\n1983년생인\n앤트로픽의 창업자 아모데이의 경우 23살에 아버지가 희귀병으로 돌아가셨는데 3~4년뒤에 치료법의 개발이 되는 것을 목격하고 과학 기술의 발전 가속에 더 큰 관심을 가지게 되었다고 함\n(아모데이 인터뷰 참조)\n\n아버지 사후 전공을 물리학에서 생물학으로 바꾼 아모데이는 생물학의 복잡성에서 인간 연구의 한계를 느끼고\n\n\"생물학의 근본 문제들이 가진 복잡성은 인간 규모를 넘어선 것처럼 느껴졌다. 그것을 전부 이해하려면 수백, 수천 명의 인간 연구자가 필요했다\"\n\n라고 말하면서 AI에 투신하게 됨(그 뒤로 바이두 AI랩, 구글, OpenAI 거치고 2021년 앤트로픽 창업)\n\n확실히 3명의 창업 동기나 AI에 열정을 보이는 방향성은 좀 다른 느낌.\n\n\n\n\n\n5. AI 프론티어 랩들의 점유율\nDATA 출처 :\nhttps://menlovc.com/perspective/2026-the-state-of-enterprise-ai/\n위는\n기업 LLM API 지출 점유율\n.\n\n앤트로픽의 계속된 약진, 2025년 반짝 했던 구글(빨간색)의 몰락이 잘 보임.\n\n재미있는 것은 앞서도 말했듯이 2021년에 앤트로픽을 창업한 다리오 아모데이는 2015~2016년에 구글 AI 조직인 구글 브레인에, 2016~2020년에는 OpenAI에 있었다는 점.\n\n이후 창업한 앤트로픽으로 친정 회사들 박살내는 중.\n\n\n\n\n\n\n6. 허사비스에 대해서, 그리고 성공하는 회사는?\n\n사실 허사비스는 2014년에(38세) 딥마인드를 구글에 매각 하면서(허사비스가 가져간 돈은 130mil. usd, 1900억 추정) 충분한 돈도 벌었고\n\n이후 알파고(바둑), 알파폴드(생물학 연구) 프로젝트도 성공시키면서 따듯하고 자상한 구글 울타리 내에서 행복하게 살았을 듯.\n\n심지어 2024년에는 과학자로서 최고 명예인 노벨상(화학) 까지 받았으니 개인적으로 이룰건 더 이룬 셈.\n\n그래서 사업적으로는 상대적으로 경쟁자들 대비 더 나아가지 못한게 아닐까.\n\n결국 허사비스는 2026년 8월 구글 딥마인드의 CEO직에서도 내려옴.\n\n\n성공하는 비지니스는 한정된 자원에서 생존을 위해 엄청난 노력을 기울일 때 나오는 경우가 대부분임. 배부른 상태로 사업해서는 큰 성공을 거두기 어려움.\n\n그리고 신사업으로 자기의 본업이 부정적 영향을 받게 되면 그 신기술에 진심을 다하기 어려움. 기존 사업을 하던 조직들의 반발이 심하기 때문.\n\n그래서 그 돈 많고 천재들 많다던 구글이 AI 경쟁에서는 가장 밀린 이유일 수도.\n\n새시대 새주식은 기존 고인물이 아니고 새로운 회사에서 나오는 경우가 많은 이유.\n\nChatGPT로 AI 대중화의 문을 활짝 열었던 OpenAI도 요즘 성장 둔화기로 가고 있는 것으로 보이는데, 과연 AI의 미래는?\n\n\n\n나름 빅3 AI연구자 중 한 명인 허사비스에 대해 잘 알수 있었고, AI산업의 발전 역사를 나름 자세하게 볼 수 있었다는 점에서 이 책도 추천.",
+   "blog_date": "1시간 전",
+   "source": "네이버 블로그 tosoha1",
+   "blog_id": "tosoha1",
+   "kind": "blog_linked",
+   "tier": "individual",
+   "date": null,
+   "links": [
+    "https://blog.naver.com/tosoha1/224513704105"
+   ],
+   "document": null,
+   "views": null,
+   "shared_by": [
+    "https://t.me/slowstockT/30395",
+    "https://t.me/jump0000/95830"
+   ],
+   "topics": [
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 1.6
+  },
+  {
+   "id": 95831,
+   "url": "https://t.me/jump0000/95831",
+   "date": "2026-12-13T02:23:25+00:00",
+   "views": "137",
+   "text": "머스크 \"AI 에이전트, 2~3년 내 인간보다 토큰 1000배 쓸 것\" [IT썰]\n\nhttps://www.mt.co.kr/tech/2026/12/13/2026121309193020856",
+   "document": null,
+   "links": [
+    "https://www.mt.co.kr/tech/2026/12/13/2026121309193020856"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 1.56,
+   "date_kst": "2026-12-13 11:23"
+  },
+  {
+   "id": 95809,
+   "url": "https://t.me/jump0000/95809",
+   "date": "2026-12-13T01:42:14+00:00",
+   "views": "144",
+   "text": "GPT-6.3 Astra로 슬램덩크 실사화 영상 만들어봤습니다\n\n다른 영상 제작 도구 사용 없이 간단한 프롬프트랑 이미지 몇장만 이용했습니다\n\n모델 업그레이드 될 때 테스트겸 이것저것 해보는데 확실히 영상 , 이미지 쪽 퀄리티가 좋아진게 느껴지네요\n\nhttps://x.com/DrNHJ/status/2131906479456399735?a=vakS9ul4_fQYm0te7rA&s=20",
+   "document": null,
+   "links": [
+    "https://x.com/DrNHJ/status/2131906479456399735?a=vakS9ul4_fQYm0te7rA&s=20"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.53,
+   "date_kst": "2026-12-13 10:42"
+  },
+  {
+   "id": 8163,
+   "url": "https://t.me/scdzito/8163",
+   "date": "2026-12-13T02:15:13+00:00",
+   "views": "444",
+   "text": "반강제적 제국주의자\n출처 : 시리즈\nhttps://naver.me/xR2BIcnM\n\n주인공이 마치 전인석을 보는 것 같습니다.  남들 평판따위는 중요하지 않아요. 제국의 안위가 최우선입니다.",
+   "document": null,
+   "links": [
+    "https://naver.me/xR2BIcnM"
+   ],
+   "source": "니체의 시간",
+   "handle": "scdzito",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.27,
+   "date_kst": "2026-12-13 11:15",
+   "also_in": [
+    "https://t.me/scdzito/8164"
+   ]
+  },
+  {
+   "id": 30395,
+   "url": "https://t.me/slowstockT/30395",
+   "date": "2026-12-13T01:04:32+00:00",
+   "views": "275",
+   "text": "#농구천재 님\n[Review] 인피니티 머신 - 구글AI 수장 데미스 허사비스 이야기\nhttps://m.blog.naver.com/tosoha1/224513704105",
+   "document": null,
+   "links": [
+    "?q=%23%EB%86%8D%EA%B5%AC%EC%B2%9C%EC%9E%AC",
+    "https://m.blog.naver.com/tosoha1/224513704105"
+   ],
+   "source": "주식과 부동산",
+   "handle": "slowstockT",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 1.23,
+   "date_kst": "2026-12-13 10:04",
+   "also_in": [
+    "https://t.me/jump0000/95830"
+   ]
+  },
+  {
+   "id": 95811,
+   "url": "https://t.me/jump0000/95811",
+   "date": "2026-12-13T01:44:05+00:00",
+   "views": "153",
+   "text": "테슬라 로보택시 차량 수는 이미 웨이모의 절반을 넘어섰다.\n\n웨이모는 사업 규모를 키울수록 손실이 커지는 반면, 테슬라는 수익을 내며 규모를 빠르게 확장할 수 있다.",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.23,
+   "date_kst": "2026-12-13 10:44"
+  },
+  {
+   "id": 363922,
+   "url": "https://t.me/hankyung_fin/363922",
+   "date": "2026-12-13T00:51:24+00:00",
+   "views": "233",
+   "text": "1230원 vs. 1460원…내년 원·달러 환율 뜻밖의 변수[빈난새의 빈틈없이 마켓]\nhttps://www.hankyung.com/article/202612136254i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612136254i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 0.83,
+   "date_kst": "2026-12-13 09:51"
+  },
+  {
+   "id": 363919,
+   "url": "https://t.me/hankyung_fin/363919",
+   "date": "2026-12-12T23:01:24+00:00",
+   "views": "355",
+   "text": "두부 사고 커피 마셨을 뿐인데…12월에만 780만 명 털렸다\nhttps://www.hankyung.com/article/202612125905i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612125905i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.5,
+   "date_kst": "2026-12-13 08:01"
+  },
+  {
+   "id": 363921,
+   "url": "https://t.me/hankyung_fin/363921",
+   "date": "2026-12-12T23:44:24+00:00",
+   "views": "331",
+   "text": "1700조 몸값 인정받을까…오픈AI, 내년 초 상장 서두른다\nhttps://www.hankyung.com/article/2026121361727",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026121361727"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 0.5,
+   "date_kst": "2026-12-13 08:44"
+  },
+  {
+   "id": 363920,
+   "url": "https://t.me/hankyung_fin/363920",
+   "date": "2026-12-12T23:01:26+00:00",
+   "views": "362",
+   "text": "\"비싸서 못 먹었는데\"…연말 앞두고 방어·대게값 뚝 떨어진 이유 [프라이스&]\nhttps://www.hankyung.com/article/202612125748i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612125748i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.23,
+   "date_kst": "2026-12-13 08:01"
+  },
+  {
+   "id": 117173,
+   "url": "https://t.me/companyreport/117173",
+   "date": "2026-12-12T23:00:12+00:00",
+   "views": "132",
+   "text": "[속보] 2026-12-13 속보 뉴스 정리(전일부터 오전 8시까지)\n\nhttps://stockinfo7.com/article/speed/2041",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/article/speed/2041"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.2,
+   "date_kst": "2026-12-13 08:00"
+  },
+  {
+   "id": 117174,
+   "url": "https://t.me/companyreport/117174",
+   "date": "2026-12-12T23:00:13+00:00",
+   "views": "135",
+   "text": "[단독] 2026-12-13 단독 뉴스 정리(전일부터 오전 8시까지)\n\nhttps://stockinfo7.com/article/only/2014",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/article/only/2014"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.2,
+   "date_kst": "2026-12-13 08:00"
+  },
+  {
+   "id": 117172,
+   "url": "https://t.me/companyreport/117172",
+   "date": "2026-12-12T22:10:03+00:00",
+   "views": "119",
+   "text": "[주식뉴스!] 2026-12-13 오전 리포트\nhttps://stockinfo7.com/etc/report/today/view/5255",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/etc/report/today/view/5255"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -0.31,
+   "date_kst": "2026-12-13 07:10"
+  },
+  {
+   "id": 95825,
+   "url": "https://t.me/jump0000/95825",
+   "date": "2026-12-13T02:06:11+00:00",
+   "views": "159",
+   "text": "오픈 AI 새로운 수학 이론 발명, 필즈상급 난제 12개 해결 \n\nhttps://naver.me/5reWHgVN",
+   "document": null,
+   "links": [
+    "https://naver.me/5reWHgVN"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": -0.84,
+   "date_kst": "2026-12-13 11:06"
+  },
+  {
+   "id": 4806,
+   "url": "https://t.me/koreajjirasi/4806",
+   "date": "2026-12-13T02:21:13+00:00",
+   "views": "143",
+   "text": "받으라슈)\n\nhttps://www.imaeil.com/page/view/2026121310022384595",
+   "document": null,
+   "links": [
+    "https://www.imaeil.com/page/view/2026121310022384595"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.85,
+   "date_kst": "2026-12-13 11:21"
+  },
+  {
+   "id": 95812,
+   "url": "https://t.me/jump0000/95812",
+   "date": "2026-12-13T01:44:54+00:00",
+   "views": "189",
+   "text": "https://youtu.be/002uETAj9sY?si=_ANiW6UM1_6AkjU9",
+   "document": null,
+   "links": [
+    "https://youtu.be/002uETAj9sY?si=_ANiW6UM1_6AkjU9"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.88,
+   "date_kst": "2026-12-13 10:44"
+  },
+  {
+   "id": 95828,
+   "url": "https://t.me/jump0000/95828",
+   "date": "2026-12-13T02:18:22+00:00",
+   "views": "136",
+   "text": "트렌드포스 D램 #반도체 가격 그래프\n- 10월 말을 기점으로 하락 전환\n\n#수요파괴",
+   "document": null,
+   "links": [
+    "?q=%23%EB%B0%98%EB%8F%84%EC%B2%B4",
+    "?q=%23%EC%88%98%EC%9A%94%ED%8C%8C%EA%B4%B4"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체"
+   ],
+   "score": -0.88,
+   "date_kst": "2026-12-13 11:18"
+  },
+  {
+   "id": 4808,
+   "url": "https://t.me/koreajjirasi/4808",
+   "date": "2026-12-13T02:21:28+00:00",
+   "views": "128",
+   "text": "받으라슈)\n\n탄핵 찬성하는 대자보도 하나의 민의니까 존중은 하는데, 익명은 좀...",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.89,
+   "date_kst": "2026-12-13 11:21"
+  },
+  {
+   "id": 4810,
+   "url": "https://t.me/koreajjirasi/4810",
+   "date": "2026-12-13T02:21:33+00:00",
+   "views": "133",
+   "text": "받으라슈)\n\n라고 여시핑한테 보냈는데, 아니나 다를까 여대 짜치는 글은 안올려줌",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.89,
+   "date_kst": "2026-12-13 11:21"
+  },
+  {
+   "id": 4804,
+   "url": "https://t.me/koreajjirasi/4804",
+   "date": "2026-12-13T01:53:45+00:00",
+   "views": "617",
+   "text": "받으라슈)\n\n고려대 이캠 대자보\n누가 다 찢 고갔다고 함",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.92,
+   "date_kst": "2026-12-13 10:53"
+  },
+  {
+   "id": 4801,
+   "url": "https://t.me/koreajjirasi/4801",
+   "date": "2026-12-13T01:09:21+00:00",
+   "views": "303",
+   "text": "받으라슈)\n\nhttps://대법원장탄핵규탄.kr/",
+   "document": null,
+   "links": [
+    "https://%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%ED%83%84%ED%95%B5%EA%B7%9C%ED%83%84.kr/"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.93,
+   "date_kst": "2026-12-13 10:09"
+  },
+  {
+   "id": 4795,
+   "url": "https://t.me/koreajjirasi/4795",
+   "date": "2026-12-13T01:09:16+00:00",
+   "views": "304",
+   "text": "받으라슈)\n\nㅋㅋㅋㅋㅋㅋㅋ",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.97,
+   "date_kst": "2026-12-13 10:09"
+  },
+  {
+   "id": 4794,
+   "url": "https://t.me/koreajjirasi/4794",
+   "date": "2026-12-13T01:09:13+00:00",
+   "views": "278",
+   "text": "받으라슈)",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.99,
+   "date_kst": "2026-12-13 10:09",
+   "also_in": [
+    "https://t.me/koreajjirasi/4803",
+    "https://t.me/koreajjirasi/4811",
+    "https://t.me/koreajjirasi/4812",
+    "https://t.me/koreajjirasi/4814"
+   ]
+  },
+  {
+   "id": 95813,
+   "url": "https://t.me/jump0000/95813",
+   "date": "2026-12-13T01:57:12+00:00",
+   "views": "150",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-13 10:57"
+  },
+  {
+   "id": 95814,
+   "url": "https://t.me/jump0000/95814",
+   "date": "2026-12-13T01:57:15+00:00",
+   "views": "147",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-13 10:57"
+  },
+  {
+   "id": 95815,
+   "url": "https://t.me/jump0000/95815",
+   "date": "2026-12-13T01:57:20+00:00",
+   "views": "147",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-13 10:57"
+  },
+  {
+   "id": 95816,
+   "url": "https://t.me/jump0000/95816",
+   "date": "2026-12-13T01:57:23+00:00",
+   "views": "139",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-13 10:57"
+  },
+  {
+   "id": 95817,
+   "url": "https://t.me/jump0000/95817",
+   "date": "2026-12-13T01:57:26+00:00",
+   "views": "141",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-13 10:57"
+  },
+  {
+   "id": 95818,
+   "url": "https://t.me/jump0000/95818",
+   "date": "2026-12-13T01:57:32+00:00",
+   "views": "141",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-13 10:57"
+  },
+  {
+   "id": 95819,
+   "url": "https://t.me/jump0000/95819",
+   "date": "2026-12-13T01:57:36+00:00",
+   "views": "147",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-13 10:57"
+  },
+  {
+   "id": 95820,
+   "url": "https://t.me/jump0000/95820",
+   "date": "2026-12-13T01:57:45+00:00",
+   "views": "149",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-13 10:57"
+  },
+  {
+   "id": 95821,
+   "url": "https://t.me/jump0000/95821",
+   "date": "2026-12-13T01:57:52+00:00",
+   "views": "154",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-13 10:57"
+  },
+  {
+   "id": 95822,
+   "url": "https://t.me/jump0000/95822",
+   "date": "2026-12-13T01:57:56+00:00",
+   "views": "162",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-13 10:57"
+  },
+  {
+   "id": 95823,
+   "url": "https://t.me/jump0000/95823",
+   "date": "2026-12-13T01:58:00+00:00",
+   "views": "165",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-13 10:58"
+  },
+  {
+   "id": 95824,
+   "url": "https://t.me/jump0000/95824",
+   "date": "2026-12-13T02:05:13+00:00",
+   "views": "164",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-13 11:05"
+  },
+  {
+   "id": 95826,
+   "url": "https://t.me/jump0000/95826",
+   "date": "2026-12-13T02:07:24+00:00",
+   "views": "158",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-13 11:07"
+  },
+  {
+   "id": 95827,
+   "url": "https://t.me/jump0000/95827",
+   "date": "2026-12-13T02:07:26+00:00",
+   "views": "168",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-13 11:07"
+  },
+  {
+   "id": 95829,
+   "url": "https://t.me/jump0000/95829",
+   "date": "2026-12-13T02:20:21+00:00",
+   "views": "148",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-13 11:20"
+  },
+  {
+   "id": 363918,
+   "url": "https://t.me/hankyung_fin/363918",
+   "date": "2026-12-12T22:24:25+00:00",
+   "views": "395",
+   "text": "\"하지 말걸, 답 없다\"…전 재산 주식에 넣은 장현승 근황\nhttps://www.hankyung.com/article/2026121360797",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026121360797"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.8,
+   "date_kst": "2026-12-13 07:24"
+  },
+  {
+   "id": 363923,
+   "url": "https://t.me/hankyung_fin/363923",
+   "date": "2026-12-13T01:01:24+00:00",
+   "views": "199",
+   "text": "반도체 한계 극복한다…1000℃ 견디는 '양자 다이아몬드'\nhttps://www.hankyung.com/article/202612125466i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612125466i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "반도체"
+   ],
+   "score": -1.8,
+   "date_kst": "2026-12-13 10:01"
+  },
+  {
+   "id": 117170,
+   "url": "https://t.me/companyreport/117170",
+   "date": "2026-12-12T22:00:01+00:00",
+   "views": "92",
+   "text": "오늘의 주요 주식 일정\n https://stockinfo7.com/stock/event/list",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/stock/event/list"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.87,
+   "date_kst": "2026-12-13 07:00"
+  }
+ ]
+}
