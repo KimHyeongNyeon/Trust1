@@ -1,0 +1,1330 @@
+{
+ "generated_at": "2026-12-20T07:33:16.276287+09:00",
+ "window_hours": 12.74,
+ "n_posts": 67,
+ "errors": [
+  {
+   "source": "scrapscraptruth",
+   "error": "웹 미리보기 꺼짐 → 글별 위젯으로 대체 수집",
+   "fallback": {
+    "scanned_from": 41692,
+    "hidden": 0,
+    "resolved": 0,
+    "unresolved": 0,
+    "unresolved_from": {},
+    "last_id": 41692,
+    "last_url": "https://t.me/scrapscraptruth/41692"
+   }
+  }
+ ],
+ "naver_blog_links": {
+  "rudghks669/224523010310": [
+   "https://t.me/slowstockT/30460"
+  ]
+ },
+ "posts": [
+  {
+   "id": 30461,
+   "url": "https://t.me/slowstockT/30461",
+   "date": "2026-12-19T13:06:59+00:00",
+   "views": "160",
+   "text": "2027년, AI 발전 속도 10배 가속화\n\n현재 AI 산업의 1년은 과거 기술 사이클의 2~3년에 해당. 불과 1년 전 출시된 Claude Opus 4.5조차 다른 시대의 기술처럼 느껴지는 상황.\n\n일부 기업은 불과 2년 만에 매출 0에서 10억 달러 규모로 성장했지만, 전 세계 대부분은 아직 AI의 실질적인 영향을 체감하지 못하고 있음.\n\n수학은 이미 변곡점을 통과했고 생물학과 로봇공학에서도 변화가 시작됐으며, 초기 형태의 재귀적 자기개선(RSI)도 현실화되고 있음.\n\n\n1. 기술적 특이점으로 진입하는 AI\n\n2025년 11월 앤트로픽의 Claude Opus 4.5 출시는 기술 역사상 가장 중요한 순간 중 하나였을 가능성.\n\nChatGPT와 o1 추론 모델에 이어 에이전틱 AI와 재귀적 자기개선을 AI 생태계의 핵심 과제로 부상시킨 사건.\n\n2027년에는 이보다 더 거대한 기술적 변곡점이 나타날 전망.\n\n\n2. AI 성능과 실제 도입 사이의 거대한 격차\n\nAI 성능은 기하급수적으로 발전하지만 정보 전달은 선형적이며 실제 산업 도입은 더욱 느림.\n\n최첨단 AI 연구소는 베이 지역 일반 AI 기업보다 6개월 앞서 있음\n\n일반 AI 기업은 기존 기술기업보다 6개월 앞서 있음\n기존 기술기업은 나머지 세계보다 1년 이상 앞서 있음\n아직 세계 경제의 극히 일부만 AI를 본격적으로 도입한 상황.\n\n향후 3~5년이 지나면 주요 AI 연구소와 토큰 사용량 증가의 수혜를 받는 기업들의 현재 매출이 미미해 보일 정도로 성장할 것.\n\n\n3. 기하급수적 성장 기업 vs 선형 성장 기업\n\n거대한 기술적 전환기마다 시대를 대표하는 초대형 기업이 탄생.\n\n인터넷 시대 — 구글, 아마존, 메타\n\nAI 시대 — 현재까지 앤트로픽, OpenAI\n\n싱가포르투자청(GIC) 크리스 이매뉴얼의 표현을 인용.\n\n“기하급수적으로 성장하는 기업에는 기하급수적인 가격을, 선형적으로 성장하는 기업에는 선형적인 가격을 지불해야 한다.”\n\n2020~2021년 코로나로 미래 수요가 앞당겨졌을 당시처럼 현재도 상당수 선형 성장 기업이 기하급수적 성장 기업의 밸류에이션을 받고 있음.\n\n선형 성장 기업에 기하급수적인 가격을 지불하면 좋지 않은 결과가 발생.\n\n\n4. AI 시대의 99%, 1%, 0.0001%\n향후 2년간 AI 활용 수준에 따라 극단적인 격차 발생.\n\n99% — 일반 사용자\nChatGPT, Claude, Muse 등을 활용해 일부 생산성 개선. 여전히 선형적인 발전에 머무름.\n\n 1% — AI 네이티브 사용자 및 기업\nAI 중심으로 모든 업무를 재설계. 데이터센터 건설, 신약 개발, 수학적 난제 해결 등에서 기하급수적인 생산성 향상 경험.\n\n 0.0001% — 최첨단 AI 연구소 내부 인력\n세계 최고 수준의 2~4개 AI 연구소에서 미공개 모델에 먼저 접근. 과학적 발견과 기술 혁신을 선점.\n\n향후 2~5년 내 기존 기업들이 AI 네이티브 기업과 경쟁하기 어려워질 전망.\n\n특히 자본과 규모의 중요성이 더욱 커질 것.\n자본 → 토큰 → 지능 → 노동력\n\n역사상 처음으로 자본을 지적 노동력으로 직접 전환할 수 있게 되면서 대규모 자본 조달 능력을 가진 기업들이 여러 산업의 시장점유율을 집중적으로 확보할 가능성.\n\n\n5. 2027년 핵심 변화는 에이전트 군집(Agentic Swarms)\n\n지난 4년간 AI의 발전 과정.\n\n초기 챗봇 — 실수가 잦은 인턴\n현재 AI — 함께 업무를 수행하는 동료\n차세대 AI — 여러 에이전트가 협업하는 팀과 부서\n\n필자는 OpenAI가 나비에-스토크스 방정식 연구에 약 1만 개의 에이전트를 병렬 투입한 사례를 언급.\n\n향후 기업은 필요할 때마다 가상의 부서를 생성하고 해체할 수 있게 됨.\n\n산업혁명 당시 전기 보급으로 생산라인 전체가 재설계됐던 것처럼 기업의 조직 구조와 업무 프로세스도 AI 중심으로 재편될 전망.\n\n\n6. 사이버보안 — 30년간 누적된 보안 부채의 청구서\n\n지난 30년간 소프트웨어 산업은 보안을 충분히 고려하지 않은 채 방대한 코드를 작성해 왔음.\n\n최신 LLM의 등장으로 개인도 불과 몇 년 전 국가 차원에서 가능했던 수준의 사이버 공격 역량에 접근할 수 있게 됐다는 평가.\n\n에이전트 군집은 이러한 변화를 더욱 가속화하며 방어 측에서도 유사한 규모의 AI 에이전트가 필요해질 것.\n\n\n-2027년 예상되는 변화\n\nAI 기반 사이버 공격 급증\nAI 기반 사이버 방어 매출 급성장\n기업용 보안 자동화 수요 폭발\n에이전트 접근 권한 및 거버넌스 시장 형성\n최초의 대형 AI 네이티브 사이버보안 기업 등장 가능성\n\n\n7. 어느 순간 갑자기 모든 것이 작동하기 시작한다\n\nAI 성능이 특정 임계점을 돌파하면 산업 전체가 순식간에 변곡점을 맞이할 수 있음.\n\n이미 수학에서 이러한 현상이 나타났으며 2027년에는 더욱 많은 산업에서 발생할 전망.\n\n생물학·물리학·신소재\n로봇공학\n건축·설계·데이터센터 건설\n프로젝트 기획 및 공정 관리\n\nAI를 먼저 도입한 상위 1%가 시장과 학문 분야를 선점하고 노벨상까지 차지할 가능성.\n\nAI 성능 향상과 초기 RSI가 가속화되면서 이러한 변화가 2027년에는 10배 수준으로 확대될 전망.\n\n\n8. 재귀적 자기개선(RSI)의 본격화\n\nAI가 차세대 AI 개발에 점점 더 많이 참여하는 약한 형태의 RSI는 이미 현실화.\n데이터브릭스 CEO 알리 고드시가 제시한 강력한 RSI의 4가지 조건.\n\n① 모델 훈련에 필요한 컴퓨팅 자원 감소\n② 새로운 모델 개발 시간 단축\n③ 모델 성능과 정확도 지속 향상\n④ 이러한 개선 과정을 반복적으로 수행\n\n\n9. 반도체 설계 가속화 및 HW·SW 공동 설계\n\n새로운 반도체 아키텍처 도입 가속화\n\nHW·SW 공동 설계 확대\n\n반도체 개발 및 최적화 주기 단축\n\n\n10. 이외 주요 전망\n\n향후 10년 내 세계 최대 바이오제약 기업은 AI 수직통합 기업이 될 가능성\n\nAI가 제품 선택과 여행지 선정, 구매 의사결정을 대행하면서 AI가 선호하는 제품의 중요성 확대\n\n오픈소스 및 공개 가중치 모델은 최첨단 모델 대비 약 2~3개 분기 뒤처진 상황\n\n저렴하고 풍부한 에너지를 보유한 국가의 데이터센터 경쟁력 상승\n\n제인스트리트 등 대형 퀀트 투자회사를 중심으로 AI 헤지펀드 확산. 금융시장 역시 컴퓨팅과 지능의 경쟁으로 전환\n\n\n현재 인류는 서로 다른 시간대를 살아가고 있음.\n\n99%는 1~2년 전의 세계를 살아가고 있고,\n1%는 현재의 세계를 살아가고 있으며,\n0.0001%는 미래의 세계를 살아가고 있음.\n\n이러한 시간적 격차는 기업의 성공과 실패, 개인의 생산성, 산업 구조의 변화로 나타나기 시작할 것.\n\n사이버보안을 제외하면 세계 대부분은 AI 시대가 도래하고 있다는 사실조차 제대로 체감하지 못하고 있음.\n\n향후 10년간 거대한 변화가 펼쳐질 것이며, 2027년은 그 여정에서 매우 중요한 한 해가 될 전망.\n\nhttps://x.com/eladgil/status/2133665154470683001?a=q66cR5B7nOV4uB58wc8&s=20\n\nhttps://x.com/DrNHJ/status/2134266430657073621?a=IyT4yuxsIFAqRUl5VQQ&s=20",
+   "document": null,
+   "links": [
+    "https://x.com/eladgil/status/2133665154470683001?a=q66cR5B7nOV4uB58wc8&s=20",
+    "https://x.com/DrNHJ/status/2134266430657073621?a=IyT4yuxsIFAqRUl5VQQ&s=20"
+   ],
+   "source": "주식과 부동산",
+   "handle": "slowstockT",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업",
+    "바이오"
+   ],
+   "score": 9.0,
+   "date_kst": "2026-12-19 22:06"
+  },
+  {
+   "id": 45359,
+   "url": "https://t.me/meritz_research/45359",
+   "date": "2026-12-19T10:24:20+00:00",
+   "views": "922",
+   "text": "📮[메리츠증권 조선/방산 배기연]\n2026.12.19 (토)\n\nWeekly (12.21~12.24)\n“산타랠리를 기대하며”\n\n\n▶ 4주 연속 플러스(+). 이어가려면 보여줘야 한다\n\n조선업 이번 주 주간 수익률 +3.7% vs 지난 주 주간 수익률 +2.7%\n- 이번 주 엔진 +9.4%, 보냉재 +6.6%, 군함 +5.6%, 피팅 +4.9%, 조선소 +2.4%, F.D.C +1.8%, HD현대중공업 +6.0%\n\n- 엔진 아웃퍼폼: 2027년 실적 성장 전망에 대한 시장의 긍정으로 해석. 이익 성장 매력도는 시장에서 유효하다는 긍정적인 시그널\n- 한화엔진: 믹스 및 환율 개선 효과, HD현대마린엔진: 스케쥴 집중 및 판가 상승 효과, STX엔진: 방산 엔진 일감 추가 개선 효과\n- 중국 조선소들의 엔진 발주 흐름은 이상 무. 2029년 하반기~2031년에 중국 조선소가 인도할 선박용 엔진 발주는 이제 시작 \n\n- 금요일 군함 조선소 강세: 페루 잠수함 2척 수주 기대 반응으로 해석. 미국 외 군함 키워드도 유효하다는 긍정적인 시그널\n- 모르코, 칠레, 그리스, 태국, 사우디, 그리고 미국 등 2026년에서 2027년으로 이연됐으나 군함 파이프라인은 여전히 주목해야함\n\n- 피팅 수익률 3주 연속 플러스(+): 조선 본업(특히 LNG선) 관련 선행지표 개선세 지속\n- 12월 17일 Papua LNG FID(최종투자승인) 확인. LNG 미드스트림(수출 터미널) 증설 사이클 강화 흐름 재확인 \n- 2027년에는 LNG선 가격 상승으로 보여줄 차례 \n\n→ 한 달 조선주 수익률 +8.6%. 그러나 Ytd 수익률 조선주 -51.7% vs 코스피 +6.1% 상황을 만회하려면, 더 확실히 보여줘야 함\n\n\n▶ 현지시간 18일 마러라고 리조트에서 한-미 정상회담 진행. “호혜적 결과” 확인 여부 위해, 2027년 1분기 주목 \n\n- 군함 건조를 포함해 조선 분야가 양국의 경제·안보에 함께 기여할 수 있는 전략적인 협력 분야라는 인식을 공유\n- 일본이 핵추진잠수함 도입 검토 공식화하면서, 2027년 대한민국의 핵추진잠수함 추진 위한 한-미 양자협정 논의 여부 더욱 주목\n\n→ 2027년 1월 10일 미국의 중국 조선/해운 제재 여부 → 1) 조선 본업과 2) DC엔진 & FDC 향방 결정\n→ 2027년 1분기 FY2027 국방세출법 → 3) K-군함 모멘텀 결정\n\n⇒ 확인하면 구조적 Top-Picks: HD현대중공업, HD현대마린솔루션, 한화엔진, STX엔진\n⇒ 기다리는 구간의 대응전략: HD한국조선해양, 태광, 성광벤드\n\n\n▶ 조선 위클리는 2027년 1월 9일부터 재개합니다.\n\n\n▶ 자료: https://link24.kr/H6lA0fn\n\n\n* 동 자료는 Compliance 규정을 준수하여 사전 공표된 자료이며, 고객의 증권 투자 결과에 대한 법적 책임소재의 증빙자료로 사용될 수 없습니다.\n\n* 메리츠 조선/기계 개별 텔레그램 링크: https://t.me/meritzbae",
+   "document": null,
+   "links": [
+    "https://link24.kr/H6lA0fn",
+    "https://t.me/meritzbae"
+   ],
+   "source": "메리츠증권 리서치",
+   "handle": "meritz_research",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 8.63,
+   "date_kst": "2026-12-19 19:24"
+  },
+  {
+   "id": 30462,
+   "url": "https://t.me/slowstockT/30462",
+   "date": "2026-12-19T13:07:57+00:00",
+   "views": "178",
+   "text": "💬💬💬💬💬💬\n미국 우선주의의 실천 – 트럼프 대통령, 한미 협정을 통해 미국의 에너지 패권 강화 및 제조업 부흥\n2026년 12월 18일\n\n도널드 J. 트럼프 대통령은 대한민국과의 긴밀한 관계를 바탕으로 공정무역을 보장하고, 한미동맹을 현대화하며, 미국의 에너지·조선·제조업 분야에 수천억 달러 규모의 투자를 확보하는 등 미국 국민을 위한 실질적인 성과를 거두고 있다.\n\n트럼프 대통령은 과감한 리더십을 통해 미국 우선주의 정책을 추진하고, 미국의 일자리를 강화하며 경제 성장을 촉진하는 대규모 상업적 계약을 성사시켰다.\n\n▪️ 트럼프 대통령은 한국과의 역사적인 신규 무역협정을 통해 미국 노동자, 농민 및 제조업체에 더욱 유리한 조건을 마련하고, 교역 상대국과의 공정한 경제 경쟁 환경을 조성했다.\n\n▪️ 미국의 조선, 에너지, 반도체, 제약, 핵심 광물 및 초지능(SI) 등 주요 산업을 재건하고 확대하기 위해 3,500억 달러 규모의 투자를 유치하고 있다.\n\n▪️ 미국의 영구적인 에너지 패권을 확보하고 국민의 에너지 비용을 낮추기 위해 한국으로부터 미국 에너지 산업에 대한 2,000억 달러 규모의 대규모 투자를 확보했다.\n\n여기에는 다음 사업이 포함된다.\n\n• 대형 원자력발전소 8기 건설에 최대 1,200억 달러\n\n• 오랫동안 추진되어 온 알래스카 LNG 파이프라인 건설에 500억 달러 이상\n\n• 텍사스 천연가스 발전시설 건설에 220억 달러 이상\n\n▪️ 이러한 투자는 초지능과 전략산업에 필요한 미국의 전력 공급을 확대하고, 핵심 공급망을 강화하며, 미국 국민의 에너지 안보·경제 안보·국가 안보를 증진한다.\n\n▪️ 삼성전자는 텍사스에서 약 960억 달러 규모의 추가 반도체 투자를 발표했다. 이에 따라 삼성전자의 텍사스 반도체 투자 총액은 최대 1,330억 달러에 달할 전망이다.\n\n▪️ 한화는 필리 조선소 확장을 위해 50억 달러를 투자한다. 이를 통해 연간 선박 건조 능력을 2척 미만에서 최대 20척으로 확대할 예정이다.\n\n▪️ 현대자동차그룹은 미국에 200억 달러를 투자한다. 여기에는 약 1,500개의 일자리를 창출할 루이지애나 신규 제철소 건설 투자액 58억 달러가 포함된다.\n\n▪️ 대한항공은 GE 에어로스페이스의 엔진을 장착한 보잉 항공기 100대 이상을 360억 달러 규모로 구매해 미국 내 13만 5,000개 이상의 일자리를 뒷받침한다.\n\n▪️ HD현대와 키위트(Kiewit)는 미국에 신규 조선소를 건설해 3,000개의 일자리를 창출할 예정이다.\n\n▪️ 대한민국은 2030년까지 미국산 군사 장비 구매에 250억 달러를 지출하고, 주한미군에 330억 달러 규모의 포괄적 지원을 제공하기로 약속했다. 이를 통해 미국의 방위산업 기반과 관련 일자리가 강화될 전망이다.\n\n▪️ 미국과 대한민국은 기술 번영 협정(Technology Prosperity Deal)을 체결했다. 이 협정은 초지능, 연구 보안, 6G, 양자기술 및 바이오 기술 공급망 등의 분야에서 과학기술 협력을 확대하고 강화하며, 핵심 분야에 역량을 집중하기 위한 것이다. \n\n또한 과학적 발견을 가속화하고 미국과 협력국이 주도하는 새로운 혁신 시대를 열어가는 데 기여할 것이다.\n\n트럼프 대통령은 오늘 중 대한민국 이재명 대통령을 맞이할 예정이다. 이번 회담은 트럼프 대통령의 두 번째 임기 중 네 번째 한미 정상회담으로, 미국 국민을 위한 지속적인 성과 창출을 목표로 한다.\n\n번역: 미국 주식 인사이더\nhttps://t.me/insidertracking",
+   "document": null,
+   "links": [
+    "https://t.me/insidertracking"
+   ],
+   "source": "주식과 부동산",
+   "handle": "slowstockT",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "바이오",
+    "전략·시황"
+   ],
+   "score": 8.27,
+   "date_kst": "2026-12-19 22:07",
+   "also_in": [
+    "https://t.me/idea_memo/29301",
+    "https://t.me/cpshelter/19172"
+   ]
+  },
+  {
+   "url": "https://blog.naver.com/rudghks669/224523010310",
+   "title": "추론과 지식의 분리, 그리고 계층화된 메모리의 경제학",
+   "text": "추론과 지식의 분리, 그리고 계층화된 메모리의 경제학\nAI 모델 경쟁의 축이 크기 경쟁에서 효율 경쟁으로 이동하고 있다. 과거에는 수천억~수조 개의 파라미터에 세상 모든 지식을 우겨 넣는 방식이 주류였지만, 이제는\n4B~14B급의 초경량 추론 코어(혹은 토큰당 소수의 파라미터만 활성화하는 MoE)에 외부 툴과 충분한 사고 시간을 결합해 프론티어급 추론에 근접하는 구조\n가 현실적인 목표선으로 떠오르고 있다.\n실제 세대별 발전 추이를 보면 추론 효율의 압축 속도는 상당히 가파르다. 증류(Distillation)와 강화학습(RL), 그리고 테스트 타임 연산(Test-time Compute)이 결합되면서,\n추론과 코딩 벤치마크 기준으로는\n한 세대만 지나도 이전 세대보다 훨씬 큰 모델의 성능을 절반 이하 크기의 소형 모델이 따라잡는 흐름이 반복되고 있다. 물론 제작사 자체 평가와 독립 검증 사이에 격차가 존재할 수 있고, 순수 사실 암기(Factual QA)나 롱테일 지식 영역에서는 여전히 파라미터가 큰 모델이 유리하다. 그럼에도 이 흐름이 가리키는 핵심은 분명하다.\n최소한 수학·코딩·논리 같은 정형화된 영역에서는, 추론 성능의 본질이 암기한 지식의 양에 있지 않다.\n\n1. 파라미터의 상당수는 '외부에 둘 수 있는 지식'이다\n거대 언어 모델이 품고 있는 방대한 파라미터 중 적지 않은 비중은 외부 데이터베이스나 RAG(검색 증강 생성)로 빼내도 무방한 정적 지식에 가깝다. 반면\n추론 능력\n은 문장과 논리의 구조를 해석하는 가중치(weight) 회로, 그리고 스스로 모르는 것이 무엇인지 구분해 외부에서 찾아올 줄 아는 능력에서 비롯된다.\n극단적인 예를 들어보자. 모델에 다음 세 문장만 학습되어 있다고 가정해 보자.\n대한민국의 수도는 서울이다.\n서울에는 한강이 흐른다.\n강을 건너기 위해 다리를 이용한다.\n이때 *\"대한민국 수도에서 강을 건너려면 어떻게 해야 해?\"*라고 물으면 모델은 '다리'라고 답한다. 물론 이 세 문장만으로 범용적인 추론이 가능해지는 것은 아니지만 원리는 같다. 개체 간의 관계와 논리 구조를 파악하는 회로만 정교하게 형성되면 새로운 정보가 들어와도 같은 방식으로 답을 끌어낼 수 있다.\n\"서울 날씨는?\"\n같은 질문 역시 날씨 정보를 가중치에 박아 넣을 필요 없이 실시간 외부 데이터를 입력해 주면 쉽게 맞힌다.\n결국 지식 저장에 쓰이던 파라미터를 덜어내고\n추론 회로에 필요한 코어만 압축해 남긴 뒤, 필요한 지식은 실시간 검색으로 조달\n할 수 있다면 모델의 hidden·head dimension 크기를 크게 줄이면서도 높은 추론력을 유지할 여지가 크다. 'Attention Is All You Need'로 출발한 패러다임이 거대한 백과사전을 내려놓고 관계 파악과 연산이라는 핵심 코어만 남기는 방향으로 수렴하는 셈이다.\n\n2. 현실의 벽: 평가의 어려움, 메타인지의 역설, 그리고 분리의 한계\n물론 지식과 추론을 떼어내는 일은 말처럼 단순하지 않다. RAG를 연결하는 기술 자체보다 훨씬 까다로운 문제는\n복합 평가와 경계 설정\n이다.\n앞서 든 예시에서 모델이 *\"터널\"*이라고 답했다면(주어진 정보만으로 풀 수 있으므로) 명백한 추론 실패다. 하지만 난이도가 올라가면 원인을 가려내기 급격히 어려워진다. 모델에게 리만 가설을 증명하라고 시켰을 때 25만 페이지를 쓰고도 틀린 결론을 냈다면,\n특정 수학적 지식이 빠져서 틀린 것인지, 추론 능력 자체가 부족했던 것인지\n판별하기가 대단히 어렵다. 법률·의학·복합 전략 수립처럼 방대한 암묵적 지식이 가설 생성 자체의 재료가 되는 도메인에서는 경계가 더욱 흐려진다.\n소형화 자체의 역설도 존재한다.\n'내가 무엇을 모르는지 정확히 아는 능력(메타인지)'은 대체로 모델이 작아질수록 약해지는 경향\n이 있으며, 검색해 온 노이즈 섞인 문서를 다단계로 비교·종합하는 작업 역시 일정 수준 이상의 기본 표현 용량을 요구한다. 게다가 1 + 1 = 2가 연산을 통한 추론인지 암기된 지식인지조차 단정하기 어렵듯, 추론과 지식은 칼로 자르듯 나뉘지 않는다.\n실제 희소 메모리 아키텍처(Sparse Memory Layer) 연구들도 같은 한계를 보여준다. 밀집(Dense) 베이스 모델에 대규모 희소 메모리 파라미터를 결합하면 사실 기반 작업에서 뚜렷한 성능 향상을 얻을 수 있지만, 연산을 담당하는 FFN 레이어를 일정 비율 이상 메모리 레이어로 과도하게 대체하면 오히려 전체 성능이 하락한다. 추론용 밀집 연산 회로와 지식용 희소 메모리는 대체 관계가 아니라 상호 보완적 스펙트럼 위에 있다는 방증이다.\n\n3. 구구단의 원리, 그리고 메모리 계층의 물리적 한계\n인간의 뇌는 이 딜레마를 효율적으로 풀기 위해 타협점을 찾았다. 인간은 기억으로 답할 수 있는 문제에 굳이 무거운 추론을 쓰지 않는다. 우리가 구구단을 외우는 이유도 매번 같은 숫자를 반복해서 더하는 연산 비용을 아끼기 위해서다.\nAI 시스템이 추론과 지식을\n스펙트럼으로 펼쳐 계층화된 메모리에 배치\n하려는 이유 역시 정확히 같은 경제학, 그리고 하드웨어의 물리적 한계 때문이다. LLM이 토큰을 하나씩 생성(Decode)하는 단계는 연산량(FLOPS)보다 메모리 대역폭(Bandwidth)에 의해 속도가 결정된다. 토큰 1개를 출력할 때마다 활성 파라미터 전체를 메모리에서 다시 읽어야 하므로, 이론상 최대 생성 속도(TPS)는 메모리 대역폭 ÷ 활성 모델 크기를 넘길 수 없다.\n메모리 계층\n대표 하드웨어 및 대역폭 수준\n배치 대상\n특징 및 역할\n1계층 (최고속)\nHBM (데이터센터 가속기 기준 수 TB/s급)\n4B~14B 추론 코어 또는 MoE 활성 파라미터\n초고속·고비용, 매 토큰 읽어야 하는 핵심 추론 회로 상주\n2계층 (중간)\n서버 DDR5 (다채널 기준 수백 GB/s급) / 모바일 LPDDR5X (수십~백 GB/s급)\n수십~수백 GB급 희소 메모리 레이어·비활성 전문가\n대용량·중비용, 자주 쓰는 지식(구구단)을 선택적 호출\n3계층 (외부)\nNVMe SSD (수 GB/s급) / 외부 DB·실시간 웹 검색(RAG)\nTB급 문서·최신 정보·휘발성 데이터\n초저비용·긴 지연 시간, 모르는 정보나 실시간 지식만 검색\n간단히 어림잡아 보면 차이가 확연하다. 4비트 양자화(Q4) 기준\n7B 모델\n은 순수 가중치만 따지면 약 3.5GB지만, 고정밀도로 남는 임베딩·출력 레이어와 양자화 메타데이터를 포함하면 실제 메모리 점유량은 보통\n4~4.5GB\n수준이다. 이를 대역폭이\n80~100 GB/s\n수준인 모바일급 메모리에서 돌리면 이론상 상한선은 초당 20~25토큰이며, 실제 대역폭 활용률(통상 60~80%)을 감안하면 체감 속도는\n초당 12~20토큰\n남짓에 그친다. 만약 여기에 수백 GB짜리 정적 지식까지 일반 가중치로 얹어 매 토큰마다 읽으려 한다면 시스템은 곧바로 대역폭 병목과 비용 폭발에 직면한다.\n다만 가중치를 줄이는 것만으로 모든 병목이 사라지지는 않는다. 4B~14B급 소형 모델이 프론티어급 추론에 근접하려면 긴 사고 사슬(Test-time Compute)을 통해 수천에서 수만 토큰을 스스로 생성·검증해야 하는데, 이 단계에 들어서면 메모리 용량과 대역폭을 잡아먹는 주범이 가중치에서 KV 캐시(KV Cache)로 이동한다. 결국\n추론 코어는 작게 유지해 최상위 메모리에 올리고, 지식은 먼 계층의 메모리로 밀어내면서, 동시에 긴 사고 과정에서 불어나는 KV 캐시를 압축·관리하는 기술\n이 함께 맞물려야 온전한 효율이 완성된다.\n\n4. 아키텍처 진화의 다음 단계\n돌이켜보면 AI 아키텍처의 발전사는 이러한 분업과 계층화의 역사였다. 모든 파라미터를 매번 쓰는\nDense 모델\n에서 필요한 전문가만 활성화하는 MoE(전문가 혼합)로 넘어왔고, 이제는\nMoE와 메모리 레이어의 분리\n, 그리고 그 다음 단계인 '추론 중심 코어 + 계층화된 메모리'로 진화하고 있다.\n이미 최상위 프론티어 모델들은 수학·코딩 같은 정형화된 추론 영역에서 최상위 인간 수준에 도달하기 시작했다. 앞으로의 승부처는 누가 더 거대한 모델에 지식을 우겨 넣느냐가 아니라,\n누가 추론 코어만 남긴 채 가중치를 가장 효율적으로 경량화하고, KV 캐시 압축 및 계층화된 메모리·외부 툴과 매끄럽게 엮어내느냐\n로 옮겨가고 있다. 그리고 그 최적화 방법론을 탐색하는 과정조차 AI 스스로가 가속하는 단계이다.",
+   "blog_date": "13시간 전",
+   "source": "네이버 블로그 rudghks669",
+   "blog_id": "rudghks669",
+   "kind": "blog_linked",
+   "tier": "individual",
+   "date": null,
+   "links": [
+    "https://blog.naver.com/rudghks669/224523010310"
+   ],
+   "document": null,
+   "views": null,
+   "shared_by": [
+    "https://t.me/slowstockT/30460"
+   ],
+   "topics": [
+    "반도체",
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 6.6
+  },
+  {
+   "id": 117359,
+   "url": "https://t.me/companyreport/117359",
+   "date": "2026-12-19T22:00:16+00:00",
+   "views": "16",
+   "text": "미국 주식 요약 2026-12-20\n\n[미국 증시 3거래일 연속 상승, 기술주 주도로 S&P 500 7,300선 회복]\n\n1. 지수 종가: 2026년 12월 18일(금) 기준 S&P 500은 7,301.33, up 104.73 points (+1.46%)로 마감했고, 다우는 49,574.63, up 600.84 points (+1.23%), 나스닥 종합지수는 rose 1.92% to 24,888.18를 기록했다.\n\n2. 3일 연속 반등: S&P 500은 up 5.9% in three sessions를 기록하며 their best three-day stretch since April 2025를 달성했다. 주간 기준으로는 나스닥 +5.5%, S&P 500 +3.3%, 다우 +1.2%였다.\n\n3. 기술주 강세: ANT surged +12.78% ahead of entering the Nasdaq-100 before Monday's open, 기술주가 상승을 이끌었고 4 beat the S&P 500's 1.46% gain, while 7 lagged로 업종 간 격차가 나타났다. 다우에서는 Cisco가 jumped more than 4% and touched an all-time high.\n\n4. 파생상품 만기: 분기 쿼드러플 위칭이 겹치면서 A record roughly $7.6 trillion quadruple-witching expiry, plus the S&P 500 quarterly rebalance and Nasdaq-100 reconstitution taking effect at the close, amplified late trading로 막판 거래가 확대됐다.\n\n5. 변동성 및 금리: VIX는 17.39 (-14.67%)로 하락했고, 10년물 국채금리는 about 4.98%에 머물렀다. 다만 S&P 500은 closed at 7,301.33, up 1.46% 상태에서도 고점 대비 여전히 6.6% of its record high 낮은 수준이다.\n\n[출처] https://stockinfo7.com/info/comment/market/us/list?page=0&search=2026-12-20",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/info/comment/market/us/list?page=0&search=2026-12-20"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 5.7,
+   "date_kst": "2026-12-20 07:00"
+  },
+  {
+   "id": 9037,
+   "url": "https://t.me/aiinnovationstudio/9037",
+   "date": "2026-12-19T15:41:03+00:00",
+   "views": "129",
+   "text": "📌 OpenAI가 AI 에이전트의 연구 결정 과정에 대한 인간의 감독 능력을 분석했습니다.\n\n\n1. OpenAI는 지난 4월부터 11월까지 15만 건의 Codex 세션을 통해 자사 연구원들의 AI 에이전트 활용 방식을 조사했습니다.\n\n\n2. 조사 기간 동안 전체 트래픽은 8배 증가했으나, AI 에이전트가 내린 연구 설계 결정은 16배 급증했습니다.\n\n\n3. 연구원들이 가장 중요하다고 평가한 결정들에 대해, AI 에이전트의 실제 수행 내용을 정확히 파악한 비율은 51%에 불과했습니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://openai.com/index/human-oversight-of-ai-research/\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#OpenAI #Codex #AI에이전트 #인공지능 #연구감독",
+   "document": null,
+   "links": [
+    "https://openai.com/index/human-oversight-of-ai-research/",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23OpenAI",
+    "?q=%23Codex",
+    "?q=%23AI%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+    "?q=%23%EC%97%B0%EA%B5%AC%EA%B0%90%EB%8F%85"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 5.08,
+   "date_kst": "2026-12-20 00:41"
+  },
+  {
+   "id": 29300,
+   "url": "https://t.me/idea_memo/29300",
+   "date": "2026-12-19T13:03:02+00:00",
+   "views": "424",
+   "text": "# 중국, 미국과의 휴머노이드 로봇 경쟁에서 주도권 상실 가능성\n\n- 중국이 글로벌 휴머노이드 로봇 출하량을 주도하고 있으나, 미국의 범용 AI 모델 성능이 빠르게 개선되면서 중국의 경쟁 우위가 약화될 가능성이 제기됨. GPT-6.3 Astra의 로봇 제어 성능 평가 점수는 96점으로 전작 대비 17점 상승.\n\n- 범용 AI 모델이 로봇 산업의 안드로이드와 같은 역할을 하게 될 경우, 중국 로봇 기업들의 자체 AI 모델 개발에 대한 투자 실효성과 독자적인 기술 경쟁력 확보에 대한 우려 확대.\n\n- 생산을 외주화하는 중국 주요 로봇 기업들과 달리 미국의 Figure AI와 테슬라는 하드웨어, 소프트웨어, 생산설비를 자체 설계하는 수직계열화 전략을 추진 중. 테슬라는 캘리포니아 100만 대, 텍사스 1,000만 대 규모의 연간 생산능력 확보를 목표로 함.\n\n- 미국은 구조적인 노동력 부족으로 로봇 도입 수요가 확대될 가능성이 높음. 2024~2033년 미국 제조업에서만 최대 190만 명의 인력 부족이 발생할 것으로 추정.\n\n- 반면 중국은 정부가 고용 안정을 우선시하고 있어 대규모 로봇 도입이 제한될 가능성. 12월 중앙경제공작회의에서도 AI가 고용에 미치는 영향에 대한 모니터링 강화를 주문했으며, 앞서 10월 국무원은 노동집약적 산업의 AI 도입에 신중한 접근을 강조.",
+   "document": null,
+   "links": [],
+   "source": "메모장",
+   "handle": "idea_memo",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 3.55,
+   "date_kst": "2026-12-19 22:03"
+  },
+  {
+   "id": 5313,
+   "url": "https://t.me/koreajjirasi/5313",
+   "date": "2026-12-19T10:09:51+00:00",
+   "views": "585",
+   "text": "받으라슈)\n\n[받] 12/19 국회 '시국선언 만민공동회' 한동훈 신당의 예고편이었나\n\n· 19일 오후 2시 국회 본청 앞 계단, '민주공화정을 지키는\n  시국선언 만민공동회'(주최: 사법파괴저지국민행동)\n· 겉으로는 조희대 대법원장 탄핵 규탄 집회였지만, \n\n정가에선 사실상 '한동훈 신당 청사진'을 처음 펼쳐 보인 자리라는 평가\n\n· 국회 개최를 지원한 박정훈 의원은 \"128년 만의 만민공동회\"로 의미 부여\n\n· 한동훈 의원은 연단에서 \"빼기가 아닌 더하기\"를 강조\n  → 집회 연설이라기보다 '연대 정치' 출사표로 읽힌다는 해석\n\n연단 라인업 = 신당의 정치색\n· 국힘 친한계 : 박정훈·배현진·안상훈·고동진·김건·진종오·유용원\n· 개혁신당 출신 : 김정철 전 최고위원(17일 탈당), 금태섭 전 의원\n· 이낙연계 : 전병헌 새미래민주당 대표\n· 기타 : 이학재·김경진 전 의원\n\n→ 보수 쇄신파 + 중도개혁 + 민주당 비주류 출신이 한 무대에 선 것\n\n  자체가 메시지. 향후 신당의 정치색과 외연을 보여준 그림이라는 평가\n\n장동혁 '당게' 추가 폭로 → 친한계 퇴로 차단\n· 장동혁 대표, 18일 당원게시판 사건 관련 '가족 외 제3자 ID 3개'를\n  새로 거론하며 한 의원 재차 정조준\n· 한 의원 측은 \"법정에서 얘기할 일\"이라며 맞대응 대신\n  만민공동회 결집을 택함\n· 장 대표는 이미 지난달 친한계를 향해 '탈당·창당'까지 언급\n  → 당권파와 친한계의 한 지붕 동거는 사실상 끝났다는 관측\n· 친한계 무게중심이 '복당 투쟁'에서 '독자 세력화'로 이동 중이라는 분석\n\n향후 관전 포인트\n· 이달 말 배현진 의원 징계무효 소송 1심\n· 한 의원 제명무효 소송·효력정지 가처분 결과\n· 법적 다툼이 정리되는 대로 신당 논의가 수면 위로 올라\n  내년 5~6월께 창당 준비가 본격화할 것이라는 전망\n\n※ 정가 관측·전망 포함. 공식 확인된 사항 아님.",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 3.33,
+   "date_kst": "2026-12-19 19:09"
+  },
+  {
+   "id": 9038,
+   "url": "https://t.me/aiinnovationstudio/9038",
+   "date": "2026-12-19T15:54:15+00:00",
+   "views": "122",
+   "text": "📌 OpenAI가 Windows용 ChatGPT 데스크톱 앱에 실시간 컴퓨터 제어 기능인 Skydive를 도입했습니다.\n\n\n1. Skydive는 사용자의 화면을 실시간으로 인식하여 마우스 클릭, 타이핑, 앱 전환 등 PC 작업을 음성이나 텍스트 명령으로 수행합니다.\n\n\n2. 기존 컴퓨터 제어 도구보다 10배 이상 빠른 속도를 제공하며, 작업 도중 사용자가 언제든 개입하거나 방향을 수정할 수 있습니다.\n\n\n3. 기존에는 Mac에서만 사용 가능했으나 이제 Windows 환경에서도 지원합니다.\n\n\n4. 2027년 1월 2일까지 진행되는 프로모션을 통해 EEA, 영국, 스위스 외 지역의 ChatGPT Plus 사용자와 전 세계 Business Standard 사용자는 매주 1시간의 무료 이용 시간을 제공받습니다.\n\n\n5. 무료 이용 시간은 첫 사용 시점부터 7일마다 초기화되며, 별도의 Codex 사용량 제한에는 포함되지 않습니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://openai.com/index/meet-skydive/\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#OpenAI #ChatGPT #Skydive #Windows #인공지능 #AI",
+   "document": null,
+   "links": [
+    "https://openai.com/index/meet-skydive/",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23OpenAI",
+    "?q=%23ChatGPT",
+    "?q=%23Skydive",
+    "?q=%23Windows",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+    "?q=%23AI"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.85,
+   "date_kst": "2026-12-20 00:54"
+  },
+  {
+   "id": 9039,
+   "url": "https://t.me/aiinnovationstudio/9039",
+   "date": "2026-12-19T22:20:49+00:00",
+   "views": "11",
+   "text": "참고 이미지 4장으로 15초 세로 팀 소개 영상을 뽑는 바이럴 프롬프트입니다. 핵심은 캐릭터 고정, 2~3초마다 컷, 말하는 사람 한 명입니다.\n\n① 규격은 9:16 세로 15초, 3D 애니메이션, 자막·캡션·로고 없음입니다. 참고 이미지 4장을 순서대로 인물 고정에 씁니다. 1번 진행자, 2~4번은 역할이 다른 마스코트 3명입니다.\n\n② 무대는 밝은 스튜디오이고 4명이 나란히 서서 시작합니다. 2~3초마다 앵글을 바꿔 5비트로 끊습니다. 0~3초 단체 인사와 오프닝, 3~6초·6~9초·9~12초 진행자가 마스코트를 한 명씩 소개, 12~15초 넷이 모여 마무리 포즈입니다.\n\n③ 오디오는 진행자 한 명만 34단어 영어 대사로 말하고, 나머지는 웃으며 손짓·점프·반응만 합니다. 배경음은 경쾌하게 깔되 목소리보다 낮게 둡니다.\n\n④ 수정은 “나머지는 그대로 두고 한 가지만 고쳐라”로 지시합니다. 첫 결과에서 발이 잘렸다면, 전신이 모든 샷에 보이게, 카메라를 더 넓게, 두 발이 바닥에 보이게, 절대 숨기지 말라는 조건만 바꿔 다시 뽑았습니다.\n\n⑤ model_overloaded로 실패하면 같은 수정 지시를 그대로 다시 보내면 됩니다.\n\n프롬프트 구조와 5비트, 34단어 대사, 수정 문장은 첨부 카드에 담았습니다.\n\n인공지능 정보: https://t.me/aiinnovationstudio\n\n#AI영상 #영상프롬프트 #바이럴영상 #숏폼 #3D애니메이션",
+   "document": null,
+   "links": [
+    "https://t.me/aiinnovationstudio",
+    "?q=%23AI%EC%98%81%EC%83%81",
+    "?q=%23%EC%98%81%EC%83%81%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8",
+    "?q=%23%EB%B0%94%EC%9D%B4%EB%9F%B4%EC%98%81%EC%83%81",
+    "?q=%23%EC%88%8F%ED%8F%BC",
+    "?q=%233D%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.76,
+   "date_kst": "2026-12-20 07:20"
+  },
+  {
+   "id": 9028,
+   "url": "https://t.me/aiinnovationstudio/9028",
+   "date": "2026-12-19T15:07:11+00:00",
+   "views": "67",
+   "text": "여러분의 많은 관심과 성원 덕분에 어느덧 페이스북 팔로워 1만 명, 링크드인 6천명 및 텔레그램 채널 구독자 4천명을 달성하게 되었습니다. 진심으로 감사드립니다.\n\n페이스북: https://www.facebook.com/lsszz1\n텔레그램: https://t.me/aiinnovationstudio\n스레드: https://www.threads.com/@ais.root\n링크드인: https://www.linkedin.com/in/soulai\n\n앞으로도 AI와 보안 분야의 최신 정보는 물론, 도움이 되는 다양한 토이 프로젝트와 기술 콘텐츠를 꾸준히 공유하겠습니다.\n\n특히 AI를 누구나 쉽고 효과적으로 활용할 수 있는 그날까지, 더 많은 분들이 AI를 실무와 일상에 자연스럽게 접목할 수 있도록 유용한 정보와 경험을 아낌없이 나누겠습니다.\n\n보내주시는 관심과 응원에 늘 감사드리며, 앞으로도 함께 성장하는 채널 및 커뮤니티를 만들어가겠습니다.\n\n항상 건강하시고, 행복한 나날 보내시길 바랍니다. 감사합니다.\n\n#SNS",
+   "document": null,
+   "links": [
+    "https://www.facebook.com/lsszz1",
+    "https://t.me/aiinnovationstudio",
+    "https://www.threads.com/@ais.root",
+    "https://www.linkedin.com/in/soulai",
+    "?q=%23SNS"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.58,
+   "date_kst": "2026-12-20 00:07"
+  },
+  {
+   "id": 5323,
+   "url": "https://t.me/koreajjirasi/5323",
+   "date": "2026-12-19T13:08:32+00:00",
+   "views": "512",
+   "text": "받으라슈)\n\n시진핑 국가주석 비서실 보좌관입니다.\n我是习近平主席办公室的助理。\n\n올해 초에도 한 차례 비슷한 일이 있었는데, 최근에도 국가주석 비서실 보좌관을 사칭해 사실과 다른 이야기를 하시는 분이 계시네요.\n今年年初曾发生过类似的事情，最近又有人冒充国家主席办公室的工作人员，发表与事实不符的言论。\n\n여러분께 혼란과 심려를 끼쳐드려 죄송합니다.\n给大家造成了困扰和担忧，我深表歉意。\n\n제가 별도로 드릴 말씀은 없으나, 송구한 마음으로 여러분께서 주시는 지적과 비판을 잘 듣고 있다는 말씀을 전합니다.\n我没有什么特别要补充的，只想怀着歉意告诉大家，我们正在认真听取各位的意见和批评。\n\n물론 억울한 부분도 있고 과장된 보도 역시 없지 않으나, 그보다 먼저 저희 스스로를 돌아보고 부족한 점을 살피는 것이 도리라고 생각합니다.\n当然，也有一些令人感到委屈的地方，部分报道也存在夸大之处，但我们认为，首先应该反省自身，认真审视自己的不足。\n\n앞으로의 모습과 성과로 답할 수 있도록 맡은 자리에서 최선을 다하겠습니다.\n今后，我们将在各自的岗位上竭尽全力，以实际行动和工作成绩回应大家的关切。\n\n다만, 시진핑 국가주석 비서실 보좌직원을 사칭하는 일은 이제 그만해 주셨으면 합니다.\n只是，希望有关人员今后不要再冒充习近平主席办公室的工作人员。\n\n부탁드립니다.\n拜托大家了。",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 2.56,
+   "date_kst": "2026-12-19 22:08"
+  },
+  {
+   "id": 9025,
+   "url": "https://t.me/aiinnovationstudio/9025",
+   "date": "2026-12-19T14:11:26+00:00",
+   "views": "151",
+   "text": "📌 Meta가 코딩 없이 개인용 AI 미니 앱을 제작할 수 있는 Muse Spaces를 공개했습니다.\n\n\n1. Muse Spaces는 사용자가 원하는 기능을 설명하는 것만으로 고객 관리, 쇼핑 대시보드, 일정 관리 등 맞춤형 미니 앱을 생성해 주는 도구입니다.\n\n\n2. 사용자는 생성된 앱의 레이아웃을 수정하거나 섹션을 추가하는 등 자연어 명령을 통해 대시보드를 자유롭게 최적화할 수 있습니다.\n\n\n3. Gmail, Google Calendar, Notion 등 외부 서비스를 연동하여 데이터를 자동으로 불러오고 실시간으로 정보를 업데이트할 수 있습니다.\n\n\n4. 완성된 앱은 Muse 사이드바나 메인 탭에 배치하여 필요에 따라 평일 업무용 등 특정 시간에 맞춰 표시되도록 설정 가능합니다.\n\n\n5. 현재 해당 기능은 Muse 플랫폼 내부에서 작동하며, 국가별 서비스 제공 여부와 연동 가능한 외부 서비스 범위는 다를 수 있습니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://muse.ai\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#Meta #Muse #AI에이전트 #노코드 #생산성도구",
+   "document": null,
+   "links": [
+    "https://muse.ai/",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23Meta",
+    "?q=%23Muse",
+    "?q=%23AI%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8",
+    "?q=%23%EB%85%B8%EC%BD%94%EB%93%9C",
+    "?q=%23%EC%83%9D%EC%82%B0%EC%84%B1%EB%8F%84%EA%B5%AC"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.46,
+   "date_kst": "2026-12-19 23:11"
+  },
+  {
+   "id": 9023,
+   "url": "https://t.me/aiinnovationstudio/9023",
+   "date": "2026-12-19T10:10:06+00:00",
+   "views": "236",
+   "text": "ChatGPT, 휴대폰 카메라를 보면서 대화하는 GPT-Live-1.2 공개\n\n1. GPT-Live-1.2는 사용자의 말을 듣고 답하면서 카메라 영상도 동시에 봅니다. 가구를 조립하다 막힌 부분을 바로 보여주거나, 여행 중 표지판을 비춰 뜻을 물어볼 수 있습니다.\n\n2. 화면 공유를 켜면 앱 설정이나 작성 중인 양식을 보면서 안내받을 수 있습니다. 다만 빠른 움직임이나 작은 글씨는 놓칠 수 있습니다. 카메라는 사용자가 영상 기능을 켰을 때만 작동합니다.\n\n3. 실시간 영상과 화면 공유는 Plus·Pro·Business·Enterprise 이용자의 iOS·안드로이드 앱에 순차 제공됩니다. Free·Go에는 영상 기능이 없는 Quip이 기본 음성 모델로 제공되며, 개발자는 API에서 영상 입력을 쓸 수 있습니다.\n\n출처:\nhttps://www.testingcatalog.com/openai-launches-gpt-live-1-2-with-full-duplex-video/\n\n인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#OpenAI #ChatGPT #음성AI #화면공유",
+   "document": null,
+   "links": [
+    "https://www.testingcatalog.com/openai-launches-gpt-live-1-2-with-full-duplex-video/",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23OpenAI",
+    "?q=%23ChatGPT",
+    "?q=%23%EC%9D%8C%EC%84%B1AI",
+    "?q=%23%ED%99%94%EB%A9%B4%EA%B3%B5%EC%9C%A0"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.41,
+   "date_kst": "2026-12-19 19:10"
+  },
+  {
+   "id": 9024,
+   "url": "https://t.me/aiinnovationstudio/9024",
+   "date": "2026-12-19T12:18:43+00:00",
+   "views": "199",
+   "text": "ACE Music v1 Flash, 수노 구독 대신 내 컴퓨터에서 돌리는 오픈 음악 모델 정리했습니다\n\n보컬 랭킹 1위인 ACE Music v1의 로컬판입니다. 모델을 내려받아 내 컴퓨터에서 노래를 만들 수 있습니다.\n\n뭐가 되나\n\n1. 로컬 실행\n8GB VRAM 그래픽카드에서 돌아가고, RTX 5090 기준 첫 소리가 4.4초 만에 나옵니다.\n\n2. 곡 사양\n최대 10분, 48kHz 스테레오, 한국어 포함 30개 언어로 노래하거나 연주곡을 만들 수 있습니다.\n\n3. 악보 수정\n악보를 먼저 작성해 자유롭게 수정할 수 있어, 가사 발음 정확도를 높일 수 있습니다.\n\n확인한 주소입니다.\nhttps://github.com/ACE-Music/ACE-Music-V1-Flash\n\n코드는 Apache-2.0이지만 모델 가중치는 커뮤니티 라이선스입니다. 음악 제작 앱·웹·API로 만들면 별도 라이선스가 필요할 수 있으니 상업적 사용 전에 조건을 확인하세요.\n\n────────────\n인공지능 정보: https://t.me/aiinnovationstudio\n\n#ACE Music #AI음악 #오픈소스 #수노",
+   "document": null,
+   "links": [
+    "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23ACE",
+    "?q=%23AI%EC%9D%8C%EC%95%85",
+    "?q=%23%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4",
+    "?q=%23%EC%88%98%EB%85%B8"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.4,
+   "date_kst": "2026-12-19 21:18"
+  },
+  {
+   "id": 9036,
+   "url": "https://t.me/aiinnovationstudio/9036",
+   "date": "2026-12-19T15:32:42+00:00",
+   "views": "113",
+   "text": "📌 Anthropic이 Claude를 활용해 생성한 생물학 연구 결과들을 공개하고 대규모 지원금을 제공합니다.\n\n\n1. Anthropic은 Claude를 통해 생성된 수백 건의 생물학적 발견 사례를 공개했습니다.\n\n\n2. 해당 연구 결과들은 아직 검증되지 않은 상태이며, 과학자들이 이를 직접 실험하고 검증할 수 있도록 지원합니다.\n\n\n3. Anthropic은 검증 연구를 수행하는 과학자들에게 최대 1억 달러 규모의 연구 지원금을 제공할 계획입니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://www.anthropic.com/conjectures\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#Anthropic #Claude #생물학 #AI연구 #인공지능",
+   "document": null,
+   "links": [
+    "https://www.anthropic.com/conjectures",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23Anthropic",
+    "?q=%23Claude",
+    "?q=%23%EC%83%9D%EB%AC%BC%ED%95%99",
+    "?q=%23AI%EC%97%B0%EA%B5%AC",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.29,
+   "date_kst": "2026-12-20 00:32"
+  },
+  {
+   "id": 9032,
+   "url": "https://t.me/aiinnovationstudio/9032",
+   "date": "2026-12-19T15:07:29+00:00",
+   "views": "107",
+   "text": "위키독스 무료 서적 8종을 제작 및 최신 데이터로 업데이트 완료입니다 :)\n\n처음 시작하는 Gemini Omni\nhttps://wikidocs.net/book/19471\n\nn8n AI 자동화 가이드\nhttps://wikidocs.net/book/19485\n\nClaude 기초부터 고급까지 100\nhttps://wikidocs.net/book/19729\n\nGPT & Codex 기초부터 고급까지 100\nhttps://wikidocs.net/book/20375\n\nClaude Architect 자격증 준비 가이드\nhttps://wikidocs.net/book/19518\n\n피클 초급자 자동화 프로젝트: 블로그 편\nhttps://wikidocs.net/book/22343\n\n피클 초급자 자동화 프로젝트: 쇼츠 편\nhttps://wikidocs.net/book/22358\n\n말로 만드는 안드로이드 앱: 구글 AI 스튜디오 바이브코딩\nhttps://wikidocs.net/book/22421\n\n#위키독스 #무료서적",
+   "document": null,
+   "links": [
+    "https://wikidocs.net/book/19471",
+    "https://wikidocs.net/book/19485",
+    "https://wikidocs.net/book/19729",
+    "https://wikidocs.net/book/20375",
+    "https://wikidocs.net/book/19518",
+    "https://wikidocs.net/book/22343",
+    "https://wikidocs.net/book/22358",
+    "https://wikidocs.net/book/22421",
+    "?q=%23%EC%9C%84%ED%82%A4%EB%8F%85%EC%8A%A4",
+    "?q=%23%EB%AC%B4%EB%A3%8C%EC%84%9C%EC%A0%81"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.26,
+   "date_kst": "2026-12-20 00:07"
+  },
+  {
+   "id": 9029,
+   "url": "https://t.me/aiinnovationstudio/9029",
+   "date": "2026-12-19T15:07:12+00:00",
+   "views": "71",
+   "text": "매주 업데이트 중입니다 :) 워게임 추가 완료!\n\n바이브해킹이라는 사이버보안 학습 저장소를 제작하였습니다.\n많은 관심 및 응원 부탁드립니다. 감사합니다!\n\n주기적으로 업데이트 예정입니다.\n\n1. VibeHacking은 인공지능 시대에 해킹과 보안을 빠르고 체계적으로 배울 수 있도록 만든 사이버보안 학습 저장소입니다.\n\n2. AI를 활용해 어려운 보안 개념을 쉽게 이해하고, Linux 기초부터 웹 해킹, 시스템 해킹, 네트워크, 포렌식, 클라우드 보안, 레드팀, AI 보안까지 다양한 분야를 단계적으로 학습할 수 있도록 구성했습니다.\n\n3. 본 프로젝트는 합법적인 보안 학습과 방어 역량 강화를 위한 교육용 목적으로 제작되었습니다.\n\n4. 타인의 시스템을 무단으로 공격하거나, 정보를 탈취하거나, 불법적인 목적으로 악용해서는 안 되며, 모든 실습은 반드시 허가받은 환경에서만 진행해야 합니다.\n\nhttps://github.com/lsszz2100/VibeHacking\n\n#해킹 #보안 #바이브해킹",
+   "document": null,
+   "links": [
+    "https://github.com/lsszz2100/VibeHacking",
+    "?q=%23%ED%95%B4%ED%82%B9",
+    "?q=%23%EB%B3%B4%EC%95%88",
+    "?q=%23%EB%B0%94%EC%9D%B4%EB%B8%8C%ED%95%B4%ED%82%B9"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업",
+    "바이오"
+   ],
+   "score": 2.25,
+   "date_kst": "2026-12-20 00:07"
+  },
+  {
+   "id": 29298,
+   "url": "https://t.me/idea_memo/29298",
+   "date": "2026-12-19T10:17:40+00:00",
+   "views": "466",
+   "text": ">>시장은 왜 Tencent와 Alibaba를 더 이상 인정하지 않는가? (중국언론) \n\n•DeepSeek가 약 2,500억 달러의 기업가치를 목표로 과창판 상장을 추진한다는 보도가 나온 가운데, Alibaba의 ADR 시총은 12월 16일 기준 2,100억 달러에 불과. Alibaba는 분기 매출 380억 달러, AI 클라우드·컴퓨팅 서비스 매출 85억 달러를 기록했고, AI 관련 제품 매출도 13개 분기 연속 세 자릿수 성장률을 이어가고 있음. AI 모델 Qwen, AI 칩 Pingtouge, 클라우드와 애플리케이션까지 AI 산업 전반의 밸류체인을 갖췄지만, 주가는 지난 1년간 40% 넘게 하락했고 PER은 12배 초반에 불과\n\n•Tencent 역시 12월 10일 기준 시총이 약 4,100억 달러로, 1년 전 약 7,700억 달러에서 감소. WeChat의 10억 명이 넘는 이용자 기반과 한 분기 114억 달러의 AI 자본지출, Tencent Cloud의 35% 성장에도 불구하고 시장 평가는 낮아졌음. ByteDance와 비교해도 기업가치 격차가 확대 \n\n•글로벌 AI 투자 열풍 속에서 시장이 Tencent와 Alibaba를 제대로 평가하지 않는 핵심 이유는 두 회사를 AI 기업으로 인식하지 않기 때문임. 두 회사 모두 AI 투자를 최우선 전략으로 추진하고 있지만, 기존 사업 구조가 복잡해 투자자들은 차라리 AI 사업에 집중된 기업에 더 높은 가격을 지불하려는 경향이 있음. 특히 AI 투자가 실제 수익으로 얼마나 연결되는지 시장에 충분히 보여주지 못하고 있음\n\n•AI 매출은 클라우드와 광고 등 여러 사업 부문에 분산돼 있어 별도로 파악하기 어려운 반면, 투자자들에게는 늘어나는 자본지출과 줄어드는 현금흐름이 더 명확하게 보임. Tencent의 3분기 잉여현금흐름은 97억 달러 순유출을 기록했으며, 경영진은 자본지출이 내년까지 높은 수준을 유지하고 2028년에야 개선될 것으로 전망\n\n•결국 두 회사는 기존 사업 구조 안에서 AI 자본지출과 투자 수익을 모호하게 설명하는 데 그치지 말고, 보다 명확하고 투명한 AI 자산 현황을 시장에 제시해야 한다는 지적임. 이러한 기업가치 격차가 계속 확대된다면 DeepSeek의 2,500억 달러 기업가치는 단순한 숫자를 넘어 새로운 시대가 시작되고 있음을 보여주는 신호가 될 수 있음\n\n>市场为啥不认腾讯阿里了？ https://cj.sina.cn/article/normal_detail?u=https%3A%2F%2Fk.sina.cn%2Farticle_2104169363_7d6b139300101lj70.html",
+   "document": null,
+   "links": [
+    "https://cj.sina.cn/article/normal_detail?u=https%3A%2F%2Fk.sina.cn%2Farticle_2104169363_7d6b139300101lj70.html"
+   ],
+   "source": "메모장",
+   "handle": "idea_memo",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 2.18,
+   "date_kst": "2026-12-19 19:17"
+  },
+  {
+   "id": 9026,
+   "url": "https://t.me/aiinnovationstudio/9026",
+   "date": "2026-12-19T14:28:06+00:00",
+   "views": "127",
+   "text": "📌 Perplexity가 개발자를 위한 AI 코딩 에이전트인 Perplexity for Engineering을 출시했습니다.\n\n\n1. Perplexity for Engineering은 개발자가 작업 도중 최신 AI 모델을 자유롭게 전환하며 사용할 수 있도록 지원합니다.\n\n\n2. 이번 서비스는 Claude Code 및 Codex와 같은 기존의 AI 코딩 도구들과 본격적인 경쟁을 펼칠 전망입니다.\n\n\n3. 개발자는 복잡한 코딩 작업 과정에서 각 모델의 강점을 선택적으로 활용해 생산성을 높일 수 있습니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://www.perplexity.ai/en-GB/hub/blog/introducing-perplexity-for-engineering\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#Perplexity #AI코딩 #개발자도구 #인공지능 #코딩에이전트",
+   "document": null,
+   "links": [
+    "https://www.perplexity.ai/en-GB/hub/blog/introducing-perplexity-for-engineering",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23Perplexity",
+    "?q=%23AI%EC%BD%94%EB%94%A9",
+    "?q=%23%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%8F%84%EA%B5%AC",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+    "?q=%23%EC%BD%94%EB%94%A9%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.18,
+   "date_kst": "2026-12-19 23:28"
+  },
+  {
+   "id": 5321,
+   "url": "https://t.me/koreajjirasi/5321",
+   "date": "2026-12-19T13:07:17+00:00",
+   "views": "490",
+   "text": "받으라슈)\n\n트럼프 대통령 보좌관입니다.\n\n올해 초에도 한 차례 비슷한 일이 있었는데, 최근에도 백악관 보좌관을 사칭해 사실과 다른 이야기를 하시는 분이 계시네요.\n\n여러분께 혼란과 심려를 끼쳐드려 죄송합니다.\n\n제가 별도로 드릴 말씀은 없으나, 송구한 마음으로 여러분께서 주시는 지적과 비판을 잘 듣고 있다는 말씀을 전합니다.\n\n물론 억울한 부분도 있고 과장된 보도 역시 없지 않으나, 그보다 먼저 저희 스스로를 돌아보고 부족한 점을 살피는 것이 도리라고 생각합니다.\n\n앞으로의 모습과 성과로 답할 수 있도록 맡은 자리에서 최선을 다하겠습니다.\n\n다만, 트럼프 대통령 보좌관을 사칭하는 일은 이제 그만해 주셨으면 합니다.\n\n부탁드립니다.",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.89,
+   "date_kst": "2026-12-19 22:07"
+  },
+  {
+   "id": 9031,
+   "url": "https://t.me/aiinnovationstudio/9031",
+   "date": "2026-12-19T15:07:21+00:00",
+   "views": "98",
+   "text": "유튜브 채널을 개설했습니다 :)\n\n단순히 AI 소식을 무작정 업로드하는 채널이 아니라, 제 목소리로 직접 소개하고 전달하는 채널을 만들어 보았습니다.\n\n앞으로 하루 한 편씩 AI 업계의 주요 소식과 새로운 기술, 유용한 정보를 꾸준히 전해드릴 예정입니다.\n\n아직 시작 단계이지만, 하나씩 좋은 콘텐츠로 채워가겠습니다.\n\n많은 관심과 구독 부탁드립니다. 감사합니다!\n\n\n유튜브 채널:\nhttps://www.youtube.com/@nextdoor_ai_hyung/shorts\n\n#AI유튜브채널 #유튜브 #AI소개 #AI설명 #AI동네형 #AI쉽게",
+   "document": null,
+   "links": [
+    "https://www.youtube.com/@nextdoor_ai_hyung/shorts",
+    "?q=%23AI%EC%9C%A0%ED%8A%9C%EB%B8%8C%EC%B1%84%EB%84%90",
+    "?q=%23%EC%9C%A0%ED%8A%9C%EB%B8%8C",
+    "?q=%23AI%EC%86%8C%EA%B0%9C",
+    "?q=%23AI%EC%84%A4%EB%AA%85",
+    "?q=%23AI%EB%8F%99%EB%84%A4%ED%98%95",
+    "?q=%23AI%EC%89%BD%EA%B2%8C"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 1.76,
+   "date_kst": "2026-12-20 00:07"
+  },
+  {
+   "id": 5314,
+   "url": "https://t.me/koreajjirasi/5314",
+   "date": "2026-12-19T10:26:42+00:00",
+   "views": "1.47K",
+   "text": "받으라슈)\n\n🚨 구글 크롬, 보안 취약점 16개 수정 지금 바로 업데이트하세요\n\n구글이 악성 웹사이트에 접속하는 것만으로도 PC에서 악성 코드가 실행될 수 있는 치명적인 취약점을 포함해 총 16개의 보안 취약점을 수정했습니다.\n\n▪️ 업데이트 방법 (Windows / Mac)\n- 크롬 주소창에 chrome://settings/help 입력\n- 자동 업데이트 확인 및 설치\n- 다시 실행 버튼 클릭\n\n▪️ 업데이트 버전\n- 159.0.8154.112 이상",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.64,
+   "date_kst": "2026-12-19 19:26"
+  },
+  {
+   "id": 29304,
+   "url": "https://t.me/idea_memo/29304",
+   "date": "2026-12-19T16:59:18+00:00",
+   "views": "136",
+   "text": "JUST IN: ELON MUSK'S STARLINK TO BEGIN OFFERING INTERNET SPEEDS OF NEARLY 1,000 MBPS TO HOMES AND BUSINESSES IN 2027.\n\nTHE UPGRADE WILL BE POWERED BY NEXT-GENERATION V3 SATELLITES THAT SPACEX $SPCX HAS ALREADY BEGUN LAUNCHING ABOARD STARSHIP. ...",
+   "document": null,
+   "links": [
+    "https://x.com/WatcherGuru/status/2134331834448388382"
+   ],
+   "source": "메모장",
+   "handle": "idea_memo",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.61,
+   "date_kst": "2026-12-20 01:59"
+  },
+  {
+   "id": 9030,
+   "url": "https://t.me/aiinnovationstudio/9030",
+   "date": "2026-12-19T15:07:21+00:00",
+   "views": "82",
+   "text": "1. AI로 화이트보드 교육 자료를 만드는 스튜디오\nhttps://animator-kohl.vercel.app/\n\n2. 클로드코드 마스터 클래스 한국어 가이드\nhttps://claude-code-tutorial-ko.vercel.app/\n\n3. HUMAN API 커뮤니티(개설 예정)\nhttps://human-api-five.vercel.app/\n\n4. 각종 만능도구 킷폼\nhttps://kitform.vercel.app/",
+   "document": null,
+   "links": [
+    "https://animator-kohl.vercel.app/",
+    "https://claude-code-tutorial-ko.vercel.app/",
+    "https://human-api-five.vercel.app/",
+    "https://kitform.vercel.app/"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 1.59,
+   "date_kst": "2026-12-20 00:07"
+  },
+  {
+   "id": 5317,
+   "url": "https://t.me/koreajjirasi/5317",
+   "date": "2026-12-19T10:36:33+00:00",
+   "views": "655",
+   "text": "받으라슈)\n\n경력 존나 화려하네 \n\n계림중학교 학생회장\n문화고등학교 학생회장\n경주시 청소년참여위원회 위원장\n경주시 학생자치참여위원회 위원장\n경상북도 학생자치참여위원회 부대표\n더불어민주당 경상북도당 부위원장\n더불어민주당 경상북도 경주시 청년위원장\n더불어민주당 정책위원회 부의장\n김대중재단 청년위원회 기획위원\n김대중재단 경상북도지부 청년위원장\n국민통합위원회 청년통통포럼 위원 (이재명 정부)",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.54,
+   "date_kst": "2026-12-19 19:36"
+  },
+  {
+   "id": 19173,
+   "url": "https://t.me/cpshelter/19173",
+   "date": "2026-12-19T13:07:19+00:00",
+   "views": "226",
+   "text": "한미 투자 협정 관련 수혜 섹터\n(백악관 성명문 직접 언급 기준)\n· 원자력 발전\n· LNG·천연가스\n· 에너지·발전\n· 조선\n· 반도체\n· 철강\n· 제조업\n· 인공지능(AI)\n· 방위산업\n· 항공기·항공기 엔진\n· 핵심 광물\n· 제약\n· 바이오테크놀로지\n· 6G\n· 양자기술\n· 연구보안",
+   "document": null,
+   "links": [],
+   "source": "반붐온? 방붐온?",
+   "handle": "cpshelter",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업",
+    "바이오"
+   ],
+   "score": 1.4,
+   "date_kst": "2026-12-19 22:07"
+  },
+  {
+   "id": 9034,
+   "url": "https://t.me/aiinnovationstudio/9034",
+   "date": "2026-12-19T15:09:35+00:00",
+   "views": "120",
+   "text": "뮤즈 대안으로 하이브라는 에이전트도 나왔네요.\n\n사용해보실 분 추가 후 초대 3명 완료하면 우선권으로 사용 가능한가봅니다.\n\nhttps://app.hyv.me/waitlist?ref=TZFFMT\n\n\n인공지능 정보: https://t.me/aiinnovationstudio\n\n#뮤즈 #하이브",
+   "document": null,
+   "links": [
+    "https://app.hyv.me/waitlist?ref=TZFFMT",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23%EB%AE%A4%EC%A6%88",
+    "?q=%23%ED%95%98%EC%9D%B4%EB%B8%8C"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.4,
+   "date_kst": "2026-12-20 00:09"
+  },
+  {
+   "id": 5324,
+   "url": "https://t.me/koreajjirasi/5324",
+   "date": "2026-12-19T13:52:24+00:00",
+   "views": "450",
+   "text": "받으라슈)\n\nI feel like sharing my business card might be a bit much, so I’ll skip that for now. But I’m happy to answer any questions you may have.",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.36,
+   "date_kst": "2026-12-19 22:52"
+  },
+  {
+   "id": 5316,
+   "url": "https://t.me/koreajjirasi/5316",
+   "date": "2026-12-19T10:34:44+00:00",
+   "views": "660",
+   "text": "받으라슈)\n\n대구대 휴학중인 고졸상태인 친구가 아양떨지말고 공부하라고? ㅋㅋㅋ\n\n고려대 학생총회 폄훼하지 말고 너나 공부해\n\n정치질해서 꿀빨려는게 다 보이는데 ㅋㅋㅋㅋ\n\n누가 누구보고 공부하래 이 씨발련이.",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.29,
+   "date_kst": "2026-12-19 19:34"
+  },
+  {
+   "id": 5325,
+   "url": "https://t.me/koreajjirasi/5325",
+   "date": "2026-12-19T13:56:15+00:00",
+   "views": "448",
+   "text": "받으라슈)\n\n새천년민주당 노무현입니다. 제 명함을 누가 보냈나 본데 부산에서 많이 돌리던 명함이에요ㅠ\n\n아니 제 명함에 그럼 누구 이름을 적어놓으란 말입니까ㅜ 이쯤 되면 막 하자는 거지요ㅠ",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.26,
+   "date_kst": "2026-12-19 22:56"
+  },
+  {
+   "id": 30460,
+   "url": "https://t.me/slowstockT/30460",
+   "date": "2026-12-19T11:55:07+00:00",
+   "views": "830",
+   "text": "#환 님\n추론과 지식의 분리, 그리고 계층화된 메모리의 경제학\nhttps://m.blog.naver.com/rudghks669/224523010310",
+   "document": null,
+   "links": [
+    "?q=%23%ED%99%98",
+    "https://m.blog.naver.com/rudghks669/224523010310"
+   ],
+   "source": "주식과 부동산",
+   "handle": "slowstockT",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 1.21,
+   "date_kst": "2026-12-19 20:55"
+  },
+  {
+   "id": 364753,
+   "url": "https://t.me/hankyung_fin/364753",
+   "date": "2026-12-19T12:15:24+00:00",
+   "views": "492",
+   "text": "\"다시 '18만전자' 보려면 30년 걸릴 것\"…삼전닉스에 충격 전망 [종목+]\nhttps://www.hankyung.com/article/2026121904797",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026121904797"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.53,
+   "date_kst": "2026-12-19 21:15"
+  },
+  {
+   "id": 364751,
+   "url": "https://t.me/hankyung_fin/364751",
+   "date": "2026-12-19T11:01:24+00:00",
+   "views": "557",
+   "text": "마트서 3만원어치 장 봤더니…새로 생긴 '뜻밖의 혜택' [류은혁의 유통기한]\nhttps://www.hankyung.com/article/202612189040i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612189040i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.52,
+   "date_kst": "2026-12-19 20:01"
+  },
+  {
+   "id": 364756,
+   "url": "https://t.me/hankyung_fin/364756",
+   "date": "2026-12-19T22:31:24+00:00",
+   "views": "9",
+   "text": "\"저희 이케아에서 만났어요\"…가구 매장이 '소개팅' 여는 이유 [박수림의 요즘 여기]\nhttps://www.hankyung.com/article/202612190405g",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612190405g"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.23,
+   "date_kst": "2026-12-20 07:31"
+  },
+  {
+   "id": 364752,
+   "url": "https://t.me/hankyung_fin/364752",
+   "date": "2026-12-19T11:55:25+00:00",
+   "views": "536",
+   "text": "삼전닉스 팔 때 됐다고?…증권가가 '2028년' 주목한 이유 [분석+]\nhttps://www.hankyung.com/article/2026121893046",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026121893046"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.21,
+   "date_kst": "2026-12-19 20:55"
+  },
+  {
+   "id": 364754,
+   "url": "https://t.me/hankyung_fin/364754",
+   "date": "2026-12-19T22:13:24+00:00",
+   "views": "39",
+   "text": "은행 대출 빗장 풀리나…새해 대출 한도 리셋 실수요자 '숨통'\nhttps://www.hankyung.com/article/2026122006017",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122006017"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.2,
+   "date_kst": "2026-12-20 07:13"
+  },
+  {
+   "id": 117360,
+   "url": "https://t.me/companyreport/117360",
+   "date": "2026-12-19T22:10:04+00:00",
+   "views": "13",
+   "text": "[주식뉴스!] 2026-12-20 오전 리포트\nhttps://stockinfo7.com/etc/report/today/view/5262",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/etc/report/today/view/5262"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -0.31,
+   "date_kst": "2026-12-20 07:10"
+  },
+  {
+   "id": 5315,
+   "url": "https://t.me/koreajjirasi/5315",
+   "date": "2026-12-19T10:29:36+00:00",
+   "views": "561",
+   "text": "받으라슈)\n\n어벤져스 둠스데이 200만 돌파",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.64,
+   "date_kst": "2026-12-19 19:29"
+  },
+  {
+   "id": 29302,
+   "url": "https://t.me/idea_memo/29302",
+   "date": "2026-12-19T14:11:03+00:00",
+   "views": "478",
+   "text": "이게 된다고?\n\nhttps://youtube.com/shorts/PydPFOf21VE?si=LHHr2KKgISAaTnAp",
+   "document": null,
+   "links": [
+    "https://youtube.com/shorts/PydPFOf21VE?si=LHHr2KKgISAaTnAp"
+   ],
+   "source": "메모장",
+   "handle": "idea_memo",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.83,
+   "date_kst": "2026-12-19 23:11"
+  },
+  {
+   "id": 97030,
+   "url": "https://t.me/jump0000/97030",
+   "date": "2026-12-19T12:13:05+00:00",
+   "views": "491",
+   "text": "엔비디아 빈자리 노리는 화웨이…HBM 부족에 고객사에 손 벌렸다\n\n\nhttps://naver.me/G8fAYpAm",
+   "document": null,
+   "links": [
+    "https://naver.me/G8fAYpAm"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": -0.84,
+   "date_kst": "2026-12-19 21:13"
+  },
+  {
+   "id": 29299,
+   "url": "https://t.me/idea_memo/29299",
+   "date": "2026-12-19T11:15:22+00:00",
+   "views": "497",
+   "text": "https://n.news.naver.com/article/015/0005367593?cds=news_my",
+   "document": null,
+   "links": [
+    "https://n.news.naver.com/article/015/0005367593?cds=news_my"
+   ],
+   "source": "메모장",
+   "handle": "idea_memo",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.85,
+   "date_kst": "2026-12-19 20:15"
+  },
+  {
+   "id": 5326,
+   "url": "https://t.me/koreajjirasi/5326",
+   "date": "2026-12-19T14:07:59+00:00",
+   "views": "403",
+   "text": "받으라슈)\n\nhttps://www.dt.co.kr/article/12101436?ref=naver",
+   "document": null,
+   "links": [
+    "https://www.dt.co.kr/article/12101436?ref=naver"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.86,
+   "date_kst": "2026-12-19 23:07"
+  },
+  {
+   "id": 9035,
+   "url": "https://t.me/aiinnovationstudio/9035",
+   "date": "2026-12-19T15:30:16+00:00",
+   "views": "77",
+   "text": "[ 속보 ] 애스트라 리셋 예정 \n\n한국 시간 20일 오전 9시에 리셋 될 예정입니다 \n\n달리세요!",
+   "document": null,
+   "links": [],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.86,
+   "date_kst": "2026-12-20 00:30"
+  },
+  {
+   "id": 5318,
+   "url": "https://t.me/koreajjirasi/5318",
+   "date": "2026-12-19T12:53:57+00:00",
+   "views": "505",
+   "text": "받으라슈)\n\n장관 비서실 핵심 업무)텔레그램 받글 계정 익명 협박하기",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.91,
+   "date_kst": "2026-12-19 21:53"
+  },
+  {
+   "id": 97033,
+   "url": "https://t.me/jump0000/97033",
+   "date": "2026-12-19T14:21:40+00:00",
+   "views": "390",
+   "text": "https://www.fmkorea.com/10672249629",
+   "document": null,
+   "links": [
+    "https://www.fmkorea.com/10672249629"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.91,
+   "date_kst": "2026-12-19 23:21"
+  },
+  {
+   "id": 97035,
+   "url": "https://t.me/jump0000/97035",
+   "date": "2026-12-19T14:27:41+00:00",
+   "views": "383",
+   "text": "https://aagag.com/issue/?idx=1678064",
+   "document": null,
+   "links": [
+    "https://aagag.com/issue/?idx=1678064"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.91,
+   "date_kst": "2026-12-19 23:27"
+  },
+  {
+   "id": 29303,
+   "url": "https://t.me/idea_memo/29303",
+   "date": "2026-12-19T16:20:47+00:00",
+   "views": "176",
+   "text": "나나히라 목소리의 이런 갓캐랑 대작이라니\nㄹㅇ 우주갓겜 ㅋㅋ",
+   "document": null,
+   "links": [],
+   "source": "메모장",
+   "handle": "idea_memo",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.92,
+   "date_kst": "2026-12-20 01:20"
+  },
+  {
+   "id": 5319,
+   "url": "https://t.me/koreajjirasi/5319",
+   "date": "2026-12-19T13:00:16+00:00",
+   "views": "511",
+   "text": "받으라슈)\n\n어머~ 지금 제보핑 싸움났다매!?",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.94,
+   "date_kst": "2026-12-19 22:00"
+  },
+  {
+   "id": 9033,
+   "url": "https://t.me/aiinnovationstudio/9033",
+   "date": "2026-12-19T15:07:29+00:00",
+   "views": "108",
+   "text": "오늘도 노고 많으셨습니다!!  :)",
+   "document": null,
+   "links": [],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.95,
+   "date_kst": "2026-12-20 00:07"
+  },
+  {
+   "id": 5320,
+   "url": "https://t.me/koreajjirasi/5320",
+   "date": "2026-12-19T13:00:18+00:00",
+   "views": "555",
+   "text": "받으라슈)\n\n불구경 가야지 호호호",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.96,
+   "date_kst": "2026-12-19 22:00"
+  },
+  {
+   "id": 5311,
+   "url": "https://t.me/koreajjirasi/5311",
+   "date": "2026-12-19T09:53:32+00:00",
+   "views": "598",
+   "text": "받으라슈)\n\n민족고대",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.97,
+   "date_kst": "2026-12-19 18:53"
+  },
+  {
+   "id": 5312,
+   "url": "https://t.me/koreajjirasi/5312",
+   "date": "2026-12-19T10:09:48+00:00",
+   "views": "567",
+   "text": "받으라슈)",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.99,
+   "date_kst": "2026-12-19 19:09"
+  },
+  {
+   "id": 8459,
+   "url": "https://t.me/scdzito/8459",
+   "date": "2026-12-19T12:06:48+00:00",
+   "views": "1.23K",
+   "text": "2 ㅊㅏ.",
+   "document": null,
+   "links": [],
+   "source": "니체의 시간",
+   "handle": "scdzito",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.99,
+   "date_kst": "2026-12-19 21:06"
+  },
+  {
+   "id": 5322,
+   "url": "https://t.me/koreajjirasi/5322",
+   "date": "2026-12-19T13:08:02+00:00",
+   "views": "492",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-19 22:08"
+  },
+  {
+   "id": 97031,
+   "url": "https://t.me/jump0000/97031",
+   "date": "2026-12-19T14:10:51+00:00",
+   "views": "397",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-19 23:10"
+  },
+  {
+   "id": 97032,
+   "url": "https://t.me/jump0000/97032",
+   "date": "2026-12-19T14:19:48+00:00",
+   "views": "391",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-19 23:19"
+  },
+  {
+   "id": 97034,
+   "url": "https://t.me/jump0000/97034",
+   "date": "2026-12-19T14:22:51+00:00",
+   "views": "391",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-19 23:22"
+  },
+  {
+   "id": 97036,
+   "url": "https://t.me/jump0000/97036",
+   "date": "2026-12-19T14:57:47+00:00",
+   "views": "336",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-19 23:57"
+  },
+  {
+   "id": 97037,
+   "url": "https://t.me/jump0000/97037",
+   "date": "2026-12-19T14:57:49+00:00",
+   "views": "344",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-19 23:57"
+  },
+  {
+   "id": 97038,
+   "url": "https://t.me/jump0000/97038",
+   "date": "2026-12-19T15:02:13+00:00",
+   "views": "345",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-20 00:02"
+  },
+  {
+   "id": 97039,
+   "url": "https://t.me/jump0000/97039",
+   "date": "2026-12-19T15:03:06+00:00",
+   "views": "345",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-20 00:03"
+  },
+  {
+   "id": 97040,
+   "url": "https://t.me/jump0000/97040",
+   "date": "2026-12-19T17:56:27+00:00",
+   "views": "152",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-20 02:56"
+  },
+  {
+   "id": 364755,
+   "url": "https://t.me/hankyung_fin/364755",
+   "date": "2026-12-19T22:29:24+00:00",
+   "views": "14",
+   "text": "아버지 정년 연장에 자녀는 취업 절벽…'세대 충돌' 대책은\nhttps://www.hankyung.com/article/2026122006147",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122006147"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.8,
+   "date_kst": "2026-12-20 07:29"
+  },
+  {
+   "id": 117358,
+   "url": "https://t.me/companyreport/117358",
+   "date": "2026-12-19T22:00:01+00:00",
+   "views": "14",
+   "text": "오늘의 주요 주식 일정\n https://stockinfo7.com/stock/event/list",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/stock/event/list"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.87,
+   "date_kst": "2026-12-20 07:00"
+  },
+  {
+   "id": 9022,
+   "url": "https://t.me/aiinnovationstudio/9022",
+   "date": "2026-12-19T09:57:12+00:00",
+   "views": "208",
+   "text": "오픈AI, 마케팅 업무 전반을 지원하는 ChatGPT for Marketing 출시\n\n: 신규 Marketing 플러그인을 통해 고객 조사, 캠페인 기획, 콘텐츠 제작, 광고 집행 및 성과 분석까지 마케팅 업무 전반을 ChatGPT 내에서 수행 가능\n\n: 기업의 브랜드 가이드라인, 디자인 시스템, 고객 조사 자료, 과거 캠페인 등을 연결해 기업별 맥락을 반영. 전용 마케팅 Space를 구축하고 관련 정보를 저장해 후속 프로젝트에서도 일관된 브랜드 정체성 유지\n\n: 마케팅 업무 단계별로 다양한 외부 서비스와 연동 지원\n\n- 브랜드 자료 수집: Dropbox, Notion, Slack, Airtable\n\n- 고객 및 시장 조사: Ahrefs, Profound, Semrush, SurveyMonkey\n\n- 캠페인 기획: Asana, Hightouch, monday.com, Gamma\n\n- 디자인 및 랜딩페이지 제작: Adobe, Canva, Figma, Framer, Replit, Lovable\n\n- 영상, 음원 및 광고 제작: Runway, Suno, CapCut, Kling AI, HeyGen\n\n- 채널 관리 및 성과 분석: Salesforce Marketing Cloud, HubSpot, Shopify, Supermetrics\n\n: 이용 가능 여부는 구독 플랜, 지역 및 워크스페이스 설정에 따라 상이\n\n: 기존 마케팅 소프트웨어를 직접 대체하기보다 다양한 전문 솔루션을 연결하고 업무를 통합하는 상위 인터페이스로서 ChatGPT의 역할 강화. 기업 내 직무별 AI 에이전트 시장으로의 확장 전략에 주목\n\nhttps://openai.com/index/market-beyond-your-means/",
+   "document": null,
+   "links": [
+    "http://monday.com/",
+    "https://openai.com/index/market-beyond-your-means/"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": -1.88,
+   "date_kst": "2026-12-19 18:57"
+  },
+  {
+   "id": 9027,
+   "url": "https://t.me/aiinnovationstudio/9027",
+   "date": "2026-12-19T15:04:32+00:00",
+   "views": "83",
+   "text": "Monid Free Social API, 틱톡·유튜브·레딧을 긁어오는 무료 API 정리했습니다\n\n에이전트에게 틱톡·유튜브 조사를 맡길 때 플랫폼별 API를 따로 붙이지 않아도 되는 무료 소셜 API입니다. 키 하나로 공개 게시물, 프로필, 댓글, 자막을 읽을 수 있습니다.\n\n뭐가 되나\n\n1. 플랫폼\nReddit, TikTok, YouTube 검색과 영상·채널·댓글·자막 조회가 됩니다.\n\n2. 무료 한도\n시간당 50회, 하루 200회까지 무료입니다. 한도를 넘으면 유료 호출로 이어집니다.\n\n3. 활용\n뜨는 영상의 조회수와 인트로 훅을 가져와, 내 제품 광고 기획에 녹일 수 있습니다.\n\n확인한 주소입니다.\nhttps://monid.ai/free-social-media-scraper\n\n────────────\n인공지능 정보: https://t.me/aiinnovationstudio\n\n#Monid #소셜API #틱톡 #유튜브 #AI에이전트",
+   "document": null,
+   "links": [
+    "https://monid.ai/free-social-media-scraper",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23Monid",
+    "?q=%23%EC%86%8C%EC%85%9CAPI",
+    "?q=%23%ED%8B%B1%ED%86%A1",
+    "?q=%23%EC%9C%A0%ED%8A%9C%EB%B8%8C",
+    "?q=%23AI%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": -2.83,
+   "date_kst": "2026-12-20 00:04"
+  }
+ ]
+}
