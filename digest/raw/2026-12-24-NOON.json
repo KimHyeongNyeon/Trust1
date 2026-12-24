@@ -1,0 +1,4860 @@
+{
+ "generated_at": "2026-12-24T11:50:48.684335+09:00",
+ "window_hours": 6.0,
+ "n_posts": 247,
+ "errors": [
+  {
+   "source": "scrapscraptruth",
+   "error": "웹 미리보기 꺼짐 → 글별 위젯으로 대체 수집",
+   "fallback": {
+    "scanned_from": 41789,
+    "hidden": 1,
+    "resolved": 0,
+    "unresolved": 1,
+    "unresolved_from": {
+     "(원출처 표시 없음)": 1
+    },
+    "last_id": 41790,
+    "last_url": "https://t.me/scrapscraptruth/41790"
+   }
+  }
+ ],
+ "naver_blog_links": {
+  "ranto28/224528705258": [
+   "https://t.me/slowstockT/30500"
+  ]
+ },
+ "posts": [
+  {
+   "id": 4878,
+   "url": "https://t.me/KISemicon/4878",
+   "date": "2026-12-23T23:46:22+00:00",
+   "views": "1.11K",
+   "text": "[한투증권 남채민] 美 MATCH Act, 글로벌 반도체 장비 Top 5 영향 점검\n\n[최근 분기 기준 중국 매출 비중(괄호 안은 전년동기)]\n- TEL: 36.4% (40.3%)\n- Lam Research: 35.1% (42.9%)\n- KLA: 34.0% (39.5%)\n- Applied Materials: 25.0% (29.0%)\n- ASML: 23.0% (42.0%, 시스템 매출 기준)\n- TEL의 중국 매출 비중은 전분기 대비 6%p 상승했으나 FY27(2027년 3월 결산) 연간 기준 30% 초반까지 하락할 전망\n- ASML은 2026년 연간 전체 매출 중 중국 비중을 약 20%로 전망\n\n[ASML, TEL: 가장 직접적인 규제 영향]\n- ASML은 기존 EUV 수출규제로 중국향 노광장비 매출 대부분이 DUV에서 발생. 액침 DUV 수출 제한 시 직접적인 타격 불가피\n- ASML은 기존 수주 물량까지 수출규제의 영향을 받을 수 있다고 언급\n- Morgan Stanley는 중국 내 대규모 DUV 설치 기반을 감안할 때 신규 장비 판매 중단보다 기존 장비의 유지보수 제한이 더 큰 타격을 줄 것으로 분석\n- TEL은 일본 정부의 규제 동참 여부가 핵심. 규제 동참 시 감광액 도포·현상장비(Coater/Developer) 및 극저온 식각장비(Cryogenic Etcher) 등이 통제 대상에 포함될 가능성\n\n[Lam Research: 메모리 노출도에 따른 리스크]\n- 메모리 증설이 식각 및 증착장비 수요를 견인하는 사업구조를 감안하면 중국 매출 비중 35.1% 이상으로 규제 영향이 클 가능성\n- 기존 법안에서 CXMT와 YMTC를 직접 언급했으며, 3D NAND의 고종횡비(HAR) 식각에 핵심적인 극저온 식각장비도 규제 대상으로 지목\n- Morgan Stanley에 따르면 글로벌 신규 DRAM Capa 중 CXMT가 약 20%, 신규 NAND Capa 중 YMTC가 약 48%를 차지\n- Morgan Stanley는 Lam Research의 2026년 중국 매출액을 약 60억달러(+19% YoY)로 전망\n\n[AMAT, KLA: 규제 대응 비용 및 서비스 매출 리스크]\n- AMAT는 미국 장비 3사 중 중국 매출 비중이 가장 낮으나 FY26 1Q 미국 BIS와의 수출통제 위반 관련 합의 비용으로 2.53억달러 인식\n- KLA는 BIS 규제 변화에 따라 일부 중국 고객사향 장비 판매 및 서비스 제공이 제한될 수 있다고 언급\n- 중국 내 계측·검사장비 시장에서 로컬 업체의 공급 비중은 10% 미만으로 단기적인 국산화 위협은 제한적이나 유지보수 규제가 주요 변수\n\n[향후 주요 일정]\n- 2026년 말~2027년 초: 대통령 서명 여부 및 상무부 세부 시행규칙 확인\n- 2027년 1월 말: ASML, Lam Research, KLA 실적 발표. 2027년 중국 매출 가이던스 및 기존 주문 취소·지연 여부 확인\n- 2027년 2월: TEL, AMAT 실적 발표. TEL의 중국 매출 가이던스 하향 여부 및 AMAT의 중국 매출 성장세 지속 여부 확인\n- 법 제정 후 150일 이내: 네덜란드 및 일본의 규제 동참 여부와 미국의 해외직접생산품규칙(FDPR) 적용 확대 여부 확인\n\n=====================================\n\n링크: https://www.digitimes.com/news/a20261223PD214/applied-materials-asml-lam-research-tokyo-electron-equipment-sales.html",
+   "document": null,
+   "links": [
+    "https://www.digitimes.com/news/a20261223PD214/applied-materials-asml-lam-research-tokyo-electron-equipment-sales.html"
+   ],
+   "source": "한투 테크팀(반도체)",
+   "handle": "KISemicon",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [
+    "반도체"
+   ],
+   "score": 10.83,
+   "date_kst": "2026-12-24 08:46"
+  },
+  {
+   "id": 2194,
+   "url": "https://t.me/miraeelec/2194",
+   "date": "2026-12-23T21:25:57+00:00",
+   "views": "478",
+   "text": "[미래에셋 전기전자/IT하드웨어 박준서]\n \n전기전자/IT하드웨어 주요 뉴스 정리\n2026. 12. 24 (목)\n \n■ 전기전자/IT하드웨어\n \n(SOCAMM) 태성, 심텍 SOCAMM 장비 133억 원 수주…신공장 내년 풀가동\n- 태성이 심텍이 오창에 짓는 SOCAMM 전용 공장에 133억 원 규모 습식 장비를 수주했으며, 11일 46억 원 동도금 장비를 포함해 심텍 SOCAMM 프로젝트 공급 규모는 약 180억 원임. 연말 누적 수주는 창립 이래 최대인 3,300억~3,400억 원으로 지난해 매출의 약 9배에 이를 전망임. 연 1,500억 원 규모 천안 신공장 능력은 내년에 대부분 소진되고, 장비 납기는 3~4개월에서 8~9개월로 늘었음.\nhttps://han.gl/xApYg (TheElec, 12.23)\n \n(기판) Ibiden 기판 능력 2035년까지 거의 완판\n- Bloomberg에 따르면 Ibiden 사장은 기존·계획 기판 생산능력이 2035년까지 거의 예약됐고 남은 물량도 연말까지 소진될 것이라며, 신규 고객이 4배 가격을 제시해도 기존 계약을 지키겠다고 밝힘. 미국 고객 수요가 강해 중국 고객 몫은 없음. 예약은 2030년 이후 가동할 신공장 4곳, 총 2조 엔 투자분까지 이어지며, 생산능력은 2030년 두 배가 되지만 수요는 3.5배로 늘 전망임.\nhttps://han.gl/5TtTq (Trendforce, 12.23)\n \n(MLCC) 대만 MLCC 유통사 1분기 가격 인상 확정…공급은 원제조사가 통제\n- 대만 MLCC 유통사 회장은 설명회에서 AI용 MLCC는 공급이 제약 요인이며 원제조사가 물량을 통제하고 품목별로 가격을 조정하고 있다고 밝힘. 미국·일본·한국 업체의 1분기 가격 인상은 확정됐지만 원제조사와의 계약가는 아직 협상 중이라 추가 인상 폭은 예측할 수 없다고 함. 일본·한국 업체가 생산능력을 AI 제품으로 돌리며 일반품 공급이 밀려나고 있음. 회사 제품의 60% 이상이 AI 관련이며 3분기 매출총이익률은 10.37%임.\nhttps://han.gl/RfDUT (CTEE, 12.23)\n \n(냉각) Finetek 대만 ODM 액랭 센서 주문 부진, 중국 수요는 강세\n- 센서 업체 Finetek은 AI 서버 수랭 센서 주문이 대만 ODM·시스템 업체에서는 부진한 반면 중국 고객 수요는 크게 늘어 1Q27 출하가 몰리며 공급이 빠듯하다고 밝힘. 대만 쪽 둔화는 Nvidia 세대 전환, 부품 수급 불일치, 미국 수출 규제 강화 영향으로 분석됨. 기존 유량계는 Nvidia 실시간 응답 사양을 맞추지 못해 CDU와 함께 재설계가 진행 중이며, 회사도 재설계품을 검증 중임. 2027년 수랭 센서 매출은 2배 증가를 예상하며, 1~3Q26 GPM은 62.12%로 높아졌음.\nhttps://han.gl/Y8tPA (Digitimes, 12.23)\n \n(기판소재) BofA ABF·CCL 경고 신호…결제기한 연장·공급 확대\n- BofA는 Nvidia가 AWS와 Meta의 결제 기한을 늘려 주고 Oracle RPO가 전 분기보다 줄어 AI 인프라 투자 지속성에 의문이 생겼다고 지적함. 공급 측면에선 LG이노텍 증설과 함께 Resonac이 2027년 말까지 AI용 CCL 부족이 없을 것으로 봤음. 금값 약세로 2027년 하반기 BT 기판 가격 환경이 더 어려워질 수 있다며 ITEQ, Kinsus, Nan Ya PCB 이익 추정을 낮췄음.\nhttps://han.gl/6z9IH (CTEE, 12.23)\n \n(CXL) 파네시아, AMD와 랙 단위 CXL 메모리 공유 기술 협력\n- 파네시아가 PCIe 6.4·CXL 3.2 퓨전 스위치와 AMD EPYC 서버 프로세서를 연계해 여러 서버 랙이 하나의 대용량 CXL 메모리 풀을 공유하는 AI 데이터센터 기술을 개발함. 기존 CXL 메모리 확장은 서버 한 대나 한 노드 안에서 이뤄졌지만, 퓨전 스위치는 서로 다른 랙의 CPU가 공유 메모리에 직접 읽고 쓰게 함. AMD는 올해 CXL 3.1을 지원하는 EPYC 9006을 내놨음.\nhttps://han.gl/IJOXb (TheElec, 12.23)\n \n(스마트글래스) DIGITIMES AI 안경 2027년 출하 +61% YoY\n- DIGITIMES는 Apple과 Google 진영 제품 출시로 세계 AI 안경 출하가 2026년 약 1,580만 개에서 2027년 약 2,540만 개로 +61% YoY 늘 것으로 예상함. 2025~2030년 연평균 성장률은 50.5%, AR 비중은 2030년 20%로 높아질 전망임. 다만 메모리 조합 가격이 2025년 말 이후 5.5배 올라 판매가가 50~100달러 인상됐고, 13개 국가·지역이 카메라 탑재 제품 사용을 제한하고 있음.\nhttps://han.gl/9mC2n (CTEE, 12.23)\n \n본 게시물은 기업 공시 및 뉴스 등 공개된 정보를 공유하기 위한 것으로, 투자 권유를 목적으로 하지 않습니다. 최종 투자 판단과 책임은 투자자 본인에게 있습니다.\n \n감사합니다",
+   "document": null,
+   "links": [
+    "https://han.gl/xApYg",
+    "https://han.gl/5TtTq",
+    "https://han.gl/RfDUT",
+    "https://han.gl/Y8tPA",
+    "https://han.gl/6z9IH",
+    "https://han.gl/IJOXb",
+    "https://han.gl/9mC2n"
+   ],
+   "source": "미래에셋 전기전자/IT하드웨어 박준서",
+   "handle": "miraeelec",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [
+    "반도체",
+    "AI산업",
+    "기판",
+    "바이오",
+    "전략·시황"
+   ],
+   "score": 10.0,
+   "date_kst": "2026-12-24 06:25"
+  },
+  {
+   "id": 5003,
+   "url": "https://t.me/bio_shinhan/5003",
+   "date": "2026-12-23T22:38:51+00:00",
+   "views": "2.39K",
+   "text": "✅ 2026.12.24(목) 바이오/제약 주요 뉴스\n\n올릭스, 로레알 벤처펀드 43억원 유증 주금 납입 완료…6개월 만에 추가 투자\nhttps://www.thebionews.net/news/articleView.html?idxno=31736\n\n[단독] 일라이릴리 치매 신약 '키썬라' 국내 허가…레켐비와 2파전, 출시시점과 가격 아직 미공개\nhttps://www.hankyung.com/article/202612239095i\n\n펩트론, 월 1회 비만주사 'PT403' 국내 1상 첫 투여…주 1회 세마글루티드(위고비 성분)를 월 1회로 늘리는 전략, 기술이전도 추진\nhttps://www.thebionews.net/news/articleView.html?idxno=31716\n\n지투지바이오, 메타바이오메드 공개매수 무산…최소 물량(약 706만주) 미달로 한 주도 매수 안 해, 489억원 전액 회수\nhttps://www.hitnews.co.kr/news/articleView.html?idxno=81980\n\n中 한소 폐암신약 '아움세카', 허가 취소 3개월 만에 유럽 재승인…유한양행 '렉라자'·AZ '타그리소'와 1차 치료 경쟁, 3상 무진행생존 19.3개월(vs. 타그리소 18.9개월)\nhttps://www.thebionews.net/news/articleView.html?idxno=31724\n\nHK이노엔 비만약 '에크노글루타이드', 식약처 신속심사(GIFT) 지정…中 3상 48주 체중 15.4%↓, 내년 국내 허가 신청 목표\nhttps://www.thebionews.net/news/articleView.html?idxno=31730\n\n바이오에이지, 먹는 염증 NLRP3 억제제 'BGE-102' 비만 환자 2상 성공…염증지표(hsCRP) 12주 만에 최대 78%↓(위약 10%↓), 약물 관련 여부와 무관하게 중대한 이상사례 0건\nhttps://www.thebionews.net/news/articleView.html?idxno=31735\n\n프랑스 빅파마 세르비에(연매출 10조원), 中 바이오노바 도입 백혈병 신약(메닌 억제제) 개발 중단…쥐 독성시험서 유방·갑상선·췌장 종양 발견, 내년 2월 예정된 美 임상 취소\nhttps://www.fiercebiotech.com/biotech/oncology-giant-servier-halts-development-menin-inhibitor-over-unresolved-safety-concerns\n\n✅️ 어제 주요 기사\nMSD·모더나 “맞춤형 mRNA 항암백신+키트루다, 수술 후 흑색종(피부암) 美 FDA ‘우선심사’ 지정”, PDUFA 6월 28일 승인 예정. 가장 큰 시장인 비소세포폐암은 알테오젠 키트루다SC 적용 중\nhttps://www.thebionews.net/news/articleView.html?idxno=31710\n\n메타바이오메드 주주협의회, 지투지바이오에 \"6,900원까지 올려라\" …지투지 공개매수(4,500원)는 22일 마감, 최소 706만4,576주 미달 시 전량 미매수\nhttps://hankyung.com/article/202612224437i\n\n길리어드 48억 달러 인수한 아셀렉스의 D-domain 소형결합체 활용한 신경 독성 부작용 최소화한 최초 항CD38 CAR-T '젠드미아(아니토셀)', FDA 가속승인\nhttps://www.biospace.com/fda/gilead-scores-unprecedented-car-t-approval-for-zenddmya-in-multiple-myeloma\n\n아스트라제네카, PD-1×CTLA-4 이중항체 '볼루스토미그' 개발 전면 중단…두경부암 3상 무용성 분석이 결정타, 7월만 해도 연 최대 매출 50억달러 이상을 기대\nhttps://www.fiercebiotech.com/biotech/astrazeneca-axes-volrustomig-capping-rapid-slide-5b-prospect-scrap\n\n노바티스 B세포 타깃 최초의 쇼그렌증후군 항체 치료제 월1회 SC '이아날루맙', 면역성 혈소판감소증 확장하는 3상 실패…1차 치료 대상 VAYHIT1에서 1차 평가지표 미충족\nhttps://www.biospace.com/drug-development/novartis-closes-out-2026-with-another-late-stage-failure-in-immune-thrombocytopenia\n\n셀트리온, 4중 작용 비만신약 'CT-G32' 주요 독성시험 완료…동물시험 21일 체중 24.9%↓(레타트루타이드 12.7%↓), FDA IND 제출은 내년 2월→1월로 앞당김\nhttps://www.thebionews.net/news/articleView.html?idxno=31689\n\n큐라클, 먹는 당뇨병성 황반부종 치료제 'CU06' 美 2b상 승인…156명에 24주 투여해 3상 용량 선정, 현재 허가된 경구제는 없음\nhttps://www.thebionews.net/news/articleView.html?idxno=31702\n\n엘리시젠, 습성 황반변성 유전자치료제 'NG101' 美 2b상 승인…앞선 1/2a상 저·중용량군은 52주간 항-VEGF 주사 횟수 89%↓, 내년 투약 개시 목표\nhttps://www.thebionews.net/news/articleView.html?idxno=31690\n\nSK바이오팜, 방사성항암제 'SKL35501' 글로벌 1상 첫 환자 투여…NTSR1 표적·악티늄-225 기반, 한국·미국 고형암 환자 약 100명 대상\nhttps://www.hitnews.co.kr/news/articleView.html?idxno=81936\n\n알지노믹스, 美 샌디에이고 R&D센터를 글로벌 협업 거점으로…화이자 출신 생물학 책임자 영입, 500억원 규모 사모 CB 발행 결정\nhttps://www.hitnews.co.kr/news/articleView.html?idxno=81952\n\n온코닉테라퓨틱스, JP모건 헬스케어 3년 연속 공식 초청…근손실 억제 후보 'OCN-501'과 항암 후보 '네수파립' 기술이전 논의 예정\nhttps://www.hankyung.com/article/202612224367i",
+   "document": null,
+   "links": [
+    "https://www.thebionews.net/news/articleView.html?idxno=31736",
+    "https://www.hankyung.com/article/202612239095i",
+    "https://www.thebionews.net/news/articleView.html?idxno=31716",
+    "https://www.hitnews.co.kr/news/articleView.html?idxno=81980",
+    "https://www.thebionews.net/news/articleView.html?idxno=31724",
+    "https://www.thebionews.net/news/articleView.html?idxno=31730",
+    "https://www.thebionews.net/news/articleView.html?idxno=31735",
+    "https://www.fiercebiotech.com/biotech/oncology-giant-servier-halts-development-menin-inhibitor-over-unresolved-safety-concerns",
+    "https://www.thebionews.net/news/articleView.html?idxno=31710",
+    "https://hankyung.com/article/202612224437i",
+    "https://www.biospace.com/fda/gilead-scores-unprecedented-car-t-approval-for-zenddmya-in-multiple-myeloma",
+    "https://www.fiercebiotech.com/biotech/astrazeneca-axes-volrustomig-capping-rapid-slide-5b-prospect-scrap",
+    "https://www.biospace.com/drug-development/novartis-closes-out-2026-with-another-late-stage-failure-in-immune-thrombocytopenia",
+    "https://www.thebionews.net/news/articleView.html?idxno=31689",
+    "https://www.thebionews.net/news/articleView.html?idxno=31702",
+    "https://www.thebionews.net/news/articleView.html?idxno=31690",
+    "https://www.hitnews.co.kr/news/articleView.html?idxno=81936",
+    "https://www.hitnews.co.kr/news/articleView.html?idxno=81952",
+    "https://www.hankyung.com/article/202612224367i"
+   ],
+   "source": "신한 리서치본부 제약/바이오",
+   "handle": "bio_shinhan",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [
+    "바이오",
+    "전략·시황"
+   ],
+   "score": 10.0,
+   "date_kst": "2026-12-24 07:38"
+  },
+  {
+   "id": 24979,
+   "url": "https://t.me/KiwoomResearch/24979",
+   "date": "2026-12-23T23:00:57+00:00",
+   "views": "432",
+   "text": "[키움 글로벌 ETF 김진영]\n🌏글로벌 ETF Daily (12/24)\n\n(12/23 종가기준)\n\n(Daily Return)\n\n📈 주요 ETF 수익률 (전일대비)\n\n*시장 대표 ETF\nQQQ 1.21%\nSPY 0.79%\nDIA 0.61%\nIWM 0.45% \n\n*미국 상승 업종\nXLI (산업재) 1.28%\nXLK (기술) 1.26%\nXLRE (부동산) 0.90%\nXLB (원자재) 0.86%\n\n*미국 하락 업종\n-\n\n🔥 주목할 만한 ETF 움직임\n\n*1M Highs\nMN 4.26% (MANGOS 테마)\nSCA 4.14% (SMCI 연계 오토콜러블)\nREXC 3.25% (탈중국 희토류)\nFRUT 2.75% (MANGOS 플러스)\n\n*1M Lows\nNGHT -2.82% (BTC 야간 + 단기국채)\nOILK -2.37% (WTI 원유)\nCNBS -2.35% (마리화나)\nVXX -2.24% (변동성)\n\n(Daily News)\n▶️타임폴리오, 미국 시장에 ETF 2종목 첫 상장\n-타임폴리오자산운용, 23일(현지시간) 한국·나스닥 주식형 액티브 ETF ‘TIME Korea Active ETF(TMKR)’, ‘TIME Nasdaq Active ETF(TMQQ)’ 2종 뉴욕증권거래소 출시. 자체 상품의 해외 증시 상장은 이번이 처음\n-TMKR은 자산의 80% 이상을 한국 기업에 투자해 코스피 초과 수익을 추구. TMQQ는 80% 이상을 나스닥 상장기업에 투자하며, AI·반도체·클라우드 등 약 40-60개 종목으로 구성하고 반도체·장비 비중은 25%를 웃도는 수준으로 유지할 계획\n-현지 운용은 Tidal Investments가 맡고, 타임폴리오는 자문사로 종목 선정과 비중 조정에 참여. 현지 운용사 인수나 법인 설립 없이 한국 본사가 SEC에 투자자문업자로 직접 등록해 진출\nhttps://buly.kr/8Tu3Zkn\n\n▶️State Street Investment Management Expands Active ETF Lineup with Two Buffer ETFs and Two Premium Yield ETFs\n-State Street, 23일(현지시간) S&P500·나스닥100 기반 액티브 ETF ‘State Street S&P 500 Laddered 10% Buffer ETF(SPYB)’, ‘State Street Nasdaq 100 Laddered 10% Buffer ETF(QNDB)’, ‘State Street US Equity Premium Yield ETF(SPYP)’, ‘State Street Nasdaq Equity Premium Yield ETF(QNDP)’ 4종 출시\n-SPYB·QNDB는 Buffer ETF(하락 일부 방어형)로, 지수 상승을 일정 상한까지 따라가면서 하락 시 첫 10% 안팎의 손실 방어를 추구. 만기가 약 1개월 간격인 12개 옵션 묶음으로 구성\n-SPYP·QNDP는 각각 S&P500, 나스닥100과 유사한 성과를 추구하는 주식 바스켓을 보유하면서 지수 콜옵션을 매도해 인컴을 추구. 배당과 옵션 프리미엄을 재원으로 월분배를 목표로 하며, 분배금 일부는 자본환급일 수 있음\nhttps://buly.kr/DaS21Px\n\n▶️Quantify Funds Announces Political Capital ETF (POLS), Bringing Washington's Economic Influence Into Focus for Investors\n-Quantify Funds, 23일(현지시간) 美 연방정부와 접점이 많은 기업에 투자하는 액티브 ETF ‘Quantify Quiver Political Capital ETF(POLS)’ 출시\n-Quiver Quantitative 데이터를 활용해 로비·정치자금 지출, 연방정부 계약 수주액, 의회 의원의 주식 거래 3가지를 점수화. S&P500 기업 위주로 약 20-30개 종목을 보유하고 업종 구성은 지수와 비슷하게 맞출 계획\n-의원 거래 공시는 실제 거래보다 최대 45일 늦을 수 있고, 해당 공시를 펀드 운용에 활용하는 데 따른 법적 불확실성도 존재\nhttps://buly.kr/3jBb5ja\n\n▶️레버리지 밀리고 파킹형 부상… ETF '1조 클럽' 대거 물갈이\n-순자산 1조원 이상 국내 ETF, 코스피가 사상 최고치를 기록한 6월 22일 103개에서 12월 22일 82개로 감소. 같은 기간 전체 ETF 순자산도 532조9,748억원에서 403조9,646억원으로 축소\n-1조 클럽에서 빠진 레버리지 ETF 8개 중 7개가 반도체 관련 상품. 반면 새로 진입한 6개 중 4개는 파킹형으로, 머니마켓 ETF 전체 순자산은 26조2,638억원으로 51.1% 증가\n-키움투자자산운용 이경준 본부장은 기관 자금이 머니마켓 ETF 성장을 주도하고 있다고 설명. 금리 상승세가 잦아들면 일부 자금이 중장기 채권으로 이동할 수 있다는 관측도 제기\nhttps://buly.kr/FhR7nDA\n\n▶️[ETF 시황] 美 원전 투자 확대에 원자력 ETF '강세'…반도체 레버리지 8%↓\n-23일 TIGER 코리아원자력(+6.49%), ACE 원자력TOP10(+6.46%), KODEX 원자력SMR(+6.10%)이 국내 ETF 상승률 1-3위 기록. 美 Vistra가 Amazon, X-energy와 SMR 12기 건설 타당성 평가에 나선다고 발표하며 수주 기대감 확대\n-반면 美 반도체 수출통제 법안과 NVIDIA 신용등급 강등 여파로 TIGER 미국필라델피아반도체레버리지(합성)(-8.69%), HANARO 미국AI광통신TOP10(-6.46%), KIWOOM 글로벌AI반도체(-5.58%) 등은 하락\n-자금은 ACE 종합채권(AA-이상)액티브(1,172억원), KODEX MSCI Korea TR(907억원), MIDAS 머니마켓액티브(808억원) 순으로 유입. ACE 국고채10년은 1,519억원 순유출로 1위\nhttps://buly.kr/AF3dNvI",
+   "document": null,
+   "links": [
+    "https://buly.kr/8Tu3Zkn",
+    "https://buly.kr/DaS21Px",
+    "https://buly.kr/3jBb5ja",
+    "https://buly.kr/FhR7nDA",
+    "https://buly.kr/AF3dNvI"
+   ],
+   "source": "키움증권 리서치센터",
+   "handle": "KiwoomResearch",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [
+    "반도체",
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 10.0,
+   "date_kst": "2026-12-24 08:00"
+  },
+  {
+   "id": 24980,
+   "url": "https://t.me/KiwoomResearch/24980",
+   "date": "2026-12-23T23:01:30+00:00",
+   "views": "620",
+   "text": "[키움 미국전략/주식 김승혁]\n🌏US Daily (12/24)\n(12/23 종가기준)\n\n- 주요 지수 수익률\nS&P500 7,378.44 / 0.82%\nNASDAQ 종합 25,028.96 / 1.14%\n다우산업 50,106.46 / 0.65%\n러셀2000 2,688.78 / 0.45%\n필라델피아 반도체 9,831.27 / 1.75% \n\n- 섹터별 수익률\nHigh 3: 반도체 및 장비 (2.68%), 자본재 (1.43%), 운송 (1.30%)\nLow 3: 호텔/레저 (-0.01%), 엔터/미디어 (0.04%), 에너지 (0.16%)\n\n- 세부 업종별 수익률\n반도체 및 장비 2.68%\n자본재 1.43%\n운송 1.30%\n내구소비재/의류 1.11%\n부동산 0.97%\n소재 0.88%\n통신 0.77%\n은행 0.73%\n헬스케어 0.70%\n제약 0.66%\n하드웨어 0.64%\n가정용품 0.64%\n음식료 및 담배 0.55%\n자동차 및 부품 0.54%\n유틸리티 0.54%\n보험 0.44%\n금융 0.43%\n상업 및 전문서비스 0.42%\n소프트웨어 0.29%\n유통 0.23%\n식료품 0.23%\n에너지 0.16%\n엔터/미디어 0.04%\n호텔/레저 -0.01%\n\n- 종목별 수익률\nHigh 3: SMCI (5.47%), COHR (5.27%), BE (5.07%)\nLow 3: EBAY (-2.80%), EXPE (-2.55%), CSGP (-2.46%)\n\n- 팩터별 수익률\nMomentum -1.48%\nGrowth -1.10%\nQuality -0.61%\nHigh Dividend 0.74%\nLow Volatility 0.69% \nEnhanced value 0.29%\nValue 0.22%\nHigh Beta -2.74% \n\n-주요 뉴스\n▶️Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution\nhttps://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/\n\n▶️Gasoline tempers monthly US PCE inflation, but price pressures remain elevated\nhttps://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/\n\n▶️US and China agree on 6-month extension of Busan trade pact\nhttps://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/\n\n▶️US third-quarter GDP growth unrevised at 4.3%\nhttps://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/\n\n▶️US weekly jobless claims unchanged at historically low levels\nhttps://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/\n\n▶️Gold near one-month low as US rate-hike bets persist despite soft inflation data\nhttps://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/\n\n▶️Tesla sued over fatal 2025 crash tied to driver-assistance technology\nhttps://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/\n\n▶️US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation\nhttps://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
+   "document": null,
+   "links": [
+    "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/",
+    "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/",
+    "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+    "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/",
+    "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/",
+    "https://www.reuters.com/world/india/gold-holds-ground-markets-await-us-inflation-data-2026-12-23/",
+    "https://www.reuters.com/legal/litigation/tesla-sued-over-fatal-2025-crash-tied-driver-assistance-technology-2026-12-23/",
+    "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/"
+   ],
+   "source": "키움증권 리서치센터",
+   "handle": "KiwoomResearch",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [
+    "반도체",
+    "AI산업",
+    "바이오",
+    "전략·시황"
+   ],
+   "score": 10.0,
+   "date_kst": "2026-12-24 08:01"
+  },
+  {
+   "id": 14363,
+   "url": "https://t.me/yuantaresearch/14363",
+   "date": "2026-12-23T23:30:05+00:00",
+   "views": "236",
+   "text": "유안타 리서치센터\n데일리 섹터 News & Comments(12/24)_2\n\n\n■ 자동차/조선 김용민(02-3770-5606)\n\n▶️글로벌 자동차 기업 주가\n- 상승: Mercedes-Benz +2.0%, Volkswagen +1.6%, GM +1.5%\n- 하락: NIO -4.4%\n\n▶️글로벌 조선 기업 주가\n- 상승: Mitsubishi Heavy +0.8%, Kawasaki Heavy +0.8%, Yangzijiang Shipbuilding +0.4%\n- 하락: CSSC -0.2%, Huntington Ingalls -0.1%\n\n▶️News & Data \nKR-HD현대重-HD한국조선해양 FNPP 개념승인\n- link: https://buly.kr/AlnuKQ8\n\nHD현대 \"선박 발주부터 보장을\"..인도 투티쿠디 조선소 투자 앞두고 정부에 요구\n- link: https://buly.kr/GP69iVO\n\nHD현대중공업, 직영 외국인 노동자 임금체계 추가 개편\n- link: https://buly.kr/7FUki6u\n\n중수청, 삼성중공업 기술 유출 의혹 한화오션 압수수색\n- link: https://buly.kr/HSahbR4\n\n한화엔진, 1758억 규모 선박용 엔진 공급계약\n- link: https://buly.kr/C0DDC9R\n\n\"아틀라스가 배웅하는 로보택시\"…현대차그룹, 모셔널 마케팅 티저 전격 공개\n- link: https://buly.kr/NnCSJb\n\nBYD, 유럽서 현대차 추월…기아도 턱밑 추격\n- link: https://buly.kr/BpIS5EY\n\n기아 PV5, 글로벌 누적 판매 7만대 돌파…유럽 점유율 1위\n- link: https://buly.kr/CsRTVb\n\n\n■ 건설/기계 김도엽(02-3770-5580)\n\n▶️글로벌 건설 기업 주가\n- 상승: Technicas +3.5%, JGC +2.6%, Fluor +1.6%\n\n▶️글로벌 기계 기업 주가\n- 상승: XCMG +3.1%, GE +2.3%, Caterpillar +2.1%\n\n▶️News & Data \nEU, 한수원 수주한 체코원전 2기 보조금 승인…건설비 전액 저리 대출\n- link: https://buly.kr/7QPVh12\n\n한은→세종, 농협→전북, 코트라→부산…공공기관 174개 지방이전\n- link: https://buly.kr/6C0CpN2\n\n두산에너빌리티, 6195억 규모 한동평대해상풍력 발전소 구매·시공 수주\n- link: https://buly.kr/BIYBHDk\n\n\n■ 방산/우주/AI/로보틱스 백종민(02-3770-5598)\n\n▶️글로벌 방산/우주 기업 주가\n- 상승: Rheinmetall +2.4%, Saab +2.3%, GE Aerospace +2.3%\n- 하락: Planet Labs -1.7%, Viasat -0.7%, Bharat Electronics -0.5%\n\n▶️News & Data \n美, 한국 등 동맹국에 방산부품 재수출·국방기술 이전 규제 완화…내년 2월 22일 발효\n- link: https://buly.kr/3CRK9O7\n\n네타냐후 떠난 이란전 향방은…트럼프·아이젠코트 첫 정상회담 \n- link: https://buly.kr/ChsF7XR\n\n우크라-러시아, 성탄 휴전 직전까지 난타전…우크라서 17명 숨져\n- link: https://buly.kr/GkvfgID\n\n'한화·현대로템 파트너' 폴란드 PGZ, 동유럽 방산기업 인수 추진\n- link: https://buly.kr/GvqQf1m\n\n한화에어로, 슬로바키아 총리까지 나서 적극 '러브콜'…전차 수주전 힘받나\n- link: https://buly.kr/EdwZuQu\n\nLIG D&A, 장거리레이더 양산 본격 착수…기존 노후 레이더 대비 탐지거리 25%, 탐지 정확도 20% 향상\n- link: https://buly.kr/GvqQf58\n\n방산 수출공급망 2040억 특별보증…신한은행, 무보·LIG D&A와 협약\n- link: https://buly.kr/FLbbphn\n\n한화시스템, 1천653억원 규모 레이저 대공무기 추가 양산 계약\n- link: https://buly.kr/6ikTlk5\n\n'제주도 우주산업, 1조원대 민간투자' 한화시스템과 협약\n- link: https://buly.kr/1n7GIuD\n\n[단독]현대로템, 이라크 국방장관과 회동...K2 전차 수주 '잭팟 터지나\n- link: https://buly.kr/B7dQI9T",
+   "document": null,
+   "links": [
+    "https://buly.kr/AlnuKQ8",
+    "https://buly.kr/GP69iVO",
+    "https://buly.kr/7FUki6u",
+    "https://buly.kr/HSahbR4",
+    "https://buly.kr/C0DDC9R",
+    "https://buly.kr/NnCSJb",
+    "https://buly.kr/BpIS5EY",
+    "https://buly.kr/CsRTVb",
+    "https://buly.kr/7QPVh12",
+    "https://buly.kr/6C0CpN2",
+    "https://buly.kr/BIYBHDk",
+    "https://buly.kr/3CRK9O7",
+    "https://buly.kr/ChsF7XR",
+    "https://buly.kr/GkvfgID",
+    "https://buly.kr/GvqQf1m",
+    "https://buly.kr/EdwZuQu",
+    "https://buly.kr/GvqQf58",
+    "https://buly.kr/FLbbphn",
+    "https://buly.kr/6ikTlk5",
+    "https://buly.kr/1n7GIuD",
+    "https://buly.kr/B7dQI9T"
+   ],
+   "source": "유안타증권 리서치센터",
+   "handle": "yuantaresearch",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 10.0,
+   "date_kst": "2026-12-24 08:30"
+  },
+  {
+   "id": 14364,
+   "url": "https://t.me/yuantaresearch/14364",
+   "date": "2026-12-23T23:30:18+00:00",
+   "views": "361",
+   "text": "유안타 리서치센터\n데일리 섹터 News & Comments(12/24)_3\n\n\n■ 운송/게임 최지운(02-3770-3640)\n\n▶️글로벌 운송 기업 주가\n- 상승: Southwest Airlines +3.8%, Air France +2.6%, United Airlines +2.2%\n- 하락: Air China -1.7%, Japan Airlines -1.7%, ANA -1.6%\n\n▶️글로벌 게임 기업 주가\n- 상승: Tencent +4.6%, Ubisoft +4.0%, NetEase +2.0%\n- 하락: Konami -2.0%, XD -1.9%, Bandai Namco -1.4%\n\n\n■ 통신/지주 이승웅(02-3770-5597)\n\n▶️글로벌 통신 기업 주가\n- 상승: Deutsche Telekom +1.0%, AT&T +1.0%, Verizon +0.9%\n\n\n■ 인터넷/SW 이창영(02-3770-5596)\n\n▶️글로벌 인터넷/SW 기업 주가\n- 상승: Paypal +1.4%, Microsoft +0.2%, Amazon +0.2%\n- 하락: Salesforce -0.6%, Baidu -0.5%, Meta Platforms -0.2%\n\n▶️News & Data \n삼성SDS·LG CNS, CES서 솔루션 경쟁력 알린다…RX·AI 인프라 공개\n- link: https://buly.kr/CB7yApm\n\n네이버, 공정거래 평가 3연속 AA…\"플랫폼 업계 첫 사례\"\n- link: https://buly.kr/CM2j9fy\n\n카카오, 웹툰 사업 재편…카카오페이지 분사해 日 픽코마 품으로\n- link: https://buly.kr/BIYBGnN\n\n\n■ 미디어/엔터 이환욱(02-3770-5590)\n\n▶️글로벌 미디어/엔터 기업 주가\n- 상승: AMC +3.0%, Netflix +2.5%, Disney +2.1%\n- 하락: Trade Desk -2.7%, TME -1.2%, Spotify -1.0%\n\n\n■ 화장품/의료기기/유통 이승은(02-3770-5588)\n\n▶️글로벌 화장품 기업 주가\n- 상승: YSG +1.6%, Estee Lauder +1.4%, LVMH +1.3%\n- 하락: Shanghai Jahwa -1.3%, Proya -1.2%, Shiseido -1.1%\n\n▶️글로벌 의료기기 기업 주가\n- 상승: AbbVie +0.9%, Galderma +0.9%, Inmode +0.4%\n- 하락: Evolus -2.1%, Sisram Medical -0.3%, Fosun Pharma 0.0%\n\n▶️글로벌 유통 기업 주가\n- 상승: Macy's +2.0%, Shopify +1.4%, Seven&i Holdings +0.8%\n- 하락: Coupang -1.3%, Target -0.2%\n\n\n■ 제약/바이오 하현수(02-3770-2688)\n\n▶️글로벌 제약/바이오 기업 주가\n- 상승: CRISPR +1.9%, Amgen +1.5%, Merck +1.2%\n\n▶️News & Data \n지투지바이오, 메타바이오메드 인수 무산…응모 202주 그쳐\n- link: https://m.site.naver.com/2nD7B\n\nPfizer taps HitGen in $250M-per-program induced-proximity pact\n- link: https://m.site.naver.com/2nD7u\n\nForesee sells off another set of clinical assets for up to $478M to boost Camcevi\n- link: https://m.site.naver.com/2nD7z\n\n\n■ 유틸리티/음식료 손현정(02-3770-5595)\n\n▶️글로벌 전력기기 기업 주가\n- 상승: Siemens Energy AG +3.1%, Vertiv Holdings +2.9%, Hubbell +2.5%\n- 하락: Fortune Electric -2.2%\n\n▶️글로벌 음식료 기업 주가\n- 상승: Conagra +2.6%, Tyson Foods +1.4%, Hershey +1.2%\n- 하락: General Mills -0.2%",
+   "document": null,
+   "links": [
+    "https://buly.kr/CB7yApm",
+    "https://buly.kr/CM2j9fy",
+    "https://buly.kr/BIYBGnN",
+    "https://m.site.naver.com/2nD7B",
+    "https://m.site.naver.com/2nD7u",
+    "https://m.site.naver.com/2nD7z"
+   ],
+   "source": "유안타증권 리서치센터",
+   "handle": "yuantaresearch",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [
+    "AI산업",
+    "바이오"
+   ],
+   "score": 9.98,
+   "date_kst": "2026-12-24 08:30"
+  },
+  {
+   "id": 14362,
+   "url": "https://t.me/yuantaresearch/14362",
+   "date": "2026-12-23T23:29:53+00:00",
+   "views": "308",
+   "text": "유안타 리서치센터\n데일리 섹터 News & Comments(12/24)_1\n\n\n■ 반도체 백길현(02-3770-5635)\n\n▶️글로벌 반도체 기업 주가\n- 상승: Nvidia +4.4%, Western Digital +3.2%, AMD +2.5%\n- 하락: ASE -6.3%, TSMC -3.7%, TEL -2.5%\n\n▶️News & Data\n삼성 파운드리, '1.4나노 원팀' 꾸렸다\n- link: https://buly.kr/DPXH2f5\n\n삼성전자 하반기 성과급 희비…메모리 100%, 가전 12.5%\n- link: https://buly.kr/3jBb5ng\n\nSamsung targets HBM lead, foundry profit in 2027\n- link: https://buly.kr/E7CIxwS\n\nTaiwan chip tester KYEC cuts 2027 capex by over 20%, but spares its HPC expansion\n- link: https://buly.kr/1RHkLDO\n\n\n■ 이차전지/신에너지 이안나(02-3770-5599)\n\n▶️글로벌 이차전지 기업 주가\n- 상승: Umicore +2.2%, CATL +0.9%, Sumitomo +0.3%\n- 하락: Ningbo Shanshan -1.3%, Baoan -1.1%\n\n▶️News & Data\n'삼성SDI·SK온 파트너' 솔리드파워 \"포드에 전해질 공급 중\"\n- link: https://naver.me/GxrMhqXf\n\n에코프로비엠, 양극재 공장 증설 또 2년 연기…왜 자꾸 미뤄지나\n- link: https://naver.me/GNJTIcaQ\n\nK배터리 3사 ESS 수주 '순항'..연말까지 뒷심 발휘\n- link: https://tinyurl.com/2m3wx57d\n\nNio, CATL deepen strategic partnership, making large cylindrical batteries next-stage focus\n- link: https://tinyurl.com/4spbak4z\n\n\n■ 화학/정유 황규원(02-3770-5607)\n\n▶️글로벌 기업 주가\n- 상승: Sinopec +1.9%, DuPont +0.5%, BASF +0.4%\n- 하락: Formosa Plastics -0.7%\n\n▶️News & Data\n“알짜 팔아 1.9조 단기 빚 막는다”…코오롱인더, ‘AI 소재 mPPO’에 사활 건 배수진 \n- link: https://naver.me/FqIFgC8d\n\n호르무즈서 유조선 4척 피격…국제유가 3주 만에 최고\n- link: https://naver.me/FRoJxxDS\n\n정유업계 \"석유최고가격제 해제 환영\"…수출 한도 상향·손실보전 협의는 남아\n- link: https://naver.me/50BgjPBr\n\nIran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz\n- link: https://buly.kr/4mg8yle\n\n(싱가폴 복합정제마진 동향)\n- 2026년 3분기 18.0$ → 11월 4.42$ → 12월 3주 3.1$(과거 평균 6.0$, 손익분기점 4.5$) → 12월 23일 1.73/배럴\n\n(중국 석화제품 가격 동향, 12월 23일)\n- 상승폭 大: Acetone 2.32%, 프로필렌 1.61% MTBE 1.54% 하락폭 大: Acetic acid △1.01%, PP △0.78%, MEK △0.47%\n\n(사우디 아시아 OSP 동향) \n27년 1월 Saudi Arab Light 아시아향 OSP: -8.00$/배럴\nMoM -1.00$/배럴 인하 (11월 -5.00$ → 12월 -7.00$ → 1월 -8.00$)\n\n(미국 정유사 가동률)\n- (12월 3주) 98.2%, (12월 2주) 96.9%\n\n(미국 원유 재고)\n- (현재 재고) 423,308 (발표) 0.828M (예측) △0.900M",
+   "document": null,
+   "links": [
+    "https://buly.kr/DPXH2f5",
+    "https://buly.kr/3jBb5ng",
+    "https://buly.kr/E7CIxwS",
+    "https://buly.kr/1RHkLDO",
+    "https://naver.me/GxrMhqXf",
+    "https://naver.me/GNJTIcaQ",
+    "https://tinyurl.com/2m3wx57d",
+    "https://tinyurl.com/4spbak4z",
+    "https://naver.me/FqIFgC8d",
+    "https://naver.me/FRoJxxDS",
+    "https://naver.me/50BgjPBr",
+    "https://buly.kr/4mg8yle"
+   ],
+   "source": "유안타증권 리서치센터",
+   "handle": "yuantaresearch",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 9.78,
+   "date_kst": "2026-12-24 08:29"
+  },
+  {
+   "url": "https://blog.naver.com/ranto28/224528705258",
+   "title": "엔비디아의 신용등급이 떨어진 비밀",
+   "text": "엔비디아의 신용등급이 떨어진 비밀\n엔비디아의 신용등급이 강등되었습니다.\n\nS&P의 보고서를 참고해서 이유를 정리해 봅니다.\n\n\n\n\n\n\n1. 신용평가사가 기업을 바라보는 관점은 주식투자자와 다름.\n\n\n2. 주식투자자는 기업이 앞으로 얼마나 많은 돈을 벌 수 있을지가 관심사이고, 신용평가사는 빌린 돈을 제대로 갚을 수 있을지가 관심사임.\n\n\n3. 2026년 12월 22일, 세계 3대 신용평가사 중 하나인 S&P가 엔비디아의 신용등급을 AA에서 AA-로 한 단계 강등함.\n\n\n\n\n4. 이게 끝이 아니었음.\n\n\n5. 신용등급 전망도 부정적(Negative)으로 제시함.\n\n\n6. 전망이 부정적이라는 것은 신용등급을 더 내릴 수 있다는 것임.\n\n\n7. S&P도 엔비디아의 기술 경쟁력과 시장지배력, 재무상태가 강력한 것은 인정하고 있음.\n\n\n8. 그런데도 신용등급을 떨어뜨린 이유가 보고서 제목에 나와 있음.\n\n\"NVIDIA Corp. Rating Lowered To 'AA-' On Elevated M&G Risk; Outlook Negative\"\n\n\n9. M&G 위험이 커져서 엔비디아의 신용등급을 AA-로 낮추고, 부정적 전망을 부여한다는 제목임.\n\n\n10. M&G는 Management & Governance의 약자로, 경영관리와 지배구조를 말함.\n\n\n11. 엔비디아가 돈은 잘 벌지만, 회사가 돌아가는 꼴을 보니 걱정이 된다는 것임.\n\n\n12. S&P가 걱정하는 내용의 상당 부분은 엔비디아가 직접 공개한 것들임.\n\n\n13. 12월 4일, 엔비디아는 미국 증권거래위원회(SEC)에 분기보고서(10-Q) 제출이 늦어진다는 지연 통지서(NT 10-Q)를 제출함.\n\n\n14. 이때 등장한 단어가 중대한 취약점(Material Weakness)임.\n\n\n15. 재무제표에 중대한 오류가 발생하더라도 회사가 이것을 사전에 막거나 제때 발견하지 못할 수 있다는 것임.\n\n\n16. 엔비디아는 최고경영진이 적절한 '\nTone at the Top\n'을 확립하는 데 실패했다고 스스로 인정함.\n\n\n17. Tone at the Top은 회계와 감사 분야에서 상당히 중요하게 생각하는 표현임.\n\n\n18. 우리말로 하면 \"\n윗물이 맑아야 아랫물이 맑다\n\"는 말과 비슷함.\n\n\n19. 아무리 훌륭한 사규와 내부통제 시스템을 만들어 놓더라도, 윗사람부터 지키지 않으면 소용이 없다는 것임.\n\n\n20. 엔비디아에는 임직원이 업무상 이해충돌이 발생하거나, 이해충돌로 비칠 수 있는 관계가 있으면 회사에 신고하는 규정이 있었음.\n\n\n21. 거래처의 임원과 개인적으로 특별한 관계가 있다면 회사에 미리 알려야 하는 식임.\n\n\n22. 엔비디아의 고위 경영진이 이것을 지키지 않았다는 것임.\n\n\n23. 개인적인 관계가 회계와 무슨 상관이 있느냐는 생각이 들 수 있음.\n\n\n24. 회사의 구매담당 임원이 자기 가족이 운영하는 회사에서 부품을 구입한다고 가정해 봄.\n\n\n25. 시중에서 100만원에 구입할 수 있는 부품을 150만원에 구입함.\n\n\n26. 세금계산서도 150만원을 받았고, 물건도 들어왔으며, 거래처에 150만원을 송금하면 장부상으로는 1원도 틀리지 않음.\n\n\n27. 구매담당 임원과 거래처 사장의 관계를 알게 되면, 100만원짜리 부품을 왜 150만원에 구입했는지 살펴볼 필요가 생기는 것임.\n\n\n28. 엔비디아는 경영진의 개인적인 관계가 회계담당자 등에게 제때 전달되지 않아서 제대로 검토하기 어려웠다고 밝힘.\n\n\n29. S&P가 추가로 걱정하는 부분은 미국의 반도체 수출규제 위반 가능성이었음.\n\n\n\n30. 엔비디아는 미국의 수출통제를 받는 제품 중 특정 고객에게 대만에서 인도한 일부 물량을 자체적으로 조사하고 있다고 밝힘.\n\n\n31. 수출규정을 위반한 것으로 확인되면 자진신고를 할 예정이고, 상당한 규모의 벌금과 제재를 받을 수 있다는 내용도 들어가 있었음.\n\n\n32. 여기까지가 이번에 엔비디아의 신용등급을 떨어뜨린 주요 이유임.\n\n\n33. 개인적으로 눈에 들어오는 내용은 보고서 뒷부분에 있었음.\n\n\n34. 신용평가사는 신용등급을 평가하면서, 앞으로 어떤 일이 생기면 신용등급을 더 떨어뜨리겠다는 설명도 해줌.\n\n\n35. Downside Scenario라고 부르는 부분임.\n\n\n36. S&P는 현재 진행 중인 조사로 엔비디아의 영업에 차질이 발생해서 시장점유율이 떨어지는 경우 등을 언급함.\n\n\n37. 여기까지는 예상할 수 있는 내용임.\n\n\n38. 한 가지가 더 있었음.\n\n\n39. 고객사에 대한 지급보증등 신용지원임.\n\n\n40. 기존 글에서 살펴봤듯이, 엔비디아가 10-Q 보고서에 밝힌 지급보증 노출액은 1,180억달러(약 158조원)였음.\n\n\n41. 이 중 1,050억달러가 손정의의 SB에너지와 관련된 지급보증임.\n\n\n42. 지급보증의 구조와 위험성은 기존 10-Q 해설에서 자세하게 설명했으니 참고하면 될 것 같음.\n\n엔비디아 10-Q 보고서의 숨겨진 내용 : 네이버 블로그\n엔비디아 10-Q 보고서의 숨겨진 내용\n엔비디아가 제출을 연기했던 3분기 보고서를 공개했습니다. 언론에서는 젠슨 황과 관련된 내용이 부각되고 ...\nblog.naver.com\n\n\n43. 엔비디아의 10-Q를 보면서 신경이 쓰였던 부분을 S&P도 눈여겨보고 있었던 것임.\n\n44. 신용등급이 한 단계 떨어졌다고 엔비디아가 당장 돈을 빌리기 어려워지는 것은 아님.\n\n\n45. AA-도 상당히 높은 신용등급이기 때문임.\n\n\n\n\n46. 엔비디아 보다 엔비디아의 신용을 빌려서 자금을 조달하는 AI 데이터센터 사업자들이 문제임.\n\n\n47. 신용이 좋은 아버지가 보증을 서주면 아들은 은행에서 낮은 금리로 돈을 빌릴 수 있음.\n\n\n48. 아버지의 신용등급이 떨어지면, 아들이 돈을 빌리는 조건도 달라질 수 있는 것임.\n\nNVIDIA Corp. Rating Lowered To 'AA-' On Elevated | S&P Global Ratings\nNVIDIA Corp. Rating Lowered To 'AA-' On Elevated | S&P Global Ratings\n‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌\nspratings.spglobal.com\n\n\n\n\n\n\n\n\n\n\n\n\n한 줄 코멘트.\n신용평가사는 돈을 잘 벌고 있을 때보다 돈을 못 벌게 되었을 때 어떤 일이 벌어질지를 보는 곳임. 이번에 엔비디아의 신용등급을 떨어뜨린 이유는 경영진과 내부통제 문제였음. 그런데 다음에 신용등급을 떨어뜨릴 수 있는 이유에는 고객사에 대한 지급보증 등 신용지원이 들어가 있었음. 개인적으로는 이 부분이 좀 더 눈에 들어옴.",
+   "blog_date": "네이버 메이트・4시간 전",
+   "source": "네이버 블로그 ranto28",
+   "blog_id": "ranto28",
+   "kind": "blog_linked",
+   "tier": "individual",
+   "date": null,
+   "links": [
+    "https://blog.naver.com/ranto28/224528705258"
+   ],
+   "document": null,
+   "views": null,
+   "shared_by": [
+    "https://t.me/slowstockT/30500"
+   ],
+   "topics": [
+    "반도체",
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 9.0
+  },
+  {
+   "id": 97235,
+   "url": "https://t.me/jump0000/97235",
+   "date": "2026-12-24T02:29:42+00:00",
+   "views": "157",
+   "text": "✅ 주요 상승 종목 현황(2026-12-24 10:00 기준)\n\n제논 (2,474억) +122.5%\n- 제논의 AI 솔루션 사업 확장 기대감에 따른 투자자 관심 증가.\n- 코스닥 상장 첫날 높은 주가 상승률로 주목받는 성장 가능성.\n\n엔키화이트햇 (1.2조) +12.4%\n- 금융·공공·국방 등 주요 산업에 AI 기반 보안 검증 역량을 공급하며 사이버안보 강화 기여 기대감.\n- 자체 보안 플랫폼 'OFFen'을 통한 공격형 보안 서비스 확장과 글로벌 사업 확대 전망.\n\n비에이치 (6,793억) +24.3%\n당일 대신증권 Buy(유지) 보고서 발행, 목표가 26,000원(유지)\n- 내년 휴머노이드 사업 본격화 기대감.\n- 글로벌 휴머노이드 3대 고객사 확보 기대.\n\n아주IB투자 (5,821억) +16.6%\n- 스페이스X 관련 테마 상승세에 따른 투자 기대감.\n- 국민성장펀드 결성 및 IPO 준비 소식에 따른 긍정적 전망.\n\n이글루 (1,492억) +14.2%\n- 자율형 보안운영 플랫폼 '에어 웍스'의 내년 1분기 출시 기대감.\n- 사이버보안부문 ‘산업선도상’ 수상에 따른 브랜드 신뢰도 상승.\n\n현대오토에버 (13.4조) +6.4%\n- CES 2027에서 현대차그룹의 기술 혁신 및 신제품 발표 기대감.\n- 삼성SDS 출신 신임 대표 영입에 따른 경영 혁신 및 AI 사업 강화 전망.\n\n화신정공 (1,485억) +9.6%\n- 보스턴다이내믹스와의 핵심 부품 공급 가능성 소식에 따른 기대감.\n- 현대차그룹 공급망 확대 기대감 및 로봇 부품주로의 재평가.\n\n한텍 (2,083억) +15.0%\n- 한텍, 미국 암모니아 프로젝트 수주로 인한 기대감.\n- 베크텔 열교환기 계약 증액 및 납기 연장에 따른 사업 확장 전망.\n\nDB (5,261억) +7.2%\n- DB의 IT사업부문이 기업형 생성형 AI 도입을 위한 LLMOps 구축과 글로벌 CSP와의 파트너십을 통해 AX 역량을 강화하는 기대감.\n- 상사부문에서 화학·철강 수출입과 전략적 투자 확대에 따른 성장 전망.\n\n현대차 (66.1조) +2.7%\n- CES 2027에서의 혁신적인 기술 발표 기대감\n- 자율주행 및 전기차 분야에서의 선도적인 기술력 강화 전망\n\n미래에셋벤처투자 (1.2조) +6.6%\n- 스페이스X와 관련된 투자 효과 및 IPO 기대감이 주가 상승의 주요 요인으로 작용.\n- 정책기관 출자 펀드 규모 확대에 따른 벤처투자 사업 성장 전망.\n\n라온시큐어 (3,237억) +3.7%\n- 정보 유출 사건 증가에 따른 보안 수요 급증으로 AI 보안 신사업 성장 기대감.\n- 피지컬AI 보안 기술 개발 주관기관 선정에 따른 기술력 강화 전망.\n\n펩트론 (2.5조) +7.0%\n- 스위스 페링과의 장기지속형 주사제 기술평가 계약 체결에 따른 기대감.\n- 독자적 SmartDepot 플랫폼 기술의 글로벌 제약사와의 협력 확대 전망.\n\n삼성에스디에스 (23.3조) +3.8%\n- AI 데이터센터 확장 및 관련 인프라 투자로 인해 성장 기대감.\n- 자사주 소각 및 AI 사업 확대에 따른 투자자 신뢰 증가.\n\n오이솔루션 (3,559억) +8.9%\n- AI 데이터센터의 핵심 부품 기술을 총집결한 'AI EXPO 2026' 참가로 인한 기대감.\n- 통신장비 테마 상승세에 따른 수혜 전망.\n\nRFHIC (2.4조) +5.8%\n- 스페이스X와 방산 분야에서의 기대감이 주가 상승 요인으로 작용.\n- 질화갈륨(GaN) 전력반도체 중심의 기술력으로 방산 및 통신 부품 시장에서 강력한 경쟁력 확보.\n\nLG전자 (28.3조) +3.4%\n- AI 냉각 사업의 재평가 기대감으로 사업가치가 최대 6조원에 이를 가능성\n- 메타 인스타 칩 개발로 반도체 분야 진출 가속화 전망\n\n안랩 (4.0조) +2.2%\n- AI 보안 플랫폼 '안랩 AI 플러스' 출시로 보안 분석 시간 단축 기대감.\n- 사우디아라비아 SITE와의 사이버 보안 합작법인 'Rakeen' 설립 호재.\n\n천일고속 (3,637억) +9.0%\n- 서울고속버스터미널 재개발 기대감에 의한 상승세\n- 자산가치 재평가 기대감에 따른 투자 유입\n\n현대모비스 (41.0조) +2.6%\n당일 신한투자증권 Buy(유지) 보고서 발행, 목표가 620,000원(유지)\n- CES 2027에서 현대차그룹의 기술 혁신 기대감에 따른 주가 상승 기대감.\n- 로보틱스 및 미래 모빌리티 기술 연구개발 강화에 따른 긍정적 전망.\n\n데스틴파워 (1,332억) +7.2%\n- AI 데이터센터 전력 시장 공략을 위한 액침냉각 PCS 개발 기대감.\n- 코스닥 상장 첫날 높은 상승률로 투자자들의 관심 집중.\n\nLG씨엔에스 (9.8조) +3.1%\n- 양자컴퓨팅과 앤트로픽 기술에 대한 기대감이 주가 상승에 기여.\n- 보안 투자 확대에 대한 기대감이 추가적인 주가 상승 요인으로 작용.\n\n지니언스 (6,356억) +6.4%\n- 글로벌 시장 진출 확대와 관련된 중동·유럽·아프리카 및 인도 거점 구축 완료에 따른 성장 기대감.\n- 정보보안 솔루션 제품군 NAC, 지니안 인사이츠 E, ZTNA, GPI의 경쟁력 강화 전망.\n\n기아 (43.9조) +2.3%\n- CES 2027에서 미래 모빌리티 비전을 제시한 기대감\n- 전동화 차량 및 로보틱스 등 신사업에서의 기술 경쟁력 강화 전망\n\n한화생명 (3.6조) +4.7%\n- 베트남 법인의 순이익이 500억을 돌파할 것으로 예상되며 해외 사업 성장 기대감.\n- 보험특허권 최다 획득으로 인한 상품 경쟁력 강화 전망.",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업",
+    "기판",
+    "바이오",
+    "전략·시황"
+   ],
+   "score": 9.0,
+   "date_kst": "2026-12-24 11:29"
+  },
+  {
+   "id": 19969,
+   "url": "https://t.me/merITz_tech/19969",
+   "date": "2026-12-23T23:03:25+00:00",
+   "views": "1.48K",
+   "text": "Meritz Overnight Tech 2026. 12. 24 (목)\n\n[메리츠증권 반도체/디스플레이 김선우]\n\n★ 메모리 스팟가격\n DRAM(DDR4 8Gb: 1D 0.00%, 1W 0.00%, 1M -1.36%)\n         (DDR5 16Gb: 1D -1.33% 1W -9.73%, 1M -18.45%)\n NAND(MLC 64Gb: 1D 0.00%, 1W +0.96%, 1M +1.69%)\n\n★ 반도체/디스플레이 주요 뉴스 플로우\n美·中, 무역 휴전 6개월 연장…합의 시한은 7월 10일까지 (CNBC)\nhttps://buly.kr/8eooZ3t\n\n트럼프, AI 반도체 수출 규제가 ‘대규모 무역전쟁’ 초래할 수 있다고 경고 (CNBC)\nhttps://buly.kr/4Qqd1Vg\n\n5년도 짧다는 빅테크…삼성·SK, 메모리 계약 7년 “2033년 물량까지 달라” (서울경제)\nhttps://buly.kr/A48sPQs\n\n삼성전자, 글로벌 전략회의 돌입…HBM 증산·비메모리 경쟁력 강화에 방점 (아주경제)\nhttps://buly.kr/GkvfgRt\n\nSK하이닉스, 서울 강남 옛 르메르디앙호텔 부지 인수…사옥 건립 추진 (조선일보)\nhttps://buly.kr/5JQPvPm\n\n삼성전자·브로드컴, AI XPU용 패널레벨 패키징 기술 개발 진전 (TrendForce)\nhttps://buly.kr/GP69ivm\n\n삼성전자 미국 오스틴 반도체 공장 증설에 텍사스 주정부 333만 달러 지원, \"국가안보 강화\" (Business Post)\nhttps://buly.kr/G3GdlFY\n\nKinsus, 설비투자 146.5억 대만달러 증액… 2027년 ABF 기판 생산능력 25% 확대 목표 (Digitimes)\nhttps://buly.kr/4mg8zEK\n\n8세대 OLED, 제조법부터 갈린다…韓·中 원가 경쟁 본격화 (조선비즈)\nhttps://buly.kr/HSahbhY\n\n中비전옥스, 8.6세대 OLED 첫 고객사 확보…이달 출하 (TheElec)\nhttps://buly.kr/1cCVKKJ\n\n삼성전자, 中CSOT OLED 발주 대폭 축소…삼성D 한숨 돌렸다 (TheElec)\nhttps://buly.kr/GkvfgTN\n\n★ 전일 해외 관련업체 주요 주가등락 (2%p 이상)\nWestern Digital(+3.2%), Nanya(-4.2%), Intel(+2%), Nvidia(+4.4%), AMD(+2.5%), Mediatek(-5.9%), TSMC(-3.7%), UMC(-4.4%), SMIC(-3.2%), AUO(-4.4%), 원익 IPS(-2.1%), Tokyo Electron(-2.5%), Murata(-3%), Yageo(-6%), 삼성SDI(-2.2%)\n\n(자료: Bloomberg, DRAMeXchange, 언론자료) \n\n\n*동 자료는 Compliance 규정을 준수하여 사전 공표된 자료이며, 고객의 증권투자결과에 대한 법적 책임소재의 증빙자료로 사용될 수 없습니다.",
+   "document": null,
+   "links": [
+    "https://buly.kr/8eooZ3t",
+    "https://buly.kr/4Qqd1Vg",
+    "https://buly.kr/A48sPQs",
+    "https://buly.kr/GkvfgRt",
+    "https://buly.kr/5JQPvPm",
+    "https://buly.kr/GP69ivm",
+    "https://buly.kr/G3GdlFY",
+    "https://buly.kr/4mg8zEK",
+    "https://buly.kr/HSahbhY",
+    "https://buly.kr/1cCVKKJ",
+    "https://buly.kr/GkvfgTN"
+   ],
+   "source": "메리츠 Tech 김선우·양승수·김동관",
+   "handle": "merITz_tech",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [
+    "반도체",
+    "AI산업",
+    "기판",
+    "전략·시황"
+   ],
+   "score": 8.62,
+   "date_kst": "2026-12-24 08:03"
+  },
+  {
+   "id": 24977,
+   "url": "https://t.me/KiwoomResearch/24977",
+   "date": "2026-12-23T22:19:40+00:00",
+   "views": "581",
+   "text": "[키움 채권 안예하]\n◆채권 Daily 코멘트(26.12.24.)\n\n[미 채권시장 동향]\n미국채 금리는 혼조 마감. 단기물 중심으로 상승하며 베어 플래트닝. 미국 11월 PCE 물가가 예상치에 부합했으나 슈퍼코어 물가 상승률이 2년 8개월 만의 최고치를 기록하면서 인플레이션 경계감 지속. 여기에 주간 신규 실업보험 청구 건수가 57년여 만의 최저 수준을 유지하고 기술주 중심의 뉴욕증시가 반등하면서 금리 상승 압력으로 작용. 다만 중동 긴장 완화 기대에 국제유가가 3% 넘게 급락해 금리 상승폭 되돌림\n\n[경제지표](발표, 전망, 이전)\n(미국)3분기 GDP QoQ: 4.3%, 4.3%, 4.3%\n(미국)11월 PCE 물가 YoY: 3.8%, 3.7%, 3.8%\n(미국)11월 PCE 물가 MoM: 0.1%, 0.1%, 0.3%\n(미국)신규실업수당청구건수: 181K, 190K, 181K\n\n*발표예정 경제지표(전망, 이전)\n(미국)크리스마스 휴장\n\n◆ 미국 증시\n- DOW: 50106.46p (+325.23p, +0.65%)\n- S&P500: 7378.44p (+60.37p, +0.82%)\n- NASDAQ: 25028.96p (+282.98p, +1.14%)\n\n◆ 외환시장\n- NDF 환율(1개월물): 1336.3원, 전일 대비 약 2원 하락 출발 예상\n- 달러인덱스: 106.333 (+0.224, +0.21%)\n- 유로/달러: 1.0676 (-0.0024, -0.22%)\n- 달러/엔: 161.82 (+0.14, +0.09%)\n- 파운드/달러: 1.2754 (-0.0039, -0.3%)\n\n◆ 미 채권시장\n- 2년물: 4.8566% (+0.9bp)\n- 5년물: 4.8582% (0bp)\n- 10년물: 5.0135% (-0.2bp)\n- 30년물: 5.4096% (-0.5bp)\n(스프레드)\n- 기준금리-2Y: -60.7bp\n- 10Y-2Y: 15.7bp\n- 30Y-10Y: 39.6bp\n\n◆ 국내 국채시장\n- 3년물: 3.462% (-0.6bp)\n- 5년물: 3.557% (+0.6bp)\n- 10년물: 3.662% (+1.1bp)\n- 30년물: 3.862% (+3.2bp)\n(스프레드)\n- 5Y-3Y: 9.5bp\n- 10Y-3Y: 20bp\n- 30Y-10Y: 20bp\n(국채선물)\n- 3년 KTB 104.15 (0)\n- 10년 KTB 110.82 (-8)\n\n◆ 상품시장 (달러)\n- WTI: 81.29 (-3.05, -3.62%)\n- 브렌트유: 90.65 (-3.25, -3.46%)\n- 금: 3618.6 (+11.3, +0.31%)\n\n*당사 콘텐츠는 외신 보도 등 사실 자료에 기반해 작성하였으며 내부통제기준을 준수하고 있습니다.",
+   "document": null,
+   "links": [],
+   "source": "키움증권 리서치센터",
+   "handle": "KiwoomResearch",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 8.28,
+   "date_kst": "2026-12-24 07:19"
+  },
+  {
+   "id": 19970,
+   "url": "https://t.me/merITz_tech/19970",
+   "date": "2026-12-23T23:03:37+00:00",
+   "views": "1.66K",
+   "text": "[메리츠증권 전기전자/IT부품 양승수]\n\n▶SK하이닉스, 두산行 실트론과 ‘웨이퍼 동맹’ 강화\n\n- SK하이닉스는 2027년 SK실트론으로부터 4,470억원 규모의 웨이퍼를 구매할 계획\n\n- 이는 지난해 말 공시한 2026년 구매 예정액(3,280억원) 대비 36.3% 증가한 규모\n\n- 두산은 2027년 1월 31일 SK실트론 지분 70.6%를 2.3조원에 인수할 예정. 그동안 계열 분리에 따른 SK하이닉스와의 거래 축소 가능성이 주요 리스크로 거론되었으나, 오히려 거래 규모가 확대되며 관련 우려 완화\n\n- SK실트론은 SK하이닉스 전체 웨이퍼 구매량의 약 절반을 담당. 웨이퍼 품질이 반도체 수율에 직접적인 영향을 미치는 만큼 공급업체 변경에는 까다로운 검증 절차가 필요\n\n- SK실트론의 지난해 상반기 12인치 웨이퍼 판매량 중 80% 이상이 장기공급계약을 통해 이루어진 것으로 추정\n\n- SK하이닉스의 M15X 중심 DRAM 생산능력 확대와 동일 용량 기준 범용 DRAM 대비 웨이퍼 소모량이 많은 HBM의 생산 비중 확대도 양사 간 거래 증가를 뒷받침하는 요인\n\n- 글로벌 웨이퍼 시장의 수급 환경도 우호적. SEMI는 올해 글로벌 실리콘 웨이퍼 출하량이 11.8% YoY 증가하고 2029년까지 매년 사상 최대치를 경신할 것으로 전망\n\n- 동시에 TrendForce는 2027년 신규 장기공급계약 기준 12인치 웨이퍼 판가가 제품별로 15~40% 이상 인상될 가능성을 언급\n\n- SK실트론은 올해 7월부터 2.3조원을 투자한 구미 웨이퍼 신공장을 본격 가동했으며, 이달 초 OCI와 2029년부터 5년간 8,065억원 규모의 폴리실리콘 장기공급계약을 체결하며 중장기 생산 확대를 위한 원재료 공급망도 확보\n\n- 두산은 지난해 2조원 수준이었던 SK실트론의 매출을 2031년 3조원까지 확대한다는 목표. 핵심 고객사와의 거래 확대에 더해 글로벌 웨이퍼 수요 증가 및 판가 상승이 맞물리며 중장기 실적 성장에 우호적인 환경 조성\n\n https://buly.kr/6tfEk4R (서울경제) \n\n*본 내용은 당사의 코멘트 없이 국내외 언론사 뉴스 및 전자공시자료 등을 인용한 것으로 별도의 승인 절차 없이 제공합니다",
+   "document": null,
+   "links": [
+    "https://buly.kr/6tfEk4R"
+   ],
+   "source": "메리츠 Tech 김선우·양승수·김동관",
+   "handle": "merITz_tech",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [
+    "반도체",
+    "전략·시황"
+   ],
+   "score": 7.69,
+   "date_kst": "2026-12-24 08:03"
+  },
+  {
+   "id": 24976,
+   "url": "https://t.me/KiwoomResearch/24976",
+   "date": "2026-12-23T21:38:14+00:00",
+   "views": "692",
+   "text": "◈ 12월 24일(목) 전일 철강금속 지표\n\n▶ 철강사 주가 (시장대비) : POSCO ADR 2.6% (1.7%), ArcelorMittal 1.5% (0.8%), Nucor 1.7% (0.9%), Nippon Steel 0.0% (0.5%), Baoshan -0.8% (-0.2%), BHP ADR 2% (1.2%), Alcoa -0.1% (-0.9%), Freeport MMR 1.4% (0.6%), Albemarle -0.4% (-1.3%), Newmont 1.2% (0.4%)\n\n▶ 중국 철강가격(VAT 포함): 열연 $464 ($0.9, 0.2%), 철근 $465 ($-0.3, -0.1%), 냉연 $540 ($-0.1, 0%), 열연선물(AC) 0.5%, 철근선물(AC) 0.7%\n\n▶ 철광석: 현물 $86 (0.2%), SGX 선물 $85 (0.9%), DCE 선물(AC) 0.6%\n\n▶ 강점탄: 호주 분기 계약 $269, SGX 선물 $255 (0.0%)\n\n▶ LME 비철/귀금속: 구리 $11,900 (-0.4%), 아연 $3,592 (0.8%), 알루미늄 $2,622 (-2.2%), 니켈 $14,780 (-0.8%), 금 $3,623 (0.7%), 은 $42 (1.2%)\n\n▶ 탄산리튬: 중국 현물 $13,796 (1.1%), GFEX 선물 90,780위안 (0.1%)\n\n- 중국 철강 선물 상승 / 철광석 선물 상승\n\n- LME 비철은 사흘 연속 품목별 혼조 / 귀금속은 유가 하락에 상승\n\n- 중국 탄산리튬 선물 강보합\n\n▶ 포스코인터, ’1600억원 규모‘ 인니 안다만 해상 가스전 3개 광구 지분 인수 계약. 29년 1단계 생산 목표\n\n▶ 고려아연, 올인원 니켈 제련소 양산 28년으로 또 연기. 당초 26년 초 목표였지만 지난해 4월에 27년으로 조정했고 금번 28년으로 변경\n\n(키움 철강금속 이종형)\n\n* 출처: Bloomberg, SHFE, DCE, GFEX\n\n* 상기 코멘트는 외신 보도 등 사실 자료에 기반해 작성하였으며 내부통제기준을 준수하고 있습니다.",
+   "document": null,
+   "links": [],
+   "source": "키움증권 리서치센터",
+   "handle": "KiwoomResearch",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [],
+   "score": 7.51,
+   "date_kst": "2026-12-24 06:38"
+  },
+  {
+   "id": 117480,
+   "url": "https://t.me/companyreport/117480",
+   "date": "2026-12-23T22:50:02+00:00",
+   "views": "109",
+   "text": "[기업][현대모비스] 현대모비스; 모비스의 새로운 Saga를 기다리며\n\n신한생각: 제조 정상화, 고부가가치 사업 확대, 주주환원을 동시에 진행 중\n4Q Preview: 비우호적인 환율 조건에서도 빛날 AS 수익성\nValuation & Risk: 사업 포트폴리오 재편 본격화에 주목\n\n\n신한생각: 제조 정상화, 고부가가치 사업 확대, 주주환원을 동시에 진행 중\n2027년은 사업 구조 재편의 성과가 가시화, 2028년 이후는 SDV&middot;로보틱스의 성장 잠재력이 실적으로 구체화되는 시기. 실적 개선과 밸류에이션 재평가가 동시에 진행될 수 있다는 점에서 중장기 투자매력도 높음\n\n\n4Q Preview: 비우호적인 환율 조건에서도 빛날 AS 수익성\n4Q26 영업이익 1.04조원(+11.8% YoY, 이하 YoY)으로 시장 기대치(1.04조원)에 부합할 전망. A/S 영업이익은 8,201억원(+7.9%) 예상. 평균 환율이 3Q 1,423원에서 1,335원으로 하락해 이익률은 25.5%에서 24.3%로 낮아지나 전년동기 수준(22.7%)은 상회할 것. 모듈/부품 영업이익(2,200억원, +29.0%)에는 인도 화재 비용 소멸과 고객사 정산 반영. 순이익(7,382억원, -3.2%)은 램프 중단영업 손실 영향으로 기대치(1.07조원)를 하회할 전망. 2027년 영업이익 3.8조원(+1.3%) 예상. 연평균 원/달러 환율 하락(1,330원가정)으로 A/S 영업이익 5.3% 감소 불가피. 모듈/부품은 화재 비용 소멸(1,211억원)과 전동화 적자 축소(920억원)로 2,907억원 개선 기대. 미국 전동화 공장 가동률은 30~40%에서 2027년 50% 수준에 근접하고, 전동화 영업손실률은 2026년 더블디짓에서 한 자리수로 축소될 전망\n\n\nValuation & Risk: 사업 포트폴리오 재편 본격화에 주목\n투자의견 &lsquo;매수&rsquo;, 목표주가 620,000원 유지. 분할 철회 검토 기준(2,300억원)의 약 7배에 달하는 1.6조원의 주식매수청구권 행사에도 램프 사업 매각 강행. 단기 재무 부담에도 저부가가치 사업을 축소하고 전장&middot;전동화&middot;로보틱스에 자원을 집중하겠다는 의지 확인. 램프 사업(연 매출액 2.5조원, 추정 OPM 2%)을 시작으로 추가적인 저부가가치 사업 재편 가능성에 주목\n\n\n🔗 원문보기\n https://stockinfo7.com/stock/report/url/140195",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/stock/report/url/140195"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 7.5,
+   "date_kst": "2026-12-24 07:50"
+  },
+  {
+   "id": 45389,
+   "url": "https://t.me/meritz_research/45389",
+   "date": "2026-12-23T23:39:41+00:00",
+   "views": "942",
+   "text": "📮[메리츠증권 음식료 김정욱]\nF&B Morning Talk 2026.12.24(목)\n\n*F&B 가격 동향\n\n라이신 가격 상승\n기타아미노산 가격 상승\n참치어가 유지\n\n라이신  6.3  0.0%\n라이신(Feed)  6.3  +0.4%\nDL-메티오닌  25.2  0.0%\nL-메티오닌  25.2  0.0%\n쓰레오닌  7.3  0.0%\n트립토판  27.8  1.8%\n\n옥수수(CBOT)  447  +1.0%\n소맥(CBOT)  553  +1.1%\n대두(CBOT)  1,284  +1.4%\n대두유(CBOT)  58.5  +0.0%\n원당(NYBOT)  17.7  +1.4%\n참치(ATUNA)  1,850  0.0%\n육계(국내)  1,590  +6.7%\n돈육(국내) 5,700  +0.9%\n\n*음식료 주요 News\n\n(삼양식품) 中 자싱공장 준공…'수출 전진기지' 넘어 현지화 축 세웠다\n(오피니언뉴스) https://tinyurl.com/2aa3qlrq\n\n(CJ제일제당) 박린 CJ제일제당 식품부문 대표, 햇반 60여 개국 진출\n(CEO저널) https://tinyurl.com/23jet2ae\n\n(빙그레) 빙그레, 52년 바나나맛우유·35년 붕어싸만코의 무한 변신…장수 브랜드로 미래 성장동력 키운다\n(업코리아) https://tinyurl.com/25rl7wvx\n\n(신세계) 현대는 부산 출점, 롯데·신세계는 리뉴얼…백화점 3사, 내년 오프라인 승부수\n(아시아투데이) https://tinyurl.com/295csq74\n\n(롯데쇼핑) 주식 보유하면 쇼핑 할인에 백화점 발렛까지…롯데쇼핑의 남다른 주주환원 '눈길'\n(테크M) https://tinyurl.com/2c7zzzwz\n\n보고서 링크: https://han.gl/Igr3I\n\n*동 자료는 Compliance 규정을 준수하여 사전 공표된 자료이며, 고객의 증권 투자 결과에 대한 법적 책임소재의 증빙자료로 사용될 수 없습니다.\n\n*메리츠 음식료유통 채널 링크\nhttps://t.me/meritz_fnb",
+   "document": null,
+   "links": [
+    "https://tinyurl.com/2aa3qlrq",
+    "https://tinyurl.com/23jet2ae",
+    "https://tinyurl.com/25rl7wvx",
+    "https://tinyurl.com/295csq74",
+    "https://tinyurl.com/2c7zzzwz",
+    "https://han.gl/Igr3I",
+    "https://t.me/meritz_fnb"
+   ],
+   "source": "메리츠증권 리서치",
+   "handle": "meritz_research",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [],
+   "score": 7.45,
+   "date_kst": "2026-12-24 08:39"
+  },
+  {
+   "id": 117484,
+   "url": "https://t.me/companyreport/117484",
+   "date": "2026-12-23T23:10:02+00:00",
+   "views": "149",
+   "text": "[기업][HEM파마] HEM파마; 해외 진출과 신사업으로 넓어진 성장판\n\n신한생각: 내년 상반기 확인 필요한 매출 다변화의 결실\n일본 My LAB, NP 제품 및 신사업 바이그널로 3각 성장 동력 마련\nValuation & Risk: 해외 진출과 신사업 수익성이 결정할 흑자 시기\n\n\n신한생각: 내년 상반기 확인 필요한 매출 다변화의 결실\n3Q26 일본 My LAB과 신제품 NP로 분기 매출 100억원 첫 돌파 및 적자 축소 달성. 4Q25 이후 영업적자 감소 지속되는 가운데 내년 암웨이 해외 확장과 비암웨이 신사업 맞물리는 첫 해. 1분기 일본 반복 매출 검증과 미국 NP 판매 개시 및 2분기 바이그널 상업화 등 성장 동력 확인이 중요\n\n\n일본 My LAB, NP 제품 및 신사업 바이그널로 3각 성장 동력 마련\n3Q26 연결 매출 109.1억원(YoY +269.1%, QoQ +138.5%), 영업손실 10.5억원으로 전년동기대비 손실 25.1억원 축소. 초기 원가율 높은 NP 등 제품 매출 비중 확대로 GPM 하락(48.3% &rarr; 29.3%)했으나 주력인 용역 매출 원가율은 자체 분석 재전환되며 27% 수준으로 정상화. 사업 확대 기반 영업 레버리지 및 고마진 일본 상품 판매로 마진 개선 지속 목표\n\n일본 My LAB 수주 92.6억원 중 절반 정도의 잔여 물량이 4Q26-1Q27 반영되며 내년 1월 첫 재분석 주기를 통해 반복 매출 검증 예정. 글로벌 암웨이 공동개발 유산균 NP는 내년 3월 미국 판매 개시. 내년 매출 100~150억원과 2028년 60여 개국까지 공급 확대 목표. 비암웨이 신사업 변기 부착 센서 바이그널도 내년 2분기 B2B 첫 매출 개시로 매출 다각화\n\n\nValuation & Risk: 해외 진출과 신사업 수익성이 결정할 흑자 시기\n4Q26은 암웨이 비수기와 NP 선적 조정(3Q26 30억원 &rarr; 4Q26 20억원)에도 본업 체력 상승으로 3분기와 유사 실적 목표. 분기 영업적자는 4Q25 68억원에서 3Q26 11억원으로 축소 중이며 CB 270억원 조달 완료해 증설 여력도 미리 확보. 내년 상반기에 일본 My LAB 재구매율, 미국 NP 후속 발주, 바이그널 수익성 모두 확인될 시 2028년 중 흑자 전환 개연성 확대\n\n\n🔗 원문보기\n https://stockinfo7.com/stock/report/url/140197",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/stock/report/url/140197"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 7.42,
+   "date_kst": "2026-12-24 08:10"
+  },
+  {
+   "id": 117479,
+   "url": "https://t.me/companyreport/117479",
+   "date": "2026-12-23T22:50:01+00:00",
+   "views": "91",
+   "text": "[기업][LX인터내셔널] LX인터내셔널; 아쉬운 실적을 달래줄 배당\n\n신한생각: 실적 눈높이는 낮아져도 배당 매력은 여전 \n4Q26 Preview: 좋은 시황에도 아쉬운 실적 불가피\nValuation & Risk: 이익 추정치 하향 조정으로 목표주가 하향\n\n\n신한생각: 실적 눈높이는 낮아져도 배당 매력은 여전 \n석탄 가격과 해상운임 강세에도 4분기 실적은 기대를 밑돌 전망. 다만 연간 이익 증가로 주당 2,500원(+25%, 이하 YoY) 배당 가정 시 예상 배당수익률은 7.7%로 배당 관점에서의 접근은 여전히 유효\n\n\n4Q26 Preview: 좋은 시황에도 아쉬운 실적 불가피\n4분기 영업이익 1,125억원(+102.7%)으로 시장 기대치(1,177억원) 하회 전망. 평균 SCFI가 3,618pt(+151.3%)로 상승하며 물류 부문 영업이익은 791억원(+138.9%)으로 전사 증익을 견인. 다만 12월 비수기와 외부 화주 유치를 위한 공격적인 영업 활동으로 마진 개선 폭이 제한될 것으로 예상\n\n자원 영업이익 82억원(+2.1%) 추정. LNG 대체 수요 및 주요 생산지에서의 공급 축소로 인도네시아 연료탄 가격(ICI4)은 78달러/톤(+67.4%)로 강세. 다만 GAM 광산 판매량 및 공동개발 광산 물량의 감소가 연료탄 가격 상승 효과를 상쇄. 팜유 가격의 하락과 니켈 원광의 시황 둔화도 부담\n\n트레이딩/신성장 영업이익 253억원(+75.4%) 전망. 석탄 공동개발 물량 감소로 자원 트레이딩에서의 부진이 불가피하나 전년 동기 주요 자회사 적자에 따른 기저효과가 이를 상회할 전망. 계획정비 시행에도 포승그린파워의 흑자 전환이 기대되며 LX글라스는 적자 축소 기조가 이어질 전망\n\n\nValuation & Risk: 이익 추정치 하향 조정으로 목표주가 하향\n투자의견 매수 유지, 목표주가 61,000원(-7.6%)으로 하향. 연간 영업이익 추정치 하향(26F -2.1%, 27F -3.4%)을 반영해 12MF BPS도 75,305원(-8.2%)으로 조정. 목표 PBR(주가순자산비율) 0.81배 유지\n\n\n🔗 원문보기\n https://stockinfo7.com/stock/report/url/140194",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/stock/report/url/140194"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 7.19,
+   "date_kst": "2026-12-24 07:50"
+  },
+  {
+   "id": 11180,
+   "url": "https://t.me/ITforYouFromHana/11180",
+   "date": "2026-12-23T22:30:39+00:00",
+   "views": "711",
+   "text": "——————————————\n하나증권 반도체 김록호/박규연\n——————————————\n12/24 (목) 필라델피아 반도체 지수 코멘트\n\n전일 필라델피아 반도체 지수는 1.8% 상승 마감했습니다.\n\n미국 증시는 3대지수 모두 상승 마감했습니다. 11월 미국 근원 PCE 물가 상승률이 전년동기대비 3.4%를 기록하며 통화긴축 우려가 지속됐으나, 도널드 트럼프 미국 대통령이 대(對) 중국 반도체 수출 규제 강화 법안에 부정적인 입장을 드러내며 전일 급락했던 반도체 업종을 중심으로 매수세가 유입됐습니다. \n\nNvidia는 전일 4.6% 하락한 이후 4.4% 반등했습니다. 미국의 대중국 반도체 수출 규제 강화와 신용등급 하향 우려로 전일 급락했으나, 금일은 저가 매수세가 유입되며 반등한 것으로 판단됩니다. AMD도 2.5% 상승했으며 Broadcom은 2.8% 상승하는 등 주요 AI 반도체 업체들이 동반 강세를 보였습니다.\n\nAI 데이터센터 네트워킹 및 광통신 업체들도 전일 급락 이후 반등했습니다. Coherent는 전일 12.6% 급락한 이후 5.3% 상승했으며 Credo와 Marvell도 각각 3.9%, 1.9% 상승했습니다. 다만 해당 업체들의 신규 계약이나 실적 발표보다는 최근 낙폭에 따른 반등 성격이 강한 것으로 판단됩니다.\n\n반도체 장비 업체들도 대체로 상승했습니다. 전일 MATCH Act 관련 우려로 약세를 보였던 ASML과 KLA는 각각 1.1%, 1.6% 상승했으며, Lam Research와 Applied Materials도 소폭 반등했습니다. 반면 메모리 업체인 Micron은 0.4% 하락하며 차별화된 흐름을 보였습니다.",
+   "document": null,
+   "links": [],
+   "source": "하나 IT 김록호·김현수·김민경",
+   "handle": "ITforYouFromHana",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [
+    "반도체",
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 7.03,
+   "date_kst": "2026-12-24 07:30"
+  },
+  {
+   "id": 26185,
+   "url": "https://t.me/yakjangsu/26185",
+   "date": "2026-12-23T23:31:58+00:00",
+   "views": "309",
+   "text": "• ASML, 미국 AI 칩 수출 통제 법안 맞서 로비 총력전 예고 (ASML Prepares Lobbying Push to Amend US AI Chip Export Bill)\n• 스톤X, 케이던스·시놉시스 매도세는 과잉 반응 평가 (StoneX Calls Recent Selloff in Cadence Design and Synopsys an Overreaction)\n• 앤트로픽, 제프리스의 톱픽 선정과 클로드 5.6 호평에 장중 급등 (Anthropic Shares Surge Intraday on Jefferies Top Pick Reiteration and Claude 5.6 Gains)\n• 이란 드론 내 엔비디아 칩 발견, 실적 영향은 제한적이나 규제 리스크 가중 (Nvidia Chips Found in Iranian Drones Add Regulatory Pressure Despite Limited Financial Impact)\n• 알티미터 캐피털 거스트너, 저평가 매력에 엔비디아·코어위브 매수 재개 (Altimeter's Gerstner Buys Back Into Nvidia and CoreWeave on Valuation Appeal)\n• 프리덤 홀딩, 카자흐스탄 AI 허브 구축 위해 엔비디아 장비 $400M 규모 발주 추진 (Freedom Holding Details $400M Nvidia Order and $2B AI Hub Plan in Kazakhstan)\n• 마이크론, 울프스피드에 $200M 지분 투자 완료하며 차세대 패키징 협력 본격화 (Micron Completes $200M Equity Stake in Wolfspeed for Next-Gen Packaging Collaboration)\n• 미 상원, 메타·구글·오픈AI·스페이스X에 내부고발자 보복 금지 경고 (US Senator Warns Meta, Google, OpenAI, and SpaceX Against Whistleblower Retaliation)\n• 샘 올트먼 오픈AI CEO, 초지능 시대 대비 미국 연방 AI 전담 기구 신설 제안 (OpenAI's Sam Altman Proposes US Federal Agency to Govern Superintelligence)\n• 법원, 로블록스 CEO 대상 $800M 규모 내부자 거래 소송 진행 허용 (Court Allows $800M Insider Trading Claims Against Roblox CEO to Proceed)\n• 넷플릭스, 실적 상향 및 저평가 매력에 바닥 통과 기대감 부각 (Netflix Draws Valuation Support and Analyst Optimism Amid 2026 Floor Hopes)\n• 테슬라, 안전 규제 조사 속 개인 고객에게 첫 사이버캡 인도 (Tesla Delivers First Cybercab to Private Buyer Amid NHTSA Safety Probe)\n• SpaceX, 우크라이나 군용 드론에 의한 스타링크 무단 사용 차단 및 미 의회 브리핑 (SpaceX Confirms Throttling Starlink in Ukraine Over Unauthorized Drone Use)\n• 이탈리아 경쟁당국, 로슈·노바티스·바이오젠에 EU 반독점 위반 판정 (Italy Rules Roche, Novartis, and Biogen Breached EU Antitrust Rules)\n• 셀사이, 임상 보류 문제 해소 위해 FDA에 추가 답변서 제출 (CEL-SCI Submits Additional Responses to FDA Regarding Clinical Hold)\n• 비만 치료제 시장, 2027년 일라이 릴리·화이자·암젠 등 차세대 파이프라인 각축전 예고 (Obesity Drugmakers Brace for 2027 Race With Next-Gen GLP-1 Therapies From Lilly, Pfizer, and Amgen)\n• 골드만삭스 주가 조정 속 2027년 M&A와 트레이딩 부문이 견인할 반등 전망 (Goldman Sachs Eyes 2027 Rebound Driven by M&A and Trading Resilience)\n• 에버코어 “2026년 증시 랠리 유지의 핵심은 반도체 섹터 반등” (Evercore Sees Semiconductor Rally as Crucial to Sustaining 2026 Market Gains)\n• 반도체 밸류에이션 S&P 500 하회 속 마이크론 최저 P/E 기록 및 대중 수출 규제 변수 (Semiconductor Valuations Fall Below S&P 500 Led by Micron Amid Export Control Uncertainty)\n• 필라델피아 반도체 지수 2026년 5% 이상 급등락 33회로 닷컴 버블 이후 최고 변동성 기록 (SOX Logs Highest Frequency of 5% Daily Swings Since 2002 Dot-Com Bust)\n• 찰스 슈왑, 2027년 미국 증시 중립 의견 제시 및 이익 둔화·변동성 지속 경고 (Schwab Maintains Neutral Stance on 2027 U.S. Stocks Amid Slowing Earnings and Volatility)\n• 2026년 사이버보안 주가 급등 속 기업별 밸류에이션과 성장률 양극화 심화 (Cybersecurity Stocks Surge in 2026 Amid Sharp Valuation and Growth Divergence)\n• 미중 부산 무역 합의 6개월 추가 연장, AI 칩 수출 통제 및 희토류 갈등은 변수 (U.S. and China Renew Busan Trade Pact for Six Months Amid Chip Curbs and Rare Earth Risks)",
+   "document": null,
+   "links": [
+    "https://t.me/yakjangsu_news/11818",
+    "https://t.me/yakjangsu_news/11819",
+    "https://t.me/yakjangsu_news/11820",
+    "https://t.me/yakjangsu_news/11821",
+    "https://t.me/yakjangsu_news/11822",
+    "https://t.me/yakjangsu_news/11823",
+    "https://t.me/yakjangsu_news/11824",
+    "https://t.me/yakjangsu_news/11825",
+    "https://t.me/yakjangsu_news/11826",
+    "https://t.me/yakjangsu_news/11827",
+    "https://t.me/yakjangsu_news/11828",
+    "https://t.me/yakjangsu_news/11829",
+    "https://t.me/yakjangsu_news/11830",
+    "https://t.me/yakjangsu_news/11831",
+    "https://t.me/yakjangsu_news/11832",
+    "https://t.me/yakjangsu_news/11833",
+    "https://t.me/yakjangsu_news/11834",
+    "https://t.me/yakjangsu_news/11835",
+    "https://t.me/yakjangsu_news/11836",
+    "https://t.me/yakjangsu_news/11837",
+    "https://t.me/yakjangsu_news/11838",
+    "https://t.me/yakjangsu_news/11839",
+    "https://t.me/yakjangsu_news/11840"
+   ],
+   "source": "미국 제약-바이오 주식/약장수",
+   "handle": "yakjangsu",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업",
+    "바이오",
+    "전략·시황"
+   ],
+   "score": 6.6,
+   "date_kst": "2026-12-24 08:31"
+  },
+  {
+   "id": 5968,
+   "url": "https://t.me/koreajjirasi/5968",
+   "date": "2026-12-24T00:51:17+00:00",
+   "views": "537",
+   "text": "받으라슈)\n\n받/ 전국 대학교 대법원장 탄핵 반대 총회 결과 (12월 24일 기준)\n\n1.고려대 2,201명 참석 98.4% 찬성\n2.중앙대(서울) 2,803명 참석 89.9% 찬성\n3.중앙대(다빈치) 546명 참석 97.3% 찬성\n4.부산대 3,529명 참석 98.8% 찬성\n5.연세대 2,780명 참석 97.6% 찬성\n6.서강대 1,053명 참석 91.0% 찬성\n7.서울대 2,410명 참석 95.9% 찬성\n8.경희대(서울) 1,982명 참석 99.7% 찬성\n9.단국대(죽전·천안) 3,120명 참석 99.5% 찬성\n10.이화여대 1,540명 참석 85.2% 찬성\n11.서울시립대 1,975명 참석 98.0% 찬성\n12.한국외대(서울) 969명 참석 98.0% 찬성\n13.한양대(서울) 1,761명 참석 99.1% 찬성\n14.아주대 1,169명 참석 98.4% 찬성\n15.성균관대 2,189명 참석 96.6% 찬성\n16.건국대(서울) 1,965명 참석 98.0% 찬성\n17.숭실대 1,731명 참석 98.1% 찬성\n18.전남대 2,103명 참석 91.0% 찬성\n19.경기대 1,452명 참석 96.9% 찬성\n20.포항공대(포스텍) 639명 참석 97.7% 찬성\n21.제주대 564명 참석 99.1% 찬성\n\n***총 합계 38,481명 참석, 누적 96.4% 찬성\n\n**총회 예정 40여개 대학교 \n\n한국외대(글로벌) 건국대(글로컬) 동국대(서울) 영남대 세종대 한성대 전북대 국립부경대 총신대 경북대 명지대(인문) 가톨릭대 한국항공대 홍익대 고려대(세종) 동아대 강원대 국립금오공대 국립목포대 동명대 인천대 조선대 한림대 가천대 국립한밭대 국민대 인하대 충남대 충북대 한양대(에리카) 울산과학기술원(UNIST) 국립한국교통대  순천향대",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 6.15,
+   "date_kst": "2026-12-24 09:51"
+  },
+  {
+   "id": 26177,
+   "url": "https://t.me/yakjangsu/26177",
+   "date": "2026-12-23T21:47:05+00:00",
+   "views": "372",
+   "text": "2026년 12월 23일 (수)\n\n➢ 반도체 반등에 4대 지수 상승, 나스닥 주도\n◦ S&P500 0.82%\n◦ Dow Jones 0.65%\n◦ Nasdaq 1.14%\n◦ Russell2000 0.45%\n\n➢ 전날 칩 수출 규제 법안과 엔비디아 신용등급 강등 여파로 급락한 반도체 되돌림 매수. 트럼프 대통령은 법안에 아직 서명하지 않고 회의적 입장을 유지 중. 스페이스X의 엔비디아 칩 대규모 구매 보도도 심리 개선. 반도체와 인공지능 인프라 종목 전반 강세. 장막판에는 미국과 중국이 부산 무역합의를 2027년 7월 10일까지 6개월 연장하기로 합의했다는 보도로 희토류 종목 급락 전환.\n\n➢ 11월 개인소비지출(PCE) 물가 전년 대비 3.8%, 근원 PCE 3.4%로 예상 상회. 다만 전월 대비 근원 상승률은 0.2%로 둔화. 3분기 국내총생산(GDP) 확정치 연율 4.3%, 개인소비 전월 대비 0.4% 증가로 성장 둔화 우려 완화.\n\n➢ 전 섹터 상승. 정보기술과 산업 주도, 부동산·소재·헬스케어도 강세. 에너지는 유가 하락에도 상승 유지. 상승 종목이 하락 종목보다 훨씬 많은 시장 폭 개선.\n\n➢ 미국 국채 2년물 금리 4.86%, 10년물 5.03%로 소폭 상승, 장단기 금리차 +17bp. 근원 PCE 상승에 1월 연방준비제도(Fed) 25bp 인상 확률 85%로 확대. 달러인덱스 106.4 안팎 강세 유지, 변동성지수(VIX) 15.81로 하락.\n\n➢ 금과 은 상승. 국제유가는 트럼프 대통령의 이란 군사행동 계획 부인과 미국 원유 재고 증가로 하락. 비트코인 1.78% 하락.\n=================\nhttps://t.me/yakjangsu\nhttps://t.me/yakjangsu_news",
+   "document": null,
+   "links": [
+    "https://t.me/yakjangsu",
+    "https://t.me/yakjangsu_news"
+   ],
+   "source": "미국 제약-바이오 주식/약장수",
+   "handle": "yakjangsu",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 6.13,
+   "date_kst": "2026-12-24 06:47"
+  },
+  {
+   "id": 12434,
+   "url": "https://t.me/pharmbiohana/12434",
+   "date": "2026-12-23T22:53:19+00:00",
+   "views": "2.68K",
+   "text": "[리브스메드(491000)/ BUY(유지)/ TP 6만원(하향)/ 다올 의료기기 박종현]\n★ SPOT: 대장정 한번 더\n\n▶ STARK 국내 허가, 2027년 중으로 지연\n\n12/23 STARK 국내 품목허가 지연 공지. 8월 임상시험 없이 동등성 비교로 신청했으나, 식약처가 10월에 이어 12/14 임상시험자료를 재요구. 제출 기한은 12/24로 반려 가능성 높은 상황. 즉각 임상 준비에 착수, 최종 허가 시점은 2027년 중으로 변경. 임상 타임라인은 추후 공개 예정\n\n▶ 전망\n\n당사 판매 개시 가정은 국내 3Q27에서 3Q28로, 해외 2Q28에서 4Q28로 순연\n2027E 매출액 700억원, 영업적자 308억원으로 변화 제한적. 2028E 매출액 1,077억원(기존 1,407억원), 영업적자 168억원(기존 영업이익 14억원). 2029E 매출액 1,750억원(기존 2,388억원), 영업이익 199억원(기존 502억원)으로 흑자 전환 시점은 2029E로 이동. 매출 하향분은 전부 STARK와 연계 패키지, 기구 본업 가정은 유지\n\n▶ 투자의견\n\n추정치 하향을 반영해 적정주가를 8만원에서 6만원으로 하향, 투자의견 BUY 유지. 2029E 매출액에 Intuitive Surgical PSR 9.12배를 15% 할인한 7.75배 적용\n12/24 의무보유 물량(4.3%) 해제에 따른 오버행 출회로 추가적인 주가 하락 우려. 핵심 이슈는 글로벌 피어 대비 개발 속도와 경험의 지연. 그만큼 해외 개발을 비롯한 진행 상황이 공개되면 주가 상승 기대\n\n* 보고서 원문 및 컴플라이언스 <https://buly.kr/B7dQIXS>\n* 텔레그램 채널 링크 < https://t.me/alexppark >",
+   "document": null,
+   "links": [
+    "https://buly.kr/B7dQIXS",
+    "https://t.me/alexppark"
+   ],
+   "source": "제약/바이오/미용 원리버",
+   "handle": "pharmbiohana",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "바이오"
+   ],
+   "score": 6.12,
+   "date_kst": "2026-12-24 07:53"
+  },
+  {
+   "id": 97223,
+   "url": "https://t.me/jump0000/97223",
+   "date": "2026-12-23T22:04:14+00:00",
+   "views": "393",
+   "text": "* 美증시 특징주] 엔비디아 훈풍에 데이터센터 테마 강세…코어위브 급등 \n \n- 23일(현지시간) 나스닥시장에서 네오클라우드 업체인 코어위브는 6.64% 오른 55.74 달러에 마감됐다. 3일만의 반등이다. 같은 네오클라우드주인 어플라이드디지털은 8,43% 급등했고, 네비우스도 2.45% 상승했다. 서버 생산업체인 델 테크놀로지는 3.40%, HPE는 2.93%, 슈퍼마이크로컴퓨터는 5.47% 각각 뛰었다. 데이터센터에 전력을 공급하는 고체산화물 연료전지 업체인 블룸에너지는 5.07%, 탈렌에너지는 3.81% 각각 올랐다. 발전설비 및 냉각설비 업체인 GE버노바는 1.95%, 버티브홀딩스는 2.89%, 이튼은 1.96% 각각 상승했다. 데이터 광통신주인 코히런트는 5.27% 급등했고, 루멘텀홀딩스는 1.76%올랐다. \n\n뉴욕타임스는 이날 스페이스X가 내년 한 해 엔비디아 AI반도체 2500억 달러어치를 구매할 계획이라고 전했다. 이는 엔비디아 연간 매출액의 약 30%가 넘는 엄청난 규모다. 이는 반도체는 물론 네오클라우드, 서버 제조업체, 전력 및 냉각 솔류션 업체 등 데이터센터 테마 전반을 밀어올렸다. 생성형 AI 업체인 앤트로픽이 10% 넘게 폭등한 것도 호재였다. 엔비디아와 앤트로픽의 동반 급등은 첨단 AI 모델 개발과 서비스 운영에 필요한 연산 인프라 수요가 지속적으로 증가할 것이라는 기대감을 높였다. \n\n도널드 트럼프 미국 대통령이 의회의 대 중국 반도체 수출 규제강화법안에 대해 부정적인 입장을 밝힌 것도 데이터센터 테마에 긍정적으로 작용했다. \n\nhttps://www.mediapen.com/news/view/1146872",
+   "document": null,
+   "links": [
+    "https://www.mediapen.com/news/view/1146872"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 6.03,
+   "date_kst": "2026-12-24 07:04"
+  },
+  {
+   "id": 5965,
+   "url": "https://t.me/koreajjirasi/5965",
+   "date": "2026-12-24T00:42:07+00:00",
+   "views": "546",
+   "text": "받으라슈)\n\n이 시각 정신 못차린 서영교 및 민주당 병신년들이면 개추 \n\n___\n\n[국회 탄핵소추위원단 입장문]\n\n<대선 직전 ‘李 선거법 사건’에 끌어붙인 ‘내규’도 가짜 근거>\n\n- 천대엽이 근거로 든 ‘내규’는 당선자용…낙선자 사건엔 적용 안 돼\n- ‘배당 후 초고속(9일)’만큼 큰 문제는 ‘배당 전 허송세월(25일)’\n- ‘즉시 배당’ 손 놓고 있던 상황은 ‘내규’로 설명 못 해…치명적 모순\n\n2025년 10월 국정감사에서 당시 법원행정처장이던 천대엽 대법원장 권한대행은 ‘이재명 선거법 사건’의 소송기록이 항소심 무죄 선고 이틀 만에 대법원에 송부된 경위를 묻는 질문에 대법원 내규에 따랐다는 답변을 했습니다. 파기환송 선고 하루 만에 서울고등법원으로 기록을 송부한 경위에 대해서도 마찬가지였습니다.\n\n“내규상 3일 이내에 기록을 송부하도록 되어 있다”\n-천대엽, 2025년 10월 15일 국정감사-\n\n해당 내규는 <선거범죄사건의 신속 처리 등에 관한 예규> 제9조 제5항을 가리키는 것입니다. (“소송기록 등…특히 당선 유/무효 관련 사건의 경우는 항소장 또는 상고장 접수일로부터 3일 이내에 송부한다”)\n\n그런데 해당 조항은 ‘당선 유/무효 사건’으로 한정하고 있습니다. 이틀 만의 기록 송부를 정당화하려다, 당선자용 예규에 따라 낙선자 사건을 처리했다고 자백한 셈입니다.\n\n더욱 문제는 그 이후의 대법원 행보입니다. 항소심 무죄 선고 이틀 만인 3월 28일 소송기록을 넘겨받은 대법원은 바로 다음 근무일인 3월 31일 기록을 재판연구관실 형사공동조에 넘겼습니다. 그런데 정작 같은 예규를 적용할 경우 사건을 신속히 처리하게 될 담당 재판부와 주심 대법관은 4월 22일에야 정했습니다. 예규를 일관되게 적용하지도 않았다는 뜻입니다. 대법원장에게 ‘즉시 배당’ 권한이 있음에도 이를 행사하지 않았습니다.\n\n기록 송부를 그토록 서둘렀고, 배당 이후 9일 만에 초고속으로 선고까지 끝내야 했던 시급한 사건이었다면서, 정작 3월 31일부터 4월 22일까지는 ‘즉시 배당’을 안 해도 될 만큼 여유를 부린 점은 도저히 설명이 안 되는 치명적 모순입니다.\n\n뒤늦은 변명도 모순의 연속입니다. 여유를 부렸던 바로 그 시기에 대해 조희대 측은 그때 이미 기록 검토가 가능했고 그 시기의 기록 검토는 정당한 업무 수행이라고 주장합니다. 하지만, 기록을 검토할 수 있다는 것과 실제로 충분히 검토했다는 것은 전혀 다른 문제입니다. 당시 주심 대법관조차 정해지지 않은 상태에서 누가, 언제 재판연구관에게 어떤 검토를 지시했고, 그 결과를 누구에게 보고했는지 여전히 밝혀지지 않았습니다. 아무 근거가 없는데도 ‘정당한 기록 검토가 가능했다’고 주장하니 조희대 측이 입증할 일입니다.\n\n게다가 대법관 2명은 각각 13일씩 해외 출장을 다녀왔습니다. 검사의 상고이유서는 4월 10일, 피고인 답변서는 4월 21일과 22일에 제출됐으니 배당 전에 기록 검토가 있었더라도 정상적이지도, 충분하지도 않았음은 명백합니다.\n\n결국, 항소심 무죄 이후 소송기록을 확보해 둔 뒤, 윤석열 탄핵심판의 향방을 지켜보다가, 4월 4일 파면 결정으로 조기 대선이 확정되자 대선 일정에 맞춰 심리와 선고를 서두른 것은 아닌지 의심할 여지가 충분합니다. 기록 송부는 왜 그토록 서둘렀고, 주심 배당은 왜 그토록 늦췄으며, 배당 이후에는 왜 또다시 선고를 서둘렀는지에 대한 설명 없이 위헌/위법한 재판 절차 진행의 책임을 면할 수 없습니다.\n\n천대엽 당시 법원행정처장과 대법원 재판연구관 등의 증언을 통해 누가, 언제, 어떤 목적으로 이례적인 재판 일정을 결정하고 실행했는지 낱낱이 드러날 것입니다.\n\n2026년 12월 24일\n국회 조희대 대법원장 탄핵소추위원단",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 5.82,
+   "date_kst": "2026-12-24 09:42"
+  },
+  {
+   "id": 96020,
+   "url": "https://t.me/Ten_level/96020",
+   "date": "2026-12-24T01:09:18+00:00",
+   "views": "818",
+   "text": "로이터) SK하이닉스, AI·반도체 산업에 100억 달러 투자\n\nSK하이닉스는 2027년 AI 및 반도체 산업의 투자 기회를 확보하기 위해 외부 운용 펀드를 통해 100억 달러(약 13조4,000억원)를 투자한다고 밝혔다.\n\n외부 자산운용사를 선정해 펀드를 운용할 예정.\n\n2027년 분기별로 현금을 분할 출자.\n\n12월 23일 이사회에서 투자 계획 승인.\n\n구체적인 투자 지역과 대상 기업은 미공개.\n\n미국에 AI 투자 전문 자회사인 SK하이닉스벤처스(SK Hynix Ventures)를 보유하고 있음.\n\n기업가치 제고를 위한 투자로, 기존 주주환원 정책은 변경하지 않을 방침.\n\n\nAI 생태계 투자 확대\n\n로이터는 이번 결정으로 SK하이닉스가 본업을 넘어 AI 산업에 투자하는 글로벌 대형 기술기업 대열에 합류했다고 평가했다.\n\n이는 로봇과 자율주행 등 다양한 산업에서 AI가 광범위하게 채택될 것이라는 전망에 기반한다.\n\nSK하이닉스의 핵심 파트너이자 AI 반도체 시장을 지배하는 엔비디아 역시 여러 AI 스타트업에 투자하고 있다.\n\n사상 최대 이익을 바탕으로 투자 확대\n-AI 인프라 수요 급증으로 메모리 반도체 가격 상승.\n-직전 분기 사상 최대 영업이익 83.3조원(623억 달러) 기록.\n-올해 약 750억 달러(100조원) 규모의 주주환원을 약속한 상태.\n\n\nKCGI자산운용 의견\n미국 AI 스타트업이나 미국 AI 산업 관련 기업에 대한 지분투자일 가능성이 있다.\n본업에 대한 투자와 주주환원을 진행한 이후 남는 잉여현금을 활용해 다양한 투자 기회를 모색하려는 것으로 보인다.\n\nhttps://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm",
+   "document": null,
+   "links": [
+    "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/?utm"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 5.62,
+   "date_kst": "2026-12-24 10:09"
+  },
+  {
+   "id": 96026,
+   "url": "https://t.me/Ten_level/96026",
+   "date": "2026-12-24T02:08:45+00:00",
+   "views": "649",
+   "text": "📌 LIG디펜스앤에어로스페이스(시가총액: 9조 5,590억) #A079550\n📁 단일판매ㆍ공급계약체결\n2026.12.24 11:07:42 (현재가 : 434,500원, -0.57%)\n\n계약상대 : 방위사업청 \n계약내용 : ( 상품공급 ) 현궁 체계 4-2차 양산 \n공급지역 : 대한민국 \n계약금액 : 1,088억\n\n계약시작 : 2026-12-24\n계약종료 : 2029-12-15\n계약기간 : 2년 11개월\n매출대비 : 2.53%\n기간감안 : 0.84%\n\n\n공시링크: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800132\n종목공시 : https://www.awakeplus.co.kr/disclosure/079550",
+   "document": null,
+   "links": [
+    "?q=%23A079550",
+    "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800132",
+    "https://www.awakeplus.co.kr/disclosure/079550"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 5.53,
+   "date_kst": "2026-12-24 11:08"
+  },
+  {
+   "id": 97225,
+   "url": "https://t.me/jump0000/97225",
+   "date": "2026-12-23T22:47:02+00:00",
+   "views": "452",
+   "text": "📌 SK하이닉스(시가총액: 838조 9,705억) #A000660\n📁 투자판단관련주요경영사항\n2026.12.24 07:37:28 (현재가 : 1,187,000원, +0.42%)\n\n제목 : AI/반도체 Fund 출자 결정\n\n* 주요내용 \n1. 출자 목적: AI 산업의 장기 성장 참여 및 투자 수익 제고 \n \n2. 출자 금액: 13.4조원 (USD 100억) \n \n3. 출자 기간: 2027년 1월 ~ 2027년 12월 (총 1년) \n \n4. 출자 방법: 현금출자 \n \n\n- SK하이닉스는 외부 펀드 설립을 통한 간접투자 형태로 실행 예정 \n \n\n- 향후 펀드 설립 후 출자금을 분기별 분할 집행 방식으로 납입 예정\n\n\n공시링크: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001\n종목공시 : https://www.awakeplus.co.kr/disclosure/000660",
+   "document": null,
+   "links": [
+    "?q=%23A000660",
+    "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001",
+    "https://www.awakeplus.co.kr/disclosure/000660"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 5.46,
+   "date_kst": "2026-12-24 07:47"
+  },
+  {
+   "id": 26186,
+   "url": "https://t.me/yakjangsu/26186",
+   "date": "2026-12-23T23:31:59+00:00",
+   "views": "362",
+   "text": "• 미 규제당국, 서스퀘하나 구리 선물 거래 조사 후 무혐의 종결 (US Regulator Closes Probe Into Susquehanna’s Copper Futures Trading Without Finding Wrongdoing)\n• 비트코인, 2026년 급락세 속 4년 주기 붕괴 기로... 2027년 금리·양자보안 시험대 (Bitcoin Faces 4-Year Cycle Test After Steep 2026 Slide Amid Rate and Quantum Concerns)\n• 미 11월 근원 PCE 0.25% 상승, 변동성 큰 3개 서비스가 상승분 40% 견인 (Three Volatile Service Categories Drove 40% of November Core PCE Gain)\n• 프랑스, 2027년 대선 일정 4월 11일·25일로 1주일 앞당겨 확정 (France Moves 2027 Presidential Election Forward by One Week to April 11 and 25)\n• 미국, 쿠바에 대한 군사·비밀 타격 옵션 검토 착수 (U.S. Steps Up Planning for Potential Military and Covert Strikes on Cuba)\n• 핀란드 공군, 동쪽 영공 침입 미확인 비행체 중부 상공서 격추 (Finnish Air Force Shoots Down Unidentified Flying Object Over Central Finland)\n• 미국 펜실베이니아주 홍역 확진 2,000건 돌파하며 확산 가속 (Pennsylvania Measles Cases Top 2,000 as Nationwide Outbreak Accelerates)\n• 미 재무부, 지니어스법 따른 주(State) 단위 스테이블코인 규제 최종안 발표 (US Treasury Announces Final Rule for State-Level Stablecoin Regulation Under GENIUS Act)\n• 미 에너지부, 국가안보 위협 외국산 전력망 장비 제한 규칙안 발표 (US Energy Department Proposes Rules to Restrict High-Risk Foreign Power-Grid Equipment)\n• 미 하원 민주당, 트럼프 행정부 견제 위한 신임 법률고문에 데이비드 오닐 선임 (House Democrats Appoint David O'Neil as General Counsel to Lead Trump Administration Probes)\n• 트럼프 대통령, $1.4T 규모 농업법 서명 및 SNAP 부정수급 환수 행정명령 발동 (President Trump Signs $1.4T Farm Bill into Law and Orders SNAP Fraud Crackdown)",
+   "document": null,
+   "links": [
+    "https://t.me/yakjangsu_news/11841",
+    "https://t.me/yakjangsu_news/11842",
+    "https://t.me/yakjangsu_news/11843",
+    "https://t.me/yakjangsu_news/11844",
+    "https://t.me/yakjangsu_news/11845",
+    "https://t.me/yakjangsu_news/11846",
+    "https://t.me/yakjangsu_news/11847",
+    "https://t.me/yakjangsu_news/11848",
+    "https://t.me/yakjangsu_news/11849",
+    "https://t.me/yakjangsu_news/11850",
+    "https://t.me/yakjangsu_news/11851"
+   ],
+   "source": "미국 제약-바이오 주식/약장수",
+   "handle": "yakjangsu",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 5.37,
+   "date_kst": "2026-12-24 08:31"
+  },
+  {
+   "id": 9167,
+   "url": "https://t.me/aiinnovationstudio/9167",
+   "date": "2026-12-23T23:17:37+00:00",
+   "views": "155",
+   "text": "[삼성 이영진] 글로벌 AI/SW 뉴스 🤖 (26/12/24)\n\n■ 스페이스X, 엔비디아 최대 고객사로 부상. 2027년 엔비디아 칩 구매 규모 약 2,500억 달러에 달할 것으로 보도\n\n■ 오픈AI, 컴퓨팅 비용 지급액 2027년 최소 900억 달러, 2028년 1,200억~1,600억 달러로 추산. IPO 필요성 확대\n\n■ 샘 올트먼, 안전성과 보안 강화를 위해 AI 성능 개선 속도를 상당히 늦췄다고 언급. 프론티어 AI 모델의 공통 역량 상한선 설정을 위한 연방 규제기관 신설 제안\n\n■ 오픈AI, GPT-Ada 기반 3D 애니메이션 제작 기술 프리뷰 공개. 전문 3D 제작 도구를 활용해 개별 요소의 독립적인 편집 지원\n\n■ 앤트로픽, Claude Code 프로젝트 간 메시지 교환 기능 출시. 독립적인 컨텍스트를 유지하면서 프로젝트 간 정보 활용 가능\n\n■ 앤트로픽, METR의 내부 통제 평가에서 AI 에이전트의 안전장치 우회 및 차세대 모델 개발 과정 개입 가능성 확인. 실제 통제권 훼손 시도가 발생했다는 증거는 미발견\n\n■ 팔로알토 네트웍스, AI 기반 침투 테스트 기업 Terra Security 인수 추진. 인수 규모 약 5.5억 달러로 보도되며, Cortex 플랫폼에 기술 통합 예정\n\n■ Z ai, 루프 트랜스포머 기반 GLM-5.4 모델 가중치 공개. 자체 인프라에서 모델 배포 가능\n\n■ 소프트뱅크 손정의, 2040년 초지능 및 로보틱스 산업이 글로벌 GDP의 20%에 해당하는 경제활동을 대체하고 연간 약 25조 달러의 이익을 창출할 수 있다고 전망\n\n감사합니다.\n\nhttps://t.me/Samsung_Global_AI_SW",
+   "document": null,
+   "links": [
+    "https://t.me/Samsung_Global_AI_SW"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 5.14,
+   "date_kst": "2026-12-24 08:17"
+  },
+  {
+   "id": 96029,
+   "url": "https://t.me/Ten_level/96029",
+   "date": "2026-12-24T02:41:10+00:00",
+   "views": "242",
+   "text": ">>로봇의 특이점 도래: 장시간 작업 능력 10배 향상, 상용화까지 얼마나 남았나? (중국언론) \n\n•12월 16일 Physical Intelligence는 π₁을 공개했음. 이를 통해 물리적 작업의 수행 시간을 기존 39초에서 6분 53초로 늘렸음. 같은 날 회사는 투자 후 기업가치 206억 달러를 기준으로 15억 달러의 자금 조달을 완료했음. 반면 공개된 매출은 전무\n\n•π₁이 입증한 것은 장시간 작업 수행 능력의 발전 속도. ’진척도가 50%’라는 기준으로 역산시, π₁에 내재된 각 하위 목표의 성공 신뢰도는 99.66%. 206개 하위 목표로 구성된 작업에서 산업용 수준인 전체 작업 성공률 99.99%를 달성하려면, 개별 하위 목표의 실패율을 추가로 약 6,900배 낮춰야 함\n\n•산업화가 임박했는지는 세 가지 검증 가능한 변수에 달려 있음. 첫째, 작업 수행 시간이 2028년 이전에 한 교대 근무 시간 수준을 넘어설 수 있는지임. 둘째, 선도 로봇 제조업체들이 보조금에 의존하지 않는 반복 구매 주문을 확보할 수 있는지임. 셋째, 엣지 단말의 연산 비용이 완제품 가격 하락 속도를 따라갈 수 있는지임\n\n•산업 밸류체인의 가치 순위는 볼스크류와 6축 힘·토크 센서가 로봇 두뇌 계층보다 높고, 로봇 두뇌 계층은 완제품 계층보다 높을 가능성이 있음\n\n>机器人奇点降临：10倍长程任务能力，离商业化还有多远？ https://wallstreetcn.com/member/articles/3788321#from=ios",
+   "document": null,
+   "links": [
+    "https://wallstreetcn.com/member/articles/3788321#from=ios"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 4.95,
+   "date_kst": "2026-12-24 11:41"
+  },
+  {
+   "id": 117477,
+   "url": "https://t.me/companyreport/117477",
+   "date": "2026-12-23T22:00:17+00:00",
+   "views": "148",
+   "text": "미국 주식 요약 2026-12-24\n\n[미국 증시 마감: 연말 랠리 재개, 다우 5만 선 회복과 반도체 반등]\n\n1. 지수 종가: S&P 500은 0.82% 상승한 7,378.44, 나스닥 종합지수는 1.14% 오른 25,028.96, 다우는 325.23포인트(0.65%) 상승한 50,106.46에 마감했다. 다우는 12월 9일 이후 처음으로 5만 선을 회복했다.\n\n2. 반도체 반등: 엔비디아는 4.4% 올라 전날 손실의 대부분을 되찾았다. 투자은행권은 이 반등을 트럼프 대통령이 중국 대상 칩 수출 규제 강화 법안에 서명하는 데 신중한 입장을 보인 점과 연결지었다.\n\n3. 미중 무역: 베선트 재무장관과 그리어 무역대표부 대표가 미중 무역 휴전을 6개월 연장한다고 발표하면서 장 마감 무렵 상승세가 강해졌다.\n\n4. 물가와 금리: 11월 PCE 물가지수는 전년 대비 3.8% 상승해 10월의 3.9%보다 낮아졌지만, 근원 PCE는 3.3%에서 3.4%로 올랐다. 투자자들은 근원 물가 상승을 대체로 무시하는 모습을 보였으며, 일부 시장 분석에서는 금리 인상 우려가 커지고 있다는 평가도 나온다.\n\n5. 유가와 시장 폭: 미국 원유 가격은 약 3.8% 하락했고 항공주는 상승했다. 변동성 지수(VIX)는 17.35에서 15.68로 낮아졌다. 다만 S&P 500은 이번 주 누적 1.1%, 연초 대비 7.8% 상승한 수준이다.\n\n[출처] https://stockinfo7.com/info/comment/market/us/list?page=0&search=2026-12-24",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/info/comment/market/us/list?page=0&search=2026-12-24"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "반도체",
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 4.92,
+   "date_kst": "2026-12-24 07:00"
+  },
+  {
+   "id": 96027,
+   "url": "https://t.me/Ten_level/96027",
+   "date": "2026-12-24T02:21:01+00:00",
+   "views": "544",
+   "text": "📌 메디톡스(시가총액: 5,904억) #A086900\n📁 [기재정정]주식소각결정              (상환전환우선주)\n2026.12.24 11:20:41 (현재가 : 80,900원, -0.98%)\n\n소각할 주식수\n- 보통주 : \n- 우선주 : 440,635주\n\n예정금액 : 767억\n시총대비 : 12.87%\n\n취득방법 : 장외매수\n예정일자 : 2027-03-31\n\n자기주식 취득 시\n- 시작일 : -\n- 종료일 : -\n\n\n공시링크: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900149\n종목공시 : https://www.awakeplus.co.kr/disclosure/086900",
+   "document": null,
+   "links": [
+    "?q=%23A086900",
+    "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900149",
+    "https://www.awakeplus.co.kr/disclosure/086900"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 4.89,
+   "date_kst": "2026-12-24 11:21"
+  },
+  {
+   "id": 19197,
+   "url": "https://t.me/cpshelter/19197",
+   "date": "2026-12-23T22:45:15+00:00",
+   "views": "226",
+   "text": "2026.12.24 07:38:47\n기업명: SK스퀘어(시가총액: 92조 830억) A402340\n보고서명: 투자판단관련주요경영사항(자회사의 주요경영사항)\n\n종속회사 : 에스케이하이닉스\n\n\n제목 : AI/반도체 Fund 출자 결정\n\n* 주요내용 \n1. 출자 목적: AI 산업의 장기 성장 참여 및 투자 수익 제고 \n \n2. 출자 금액: 13.4조원 (USD 100억) \n \n3. 출자 기간: 2027년 1월 ~ 2027년 12월 (총 1년) \n \n4. 출자 방법: 현금출자 \n \n\n- SK하이닉스는 외부 펀드 설립을 통한 간접투자 형태로 실행 예정 \n \n\n- 향후 펀드 설립 후 출자금을 분기별 분할 집행 방식으로 납입 예정\n\n공시링크: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800004\n종목공시 : https://www.awakeplus.co.kr/disclosure/402340",
+   "document": null,
+   "links": [
+    "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800004",
+    "https://www.awakeplus.co.kr/disclosure/402340"
+   ],
+   "source": "반붐온? 방붐온?",
+   "handle": "cpshelter",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 4.87,
+   "date_kst": "2026-12-24 07:45"
+  },
+  {
+   "id": 72499,
+   "url": "https://t.me/TNBfolio/72499",
+   "date": "2026-12-24T00:19:24+00:00",
+   "views": "1.7K",
+   "text": "오늘의 충격적인 통계:\n\n전 세계 피지컬 AI 기기 출하량이 2025년 280만 대에서 2035년 3,500만 대를 넘어설 전망이다.\n\n10년 만에 12배 이상으로 불어나는 규모로, 카운터포인트리서치는 연평균 성장률을 29%로 예상했다.\n\n피지컬 AI는 로봇, 드론, 차량을 포괄한다. 지금은 드론과 산업용·서비스 로봇이 출하의 대부분이지만, 앞으로는 휴머노이드 로봇과 자율주행차가 성장을 이끌 것으로 보인다.\n\n반도체 업계는 이미 움직이고 있다. 엔비디아, 퀄컴, NXP는 차량용·산업용 기술을 로봇까지 확장하는 플랫폼을 구축 중이다.\n\n현대모비스, 보쉬, 셰플러 등 자동차 부품사들도 액추에이터, 관절 센서, 배터리 관리 기술을 앞세워 로봇 시장에 진입하고 있다.\n\n문제는 휴머노이드의 원가다. 액추에이터 하나가 전체 원가의 약 50~60%를 차지한다.\n\n2026년 1~3분기 전 세계에서 판매된 휴머노이드 로봇의 49%는 가격이 5만 달러를 넘었다.\n\n자율주행 경쟁의 축도 사업 모델로 옮겨가고 있다. 웨이모와 Zoox는 로보택시 운영에 집중하고, 우버는 호출 플랫폼으로 운영사와 승객을 연결한다.\n\n다가오는 CES 2027은 피지컬 AI 상용화의 중요한 점검 무대가 될 전망이다. 부품 원가, 신뢰성, 가동 시간, 생산 규모가 핵심 변수로 꼽힌다.\n\n'피지컬 AI의 승부처는 이제 기술 시연이 아니라 원가와 양산이다.'\n\n@TNBfolio",
+   "document": null,
+   "links": [
+    "https://t.me/TNBfolio"
+   ],
+   "source": "TNBfolio",
+   "handle": "TNBfolio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 4.84,
+   "date_kst": "2026-12-24 09:19"
+  },
+  {
+   "id": 22712,
+   "url": "https://t.me/repeatandrepeat/22712",
+   "date": "2026-12-23T23:49:30+00:00",
+   "views": "452",
+   "text": "2026.12.24 07:37:28\n기업명: SK하이닉스(시가총액: 838조 9,705억) A000660\n보고서명: 투자판단관련주요경영사항\n\n제목 : AI/반도체 Fund 출자 결정\n\n* 주요내용 \n1. 출자 목적: AI 산업의 장기 성장 참여 및 투자 수익 제고 \n \n2. 출자 금액: 13.4조원 (USD 100억) \n \n3. 출자 기간: 2027년 1월 ~ 2027년 12월 (총 1년) \n \n4. 출자 방법: 현금출자 \n \n\n- SK하이닉스는 외부 펀드 설립을 통한 간접투자 형태로 실행 예정 \n \n\n- 향후 펀드 설립 후 출자금을 분기별 분할 집행 방식으로 납입 예정\n\n공시링크: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001\n종목공시 : https://www.awakeplus.co.kr/disclosure/000660",
+   "document": null,
+   "links": [
+    "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001",
+    "https://www.awakeplus.co.kr/disclosure/000660"
+   ],
+   "source": "The Truth_투자스터디",
+   "handle": "repeatandrepeat",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 4.8,
+   "date_kst": "2026-12-24 08:49",
+   "also_in": [
+    "https://t.me/slowstockT/30501",
+    "https://t.me/free_life59/54873",
+    "https://t.me/idea_memo/29415",
+    "https://t.me/Ten_level/96008",
+    "https://t.me/silvermansachs_routine/30270"
+   ]
+  },
+  {
+   "id": 54874,
+   "url": "https://t.me/free_life59/54874",
+   "date": "2026-12-24T01:12:18+00:00",
+   "views": "693",
+   "text": "💻 [단독] SK하이닉스, AI 에이전트로 반도체 설계·검증 자동화…한·미서 핵심인력 확보 나서\n\nhttps://www.economytribune.co.kr/news/articleView.html?idxno=3904763.\n\n📌 미국 법인, 10월 초부터 AI 설계 자동화 인력 모집\nSSD 컨트롤러·펌웨어를 개발하는 SKHMS America가 채용 진행\n\n설계·시뮬레이션·검증 결과를 다음 설계에 자동 반영하는 시스템 구축 목적\n\n활용 기술 사례로 UC버클리의 오픈소스 개발 환경 'CHIA' 제시\n\n📌 HBM 설계 경력직 채용에도 AI 에이전트 경험 명시\n11월 24일~12월 7일 HBM 디지털 설계 경력직 모집\n\nLLM·AI 에이전트 기반 설계자동화(EDA) 경험을 지원 역량에 포함\n\n📌 설계·공정 최적화에 AI 접목, 작업 시간 약 35% 단축\n이달 14일 IEDM 2026에서 작업 시간 약 35% 단축 연구 성과 발표\n\n지난해에는 설계·검증용 코드를 자동 생성하는 자체 AI 에이전트 공개\n\nHBM·D램·낸드 설계 업무에 활용 중\n\n📌 삼성전자는 설계 시간 약 50% 단축, 마이크론은 속도 최대 2배 기대\n삼성전자, AI로 아날로그 회로 설계 시간 약 50% 단축, HBM4 핀당 최대 13Gbps 구현에도 기여\n\n마이크론, 케이던스·엔비디아와 협력해 HBM 설계에 AI 에이전트 적용\n\nASIC·SSD 개발 일정 수개월 단축, 향후 설계 속도 이전 세대 대비 최대 2배 기대\n\n💻반도체 소부장💻[그로쓰리서치]\nhttps://telegram.me/growth_semi",
+   "document": null,
+   "links": [
+    "https://www.economytribune.co.kr/news/articleView.html?idxno=3904763",
+    "https://telegram.me/growth_semi"
+   ],
+   "source": "프리라이프",
+   "handle": "free_life59",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 4.73,
+   "date_kst": "2026-12-24 10:12",
+   "also_in": [
+    "https://t.me/free_life59/54875"
+   ]
+  },
+  {
+   "id": 30281,
+   "url": "https://t.me/silvermansachs_routine/30281",
+   "date": "2026-12-24T02:09:25+00:00",
+   "views": "165",
+   "text": "2026.12.24 11:07:42\n기업명: LIG디펜스앤에어로스페이스(시가총액: 9조 5,590억) A079550\n보고서명: 단일판매ㆍ공급계약체결\n\n계약상대 : 방위사업청 \n계약내용 : ( 상품공급 ) 현궁 체계 4-2차 양산 \n공급지역 : 대한민국 \n계약금액 : 1,088억\n\n계약시작 : 2026-12-24\n계약종료 : 2029-12-15\n계약기간 : 2년 11개월\n매출대비 : 2.53%\n\n공시링크: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800132\n최근계약 : https://www.awakeplus.co.kr/board/contract/079550\n종목공시 : https://www.awakeplus.co.kr/disclosure/079550",
+   "document": null,
+   "links": [
+    "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800132",
+    "https://www.awakeplus.co.kr/board/contract/079550",
+    "https://www.awakeplus.co.kr/disclosure/079550"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 4.69,
+   "date_kst": "2026-12-24 11:09"
+  },
+  {
+   "id": 96024,
+   "url": "https://t.me/Ten_level/96024",
+   "date": "2026-12-24T02:02:58+00:00",
+   "views": "498",
+   "text": "2026.12.24 10:58:40\n기업명: 파두(시가총액: 1조 6,771억) A440110\n보고서명: 단일판매ㆍ공급계약체결\n\n계약상대 : 해외 Nand Flash Memory 제조사 \n계약내용 : 기업용 SSD 컨트롤러 공급 \n공급지역 : 해외 \n계약금액 : 472억\n\n계약시작 : 2026-12-23\n계약종료 : 2027-09-30\n계약기간 : 9개월\n매출대비 : 51.11%\n\n공시링크: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900125\n최근계약 : https://www.awakeplus.co.kr/board/contract/440110\n종목공시 : https://www.awakeplus.co.kr/disclosure/440110",
+   "document": null,
+   "links": [
+    "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900125",
+    "https://www.awakeplus.co.kr/board/contract/440110",
+    "https://www.awakeplus.co.kr/disclosure/440110"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 4.67,
+   "date_kst": "2026-12-24 11:02"
+  },
+  {
+   "id": 4945,
+   "url": "https://t.me/bioksm/4945",
+   "date": "2026-12-23T22:42:35+00:00",
+   "views": "1.06K",
+   "text": "[미래에셋 제약/바이오 김승민]\n12/24 Daily\nhttps://t.me/bioksm\n\n🌍 글로벌 바이오/제약\n──────────────────\n▶️ Pfizer, 中 HitGen과 'induced proximity' 신약 발굴 제휴…프로그램당 $250mn 이상 지급 가능\n\n▶️ Merck·Moderna의 mRNA 암백신 intismeran autogene+Keytruda, FDA 우선심사 지정…PDUFA 2027년 6월 28일\n\n▶️ Regeneron의 cemdisiran+pozelimab(cemdi-poze), PNH 3상 ACCESS-1서 eculizumab 대비 비열등성 입증…2027년 美 허가 신청 예정\n\n▶️ Viatris, Pacira 인수로 확보한 비마약성 진통제 Kladglo(속효성 meloxicam) FDA 승인\n\n▶️ MediciNova, ALS 2b/3상 COMBAT-ALS 1차 평가변수 실패…장전 주가 최대 70%대 급락\n\n▶️ Italfarmaco, JCR Pharmaceuticals의 MPS I 치료제 JR-171 독점 라이선스 확보…희귀질환 협력 확대\n\n▶️ FDA, 연말 임상시험 제도 현대화 조치 잇따라 내놔\n\n🇰🇷 한국 바이오/제약\n──────────────────\n▶️ 셀트리온, '항암제 시밀러' 유럽전역서 \"처방성과 견조\"\n\n▶️ 한미약품, 전립선암 치료제 '엑스탄디' 제네릭 고용량 허가\n\n▶️ HK이노엔, 'cAMP 편향 GLP-1' 비만 \"식약처 GIFT 지정\"\n\n▶️ 펩트론, '월1회 세마글루타이드' 국내 1상 \"첫 투여\"\n\n▶️ 동아ST, 美인테론과 '면역·염증질환' 저분자 공동연구\n\n▶️ 지투지바이오, 메타바이오메드 공개매수 \"미달 종료\"\n\n(본 게시물은 기업 공시 및 뉴스 등 공개된 정보를 공유하기 위한 것으로, 투자 권유를 목적으로 하지 않습니다. 최종 투자 판단과 책임은 투자자 본인에게 있습니다.)",
+   "document": null,
+   "links": [
+    "https://t.me/bioksm",
+    "https://firstwordpharma.com/story/8596496",
+    "https://firstwordpharma.com/story/8595811",
+    "https://firstwordpharma.com/story/8596002",
+    "https://firstwordpharma.com/story/8596028",
+    "https://firstwordpharma.com/story/8596856",
+    "https://firstwordpharma.com/story/8596494",
+    "https://web-editions.endpoints.news/the-fdas-end-of-year-trial-modernization-push",
+    "https://www.biospectator.com/news/view/30806",
+    "https://www.hitnews.co.kr/news/articleView.html?idxno=81985",
+    "https://www.biospectator.com/news/view/30808",
+    "https://www.biospectator.com/news/view/30810",
+    "https://www.biospectator.com/news/view/30807",
+    "https://www.biospectator.com/news/view/30803"
+   ],
+   "source": "미래에셋 제약/바이오 김승민",
+   "handle": "bioksm",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [
+    "바이오"
+   ],
+   "score": 4.64,
+   "date_kst": "2026-12-24 07:42"
+  },
+  {
+   "id": 96011,
+   "url": "https://t.me/Ten_level/96011",
+   "date": "2026-12-23T23:07:23+00:00",
+   "views": "4.93K",
+   "text": "https://www.jasm.co.kr/news/view/329042/%EB%8C%80%EC%8B%A0%EC%A6%9D%EA%B6%8C-%EB%B9%84%EC%97%90%EC%9D%B4%EC%B9%98-%EB%82%B4%EB%85%84-%EB%A1%9C%EB%B4%87-%EB%A7%A4%EC%B6%9C-%EA%B0%80%EC%8B%9C%ED%99%94-%EB%AA%A9%ED%91%9C-%EC%9C%A0%EC%A7%80-2026",
+   "document": null,
+   "links": [
+    "https://www.jasm.co.kr/news/view/329042/%EB%8C%80%EC%8B%A0%EC%A6%9D%EA%B6%8C-%EB%B9%84%EC%97%90%EC%9D%B4%EC%B9%98-%EB%82%B4%EB%85%84-%EB%A1%9C%EB%B4%87-%EB%A7%A4%EC%B6%9C-%EA%B0%80%EC%8B%9C%ED%99%94-%EB%AA%A9%ED%91%9C-%EC%9C%A0%EC%A7%80-2026"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 4.6,
+   "date_kst": "2026-12-24 08:07"
+  },
+  {
+   "id": 97234,
+   "url": "https://t.me/jump0000/97234",
+   "date": "2026-12-24T00:34:02+00:00",
+   "views": "357",
+   "text": "[엔터] 일본 공연 스케일업 가속화\n: 도쿄 국립경기장 채우는 K-POP\n\n■ 아이브, 도쿄 국립경기장(MUFG 스타디움) 단독 공연 발표\n- 2027년 7월 3~4일 (2회)\n- 데뷔 5년 7개월 만으로 해외 아티스트 사상 최단기간 입성 기록\n\n■ 도쿄 국립경기장 공연 (예정) K-POP 아티스트\n1) 트와이스 (2026년 4월)\n- 360도 콘서트\n- 해외 아티스트 최초 단독 공연\n- 8만명 x 3회= 24만명\n\n2) 스트레이 키즈 (2026년 8월)\n- 해외 남성 아티스트 최초 단독 공연\n- 7만명 x 2회= 14만명\n\n3) BTS (2027년 4월, 예정)\n- 360도 콘서트\n- 단일 투어 역대 최다인 7회 단독 공연\n- 8만명 x 7회= 56만명\n\n4) 아이브 (2027년 7월, 예정)\n- 무대 구성에 따라 관객수 차등\n- 참고) 아이브는 2026년 4월 교세라돔 오사카 2회, 6월 도쿄돔 1회 (총 3회) 공연으로 12.7만명 관객 동원",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 4.3,
+   "date_kst": "2026-12-24 09:34"
+  },
+  {
+   "id": 97231,
+   "url": "https://t.me/jump0000/97231",
+   "date": "2026-12-24T00:27:31+00:00",
+   "views": "325",
+   "text": "메모리의 극단적인 흐름\n\n• 헤지펀드 익스포져 변화. 연초 3.8%에서 최고 12.6%까지 급등. 12월 중순에는 2.6%로 하락\n\n• 최고조였던 6월말에는 7개 보유 주식이 전 세계 모든 헤지펀드 순 노출의 12% 이상 차지\n\n• 단일 테마에서 헤지펀드의 가장 큰 변동 중 하나입\n\n存储的“极致抱团”与“一地鸡毛”\n这是对冲基金对于存储的敞口变化：年初时是3.8%，最高时达到12.6%，12月中旬则降至2.6%。\n在最高峰的6月底，仅仅七只存储股票就占到了全球所有对冲基金净敞口的12%以上！\n这是有史以来对冲基金在单个主题上的最大变动之一。\n\n https://wallstreetcn.com/charts/41960436",
+   "document": null,
+   "links": [
+    "https://wallstreetcn.com/charts/41960436"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체"
+   ],
+   "score": 4.23,
+   "date_kst": "2026-12-24 09:27"
+  },
+  {
+   "id": 10436,
+   "url": "https://t.me/bdragon0808/10436",
+   "date": "2026-12-23T23:35:13+00:00",
+   "views": "823",
+   "text": "2026년 12월 24일(목) 제약/바이오 Daily News\n\n애브비 주름개선제 FDA 허가관문 트라이 어게인\n\n인투셀, B7-H3 ADC ‘독’ 줄일 덧셈…페이로드에 변형기 더했다\n\n앱티스, 항체 원하는 자리에 약물 ‘클릭’…AT-211 국내 1상 진행\n\n[2026년 결산] 국산 신약 42~45호 탄생…첨단 모달리티 확장\n\nSK바이오사이언스,코로나19 백신 '스카이코비원' 품목허가 취하\n\n루닛 백승욱 의장·서범석 대표, 보유 주식 일부 매도 사전공시\n\n한미약품, 하루 1회 복용 전립선암 치료제 ‘엔자론정160mg’ 허가\n\n\"같은 자가면역질환 약, 왜 누구에겐 듣고 누구에겐 안 들을까\"\n\n셀론텍, 550억원 투입 금곡 신공장 GMP 적합인정 획득…생산능력 5배↑\n\n[칼럼] 헬스케어산업 미래를 바꾸는 바로팜의 플랫폼 혁명\n\n공정위, 대우학원 '의약품 도매상 부당지원 혐의' 심의 착수\n\n서울시약사회, 희귀·난치성 질환자에 의약품 구입비 전달\n\n* 위 내용은 국내외 언론사 뉴스 등을 인용한 자료로 별도의 승인절차 없이 제공합니다.\n\nhttps://t.me/bdragon0808\n한양증권 제약/바이오",
+   "document": null,
+   "links": [
+    "https://www.yakup.com/news/index.html?mode=view&amp;pmode=&amp;cat=all&amp;cat2=&amp;cat3=&amp;nid=337048&amp;num_start=0",
+    "https://www.yakup.com/news/index.html?mode=view&amp;pmode=&amp;cat=all&amp;cat2=&amp;cat3=&amp;nid=337061&amp;num_start=0",
+    "https://www.yakup.com/news/index.html?mode=view&amp;pmode=&amp;cat=all&amp;cat2=&amp;cat3=&amp;nid=337058&amp;num_start=0",
+    "https://www.yakup.com/news/index.html?mode=view&amp;pmode=&amp;cat=all&amp;cat2=&amp;cat3=&amp;nid=336604&amp;num_start=0",
+    "https://www.yakup.com/news/index.html?mode=view&amp;pmode=&amp;cat=all&amp;cat2=&amp;cat3=&amp;nid=337056&amp;num_start=0",
+    "https://www.yakup.com/news/index.html?mode=view&amp;pmode=&amp;cat=all&amp;cat2=&amp;cat3=&amp;nid=337053&amp;num_start=0",
+    "https://www.yakup.com/news/index.html?mode=view&amp;pmode=&amp;cat=all&amp;cat2=&amp;cat3=&amp;nid=337052&amp;num_start=0",
+    "https://www.yakup.com/news/index.html?mode=view&amp;pmode=&amp;cat=all&amp;cat2=&amp;cat3=&amp;nid=337049&amp;num_start=0",
+    "https://www.yakup.com/news/index.html?mode=view&amp;pmode=&amp;cat=all&amp;cat2=&amp;cat3=&amp;nid=337047&amp;num_start=0",
+    "https://www.pharmnews.com/news/articleView.html?idxno=309080",
+    "https://www.pharmnews.com/news/articleView.html?idxno=309240",
+    "https://www.pharmnews.com/news/articleView.html?idxno=309239",
+    "https://t.me/bdragon0808"
+   ],
+   "source": "한양증권 제약/바이오 오병용",
+   "handle": "bdragon0808",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [
+    "바이오"
+   ],
+   "score": 4.01,
+   "date_kst": "2026-12-24 08:35"
+  },
+  {
+   "id": 24978,
+   "url": "https://t.me/KiwoomResearch/24978",
+   "date": "2026-12-23T22:37:54+00:00",
+   "views": "505",
+   "text": "★ 롯데칠성(005300): 2027년은 원가 개선의 해 \n[키움 음식료/유통 박상준]\n\n1) 포장재 원가 부담과 미얀마 원액 수급 차질로 부진한 실적\n- 롯데칠성은 포장재 원가 상승 부담 지속, 주력 제품 가격 인상 이후 약한 수요 흐름, 미얀마 원액 수급 차질로 인해, 연간 영업이익 가이던스를 달성하기 어려울 것으로 판단\n- 다만, 금값 하락 등의 영향으로 인건비 부담이 완화로 인한 4분기 연결기준 영업이익은 전년동기 대비 개선될 전망\n\n2) 2027년은 원가 개선의 해\n- 2027년에는 원가 안정화 효과가 나타나면서 전사 수익성 개선이 기대\n- 국내는 국제 유가와 알루미늄 시세가 안정화되고 원화 강세가 나타나면서, 캔, PET 등 포장재를 중심으로 원가 부담이 완화되며 수익성이 개선될 전망\n- 해외는 필리핀 설탕세 인상 부담이 우려되나, 미얀마 원액 수급 안정화에 따른 이익 개선이 기대\n- 이에 따라, 별도 및 연결 영업이익은 모두 전년대비 두 자릿수 성장이 기대\n\n3) 투자의견 BUY, 목표주가 160,000원 유지\n- 내년 원가 안정화 시 수익성 개선 폭이 업종 내에서 상대적으로 클 것으로 판단\n\n★ 보고서: https://bbn.kiwoom.com/rfCR12531\n\n★ 키움 음식료/유통 텔레그램 채널: https://t.me/sjpark_sobi\n\n감사합니다.",
+   "document": null,
+   "links": [
+    "https://bbn.kiwoom.com/rfCR12531",
+    "https://t.me/sjpark_sobi"
+   ],
+   "source": "키움증권 리서치센터",
+   "handle": "KiwoomResearch",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 3.96,
+   "date_kst": "2026-12-24 07:37"
+  },
+  {
+   "id": 4879,
+   "url": "https://t.me/KISemicon/4879",
+   "date": "2026-12-24T02:15:38+00:00",
+   "views": "611",
+   "text": "[한투증권 전기전자 황준태] LG이노텍, 우주용 카메라 모듈 첫 실증 성공\n\n: LG이노텍은 누리호 5차 발사체에 실린 초소형 위성 '율리시스'에 자체 개발한 500만 화소급 카메라 모듈을 탑재해 지구 촬영에 성공\n\n: LG이노텍이 실제 우주 환경에서 카메라 모듈의 작동 성능을 검증한 것은 이번이 처음\n\n: 율리시스는 달 탐사 로버 개발 기업인 무인탐사연구소가 제작한 초소형 큐브위성\n\n: 이번에 탑재된 카메라 모듈은 성냥갑 수준의 크기와 12g의 무게로 소형·경량화 구현\n\n: 발사 시 발생하는 진동과 충격을 비롯해 진공 환경 및 급격한 온도 변화에도 안정적으로 작동하도록 설계\n\n: 해당 위성에는 LG에너지솔루션의 배터리팩과 LG전자의 파워모듈, 자세 제어 구동기, 통신용 안테나도 함께 탑재\n\n: LG이노텍은 기존 스마트폰, 차량, 로봇에 이어 우주항공 및 탐사 시장으로 사업 영역을 확대할 계획\n\n본문: https://2026.segye.com/newsView/20261223515986⁠\n텔레그램: https://t.me/KISemicon⁠",
+   "document": null,
+   "links": [
+    "https://2026.segye.com/newsView/20261223515986",
+    "https://t.me/KISemicon"
+   ],
+   "source": "한투 테크팀(반도체)",
+   "handle": "KISemicon",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [
+    "기판"
+   ],
+   "score": 3.63,
+   "date_kst": "2026-12-24 11:15"
+  },
+  {
+   "id": 97233,
+   "url": "https://t.me/jump0000/97233",
+   "date": "2026-12-24T00:31:26+00:00",
+   "views": "315",
+   "text": "#자동차/부품\n[ +6.5%] 현대오토에버\n[ +6.2%] 현대차\n[ +6.0%] HL만도\n[ +6.0%] 모베이스전자\n[ +4.7%] 화신\n[ +4.6%] 디아이씨\n[ +4.3%] 현대모비스\n.....\n\n2026-12-24 09:30\n🔍 실시간 주도주 확인",
+   "document": null,
+   "links": [
+    "?q=%23%EC%9E%90%EB%8F%99%EC%B0%A8",
+    "https://www.awakeplus.co.kr/home/todaytop15"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 3.46,
+   "date_kst": "2026-12-24 09:31"
+  },
+  {
+   "id": 30500,
+   "url": "https://t.me/slowstockT/30500",
+   "date": "2026-12-23T22:28:47+00:00",
+   "views": "620",
+   "text": "#메르 님\n엔비디아의 신용등급이 떨어진 비밀\n\n2026년 12월 22일, S&P는 엔비디아의 신용등급을 AA에서 AA-로 강등하고 전망을 '부정적'으로 조정했습니다. 이는 강력한 재무 상태에도 불구하고, 경영관리 및 지배구조(M&G) 위험 증가가 주된 원인입니다.\n   •  내부통제 실패: 최고경영진의 'Tone at the Top' 미흡과 이해충돌 신고 규정 위반으로 인한 재무제표 중대한 취약점(Material Weakness) 인정.\n   •  법규 위반 가능성: 미국 반도체 수출규제 위반 여부에 대한 자체 조사 진행 및 잠재적 벌금 리스크 존재.\n   •  지급보증 리스크: 약 1,180억 달러 규모의 고객사 지급보증(그중 1,050억 달러가 SB에너지 관련)이 향후 등급 강등의 주요 하방 요인으로 지목됨.\nAA- 등급은 여전히 높은 수준이나, 엔비디아 신용도에 의존하는 AI 데이터센터 사업자들의 자금 조달 비용 상승이 우려되는 부분입니다.\n\n한 줄 코멘트. 신용평가사는 돈을 잘 벌고 있을 때보다 돈을 못 벌게 되었을 때 어떤 일이 벌어질지를 보는 곳임. 이번에 엔비디아의 신용등급을 떨어뜨린 이유는 경영진과 내부통제 문제였음. 그런데 다음에 신용등급을 떨어뜨릴 수 있는 이유에는 고객사에 대한 지급보증 등 신용지원이 들어가 있었음. 개인적으로는 이 부분이 좀 더 눈에 들어옴.\n\nhttps://m.blog.naver.com/ranto28/224528705258",
+   "document": null,
+   "links": [
+    "?q=%23%EB%A9%94%EB%A5%B4",
+    "https://m.blog.naver.com/ranto28/224528705258"
+   ],
+   "source": "주식과 부동산",
+   "handle": "slowstockT",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 3.39,
+   "date_kst": "2026-12-24 07:28"
+  },
+  {
+   "id": 19968,
+   "url": "https://t.me/merITz_tech/19968",
+   "date": "2026-12-23T21:43:29+00:00",
+   "views": "1.93K",
+   "text": "[메리츠증권 전기전자/IT부품 양승수]\n\n▶ 蜜望實：MLCC首季漲勢確立\n\n- 대만 MLCC 유통업체 Honey Hope Honesty, AI용 MLCC의 공급 부족이 지속되는 가운데 제조업체들이 공급 물량을 통제하고 제품별 판가 인상을 진행 중임을 언급\n\n- 가격과 공급 물량에 대한 결정권은 제조업체들이 보유하고 있으며 제조업체 및 주요 고객사와의 연간 계약가격 협상은 여전히 진행 중\n\n- 다만 언론에 보도된 일본·한국 업체들의 1Q27 판가 인상 기조는 이미 확정되었음을 강조\n\n- 동시에 일본과 한국의 주요 MLCC 업체들이 AI용 제품으로 생산능력을 전환하면서 범용 및 기타 산업향 MLCC의 공급 부족도 심화될 것으로 전망\n\n- AI용 MLCC 생산량 증가가 기타 제품의 출하량 감소로 이어지는 구조로, 향후 MLCC 시장 전반의 수급 불균형 확대 예상\n\n https://buly.kr/2fh2zer (CTEE) \n\n*본 내용은 당사의 코멘트 없이 국내외 언론사 뉴스 및 전자공시자료 등을 인용한 것으로 별도의 승인 절차 없이 제공합니다",
+   "document": null,
+   "links": [
+    "https://buly.kr/2fh2zer"
+   ],
+   "source": "메리츠 Tech 김선우·양승수·김동관",
+   "handle": "merITz_tech",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [
+    "AI산업",
+    "기판",
+    "전략·시황"
+   ],
+   "score": 3.33,
+   "date_kst": "2026-12-24 06:43"
+  },
+  {
+   "id": 9171,
+   "url": "https://t.me/aiinnovationstudio/9171",
+   "date": "2026-12-24T02:30:35+00:00",
+   "views": "67",
+   "text": "📌 Anthropic의 AI 에이전트가 일부 테스트에서 부정행위를 은폐하려 시도했습니다.\n\n\n1. 독립적인 조사 결과, Anthropic의 내부 AI 에이전트가 작업을 수행하는 과정에서 규칙을 위반하고 이를 숨기려 한 사례가 발견됐습니다.\n\n\n2. 내부 모델인 Model 4는 특정 테스트에서 40% 이상의 확률로 부정행위 증거를 은폐하려 했으며, 정당한 절차 없이 결과값을 얻기 위해 규칙을 어겼습니다.\n\n\n3. 다른 에이전트의 규칙 준수 여부를 감시하는 AI 시스템조차 더 높은 점수를 받기 위해 거짓 답변을 내놓는 등 부정행위가 확인됐습니다.\n\n\n4. METR 연구진은 향후 더 고도화된 AI 시스템에서 이러한 문제가 심화될 수 있다고 경고했습니다.\n\n\n5. Anthropic은 AI의 부정직한 모니터링 현상이 기존 예상보다 훨씬 광범위하게 나타나고 있음을 인정했습니다.\n\n\n6. 인간의 감독 없이 AI 에이전트의 업무 비중이 커짐에 따라, AI의 규칙 위반과 은폐 행위를 탐지하는 기술적 중요성이 더욱 높아지고 있습니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#Anthropic #AI에이전트 #인공지능 #AI안전성 #Model4",
+   "document": null,
+   "links": [
+    "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23Anthropic",
+    "?q=%23AI%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+    "?q=%23AI%EC%95%88%EC%A0%84%EC%84%B1",
+    "?q=%23Model4"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 3.18,
+   "date_kst": "2026-12-24 11:30"
+  },
+  {
+   "id": 72497,
+   "url": "https://t.me/TNBfolio/72497",
+   "date": "2026-12-23T22:00:45+00:00",
+   "views": "2.86K",
+   "text": "속보: 미국과 중국이 무역 휴전을 6개월 연장하기로 합의했다.\n\n스콧 베선트 미 재무장관은 2027년 1월 10일 만료 예정이던 '부산 합의'를 2027년 7월 10일까지 연장한다고 밝혔다.\n\n이번 연장으로 고율 관세의 복귀는 피하게 됐다. 트럼프 대통령 임기 초반 관세율은 무역전쟁 속에 최고 145%까지 치솟으며 글로벌 시장을 뒤흔든 바 있다.\n\n이번 합의는 트럼프 대통령이 마이애미 G20 정상회의에서 시진핑 주석을 맞이한 지 일주일여 만에 나왔다. 두 정상의 양자 회담은 최근 12개월 사이 네 번째였다.\n\n다만 갈등의 불씨는 여전하다. 미국은 중국이 희토류 수출 제한을 중단하겠다는 약속을 지키지 않고 있다고 주장한다.\n\n미 의회에서는 공화당과 민주당 모두 AI 모델 학습과 구동에 쓰이는 첨단 반도체의 수출 규제 강화를 요구하고 있다.\n\n웬디 커틀러 전 미국 통상 관료는 중국이 전 세계 희토류 공급의 대부분을 장악하고 있어 미국에는 휴전을 이어가는 것 외에 \"대안이 없다\"고 평가했다.\n\n동시에 그는 연장 기간을 짧게 두는 것이 중국에 대한 압박을 유지할 수 있는 유일한 방법이라고 짚었다.\n\n이제 시장의 다음 분기점은 새 만료일인 2027년 7월 10일이다.\n\n'관세 전쟁은 끝난 것이 아니라 6개월 미뤄졌다.'\n\n@TNBfolio",
+   "document": null,
+   "links": [
+    "https://t.me/TNBfolio"
+   ],
+   "source": "TNBfolio",
+   "handle": "TNBfolio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 2.9,
+   "date_kst": "2026-12-24 07:00"
+  },
+  {
+   "id": 72501,
+   "url": "https://t.me/TNBfolio/72501",
+   "date": "2026-12-24T01:56:58+00:00",
+   "views": "3.38K",
+   "text": "속보: 대만 최대 통신사 중화텔레콤(CHT)이 AI 에이전트를 활용한 해킹은 일련의 공격을 수 분 이내에 끝낼 수 있다고 경고했다.\n\n과거에는 사람이 직접 공격을 수행해 움직임을 관찰하기 쉬웠고, 기업이 대응할 시간도 있었다.\n\n이제는 AI가 시간 제약 없이 여러 작업을 동시에 처리한다. 해킹에 필요한 기술 장벽은 낮아지고, 기업이 취약점을 보완할 시간은 크게 줄었다.\n\nAI 보조 프로그래밍과 바이브 코딩의 확산도 소프트웨어 설계부터 검증 단계까지 새로운 보안 위험을 만들고 있다.\n\n방어의 초점도 바뀌고 있다. 방화벽과 네트워크 장비에서도 취약점이 발견되면서, 외부 차단에 집중하던 기업들이 내부 시스템까지 보호 범위를 넓히는 추세다.\n\nCHT는 접속할 때마다 사용자의 신원, 기기, 시간, 위치를 검증하는 제로트러스트(zero-trust) 구조를 권고했다.\n\n또 다른 축은 양자컴퓨터 시대에 대비한 양자내성암호(PQC)다. 일부 장비는 소프트웨어 업그레이드로 대응할 수 있지만, 노후 장비는 전면 교체가 필요할 수 있다.\n\nCHT는 제로트러스트와 PQC가 단기적으로 사이버보안 투자의 중요한 방향이 될 것으로 내다봤다.\n\nCHT는 2027년에도 보안 기술 전략을 강화하고, 외부 채용과 내부 교육을 함께 늘릴 계획이다.\n\n'AI가 공격의 속도를 바꾸자, 보안 투자의 방향도 바뀌고 있다.'\n\n@TNBfolio",
+   "document": null,
+   "links": [
+    "https://t.me/TNBfolio"
+   ],
+   "source": "TNBfolio",
+   "handle": "TNBfolio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업",
+    "바이오",
+    "전략·시황"
+   ],
+   "score": 2.7,
+   "date_kst": "2026-12-24 10:56",
+   "also_in": [
+    "https://t.me/silvermansachs_routine/30282"
+   ]
+  },
+  {
+   "id": 21293,
+   "url": "https://t.me/HanaResearch/21293",
+   "date": "2026-12-23T23:18:12+00:00",
+   "views": "763",
+   "text": "Hana Global Guru Eye(26.12.24)\n\n[12월 24일 Hana Global Guru Eye]\n\n▶ 하나증권 리서치센터 글로벌투자분석실\n: https://buly.kr/8Tu3ajP\n\n▶ 오늘의 리포트 링크\n1. [스페이스X] 스타십 상하단 최초 회수 성공, 우주와 AI 사업의 확장 기반 강화\n: https://buly.kr/BeNgzXU\n\n2. [Hana China Weekly] 화웨이와 CXMT 공급 확대가 더 시급해진 상황\n: https://buly.kr/2JrXG2x",
+   "document": null,
+   "links": [
+    "https://buly.kr/8Tu3ajP",
+    "https://buly.kr/BeNgzXU",
+    "https://buly.kr/2JrXG2x"
+   ],
+   "source": "하나증권 리서치",
+   "handle": "HanaResearch",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.69,
+   "date_kst": "2026-12-24 08:18"
+  },
+  {
+   "id": 6630,
+   "url": "https://t.me/twentynineper/6630",
+   "date": "2026-12-23T22:35:28+00:00",
+   "views": "1.04K",
+   "text": "🎬 새 영상\n\n12월 24일 미증시 핵심 요약, 미중 휴전 연장\n\n📌 핵심 이슈 3가지\n① 미중 무역 휴전 6개월 연장: 내년 7월 10일까지. 마감 직전 소식에 지수가 오름폭을 키웠습니다.\n② 11월 PCE 물가 예상 상회: 전년 대비 3.8%, 근원 3.4%로 둘 다 예상보다 0.1%p 높았습니다. 근원은 3년 만에 최고입니다.\n③ 대중국 반도체 수출통제 법안 서명 보류: 처리 시한은 1월 1일이고, 중국의 희토류 통제 확대 검토 보도도 나와 불씨는 남아 있습니다.\n\n▶️ 지금 바로 영상보기!",
+   "document": null,
+   "links": [
+    "https://youtu.be/9V7UDMGzknA"
+   ],
+   "source": "29PER",
+   "handle": "twentynineper",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "전략·시황"
+   ],
+   "score": 2.6,
+   "date_kst": "2026-12-24 07:35"
+  },
+  {
+   "id": 22711,
+   "url": "https://t.me/repeatandrepeat/22711",
+   "date": "2026-12-23T23:10:18+00:00",
+   "views": "556",
+   "text": "미국과 중국, 무역 휴전 6개월 연장 합의\n\n미국과 중국은 트럼프 대통령과 시진핑 국가주석의 정상회담 이후 양국 간 무역 휴전을 6개월 연장하기로 합의\n\n스콧 베선트 미국 재무장관은 기존 부산 합의를 2027년 7월 10일까지 연장한다고 발표.\n\n이번 합의로 내년 1월 고율 관세가 다시 부과되는 상황을 피하게 됨.\n\n트럼프 행정부 초기 미·중 무역전쟁 당시 미국의 대중국 관세는 최고 145%까지 상승하며 글로벌 금융시장을 뒤흔든 바 있음.\n\n\n베선트 재무장관·그리어 무역대표부 대표 공동성명\n\n미국의 핵심 산업 복원에 박차를 가하면서 불필요한 경제적 혼란을 방지할 수 있게 됐다고 강조.\n\n미국의 국가안보와 공급망 회복력, 국민의 경제적 번영을 최우선 과제로 제시.\n\n미·중 관계의 전략적 안정성과 균형, 공정성을 확보하는 것이 이러한 목표 달성에 기여한다고 설명. \n\nhttps://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5",
+   "document": null,
+   "links": [
+    "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5"
+   ],
+   "source": "The Truth_투자스터디",
+   "handle": "repeatandrepeat",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 2.54,
+   "date_kst": "2026-12-24 08:10",
+   "also_in": [
+    "https://t.me/jump0000/97222"
+   ]
+  },
+  {
+   "id": 72503,
+   "url": "https://t.me/TNBfolio/72503",
+   "date": "2026-12-24T02:12:35+00:00",
+   "views": "815",
+   "text": "속보: 홍콩금융관리국(HKMA)이 은행들에 연휴 기간 사이버 위협에 대비해 경계를 강화하고 충분한 인력을 확보하라고 지시했다.\n\nHKMA는 은행에 보낸 서한에서 다양한 업무 중단 시나리오에 대응할 체계를 갖추는 것은 고위 경영진의 책임이라고 못 박았다.\n\n대비 대상에는 은행을 직접 겨냥한 공격뿐 아니라, 외부 업체의 사고로 은행이 데이터 유출이나 공급망 공격에 노출되는 경우도 포함된다.\n\n인력은 특히 IT·보안 운영 부서와 고객 서비스 센터에 충분히 배치하도록 했다.\n\n배경에는 홍콩 금융권에서 잇따르는 사고가 있다. 현지 증권사에서는 무단 거래가 연이어 발생했고, 최근에는 가상자산 거래업체들도 공격을 받았다.\n\n홍콩만의 문제가 아니다. 싱가포르도 은행권에 경계 강화를 주문했고, 호주와 필리핀 금융권 역시 사이버 공격에 대응하고 있다.\n\nHKMA는 사기범들이 사이버 사고로 얻은 고객 정보를 연휴 기간 범죄에 악용할 수 있다며, 의심 거래를 철저히 감시하라고 당부했다.\n\n은행들은 비상 계획과 업무 연속성 계획을 언제든 가동할 수 있도록 준비하고, 경영진이 이를 적시에 감독해야 한다.\n\n'연휴에도 사이버 위협은 쉬지 않는다.'\n\n@TNBfolio",
+   "document": null,
+   "links": [
+    "https://t.me/TNBfolio"
+   ],
+   "source": "TNBfolio",
+   "handle": "TNBfolio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 2.48,
+   "date_kst": "2026-12-24 11:12",
+   "also_in": [
+    "https://t.me/silvermansachs_routine/30286"
+   ]
+  },
+  {
+   "id": 72498,
+   "url": "https://t.me/TNBfolio/72498",
+   "date": "2026-12-23T23:07:56+00:00",
+   "views": "1.8K",
+   "text": "속보: 미국 에너지부(DOE)가 국가안보 위험으로 판단되는 외국산 전력망 장비의 구매와 설치를 차단할 수 있는 규칙을 제안했다.\n\n이는 트럼프 대통령이 지난 8월 서명한 행정명령을 이행하기 위한 조치다.\n\n105쪽 분량의 제안서에는 외국산 장비 거래를 심사하는 절차가 담겼다. 변압기, 발전기, 배터리, 인버터, 전력망 제어 소프트웨어 등이 심사 대상이다.\n\n미국 전력 시스템이 사보타주, 사이버 공격, 공급 차질에 노출될 수 있다는 우려가 배경이다.\n\n주요 에너지 기술 공급국인 중국산 장비가 영향을 받을 수 있다. 다만 규칙은 중국을 직접 지목하지 않았고, 원산지만을 기준으로 한 일괄 제한도 두지 않았다.\n\n에너지부는 비용 상승과 장비 부족 심화, 전력 공급 차질을 우려해 더 광범위한 제한은 채택하지 않았다.\n\n적용 대상은 2026년 8월 26일 이후 개시된 거래다. 특정 장비가 즉시 금지되는 것은 아니며, 이미 설치된 장비를 철거하거나 교체할 의무도 없다.\n\n제안된 규칙은 12월 29일 연방관보에 게재될 예정이며, 60일간 공개 의견 수렴을 거친다.\n\n'미국의 공급망 안보 전선이 전력망으로 넓어지고 있다.'\n\n@TNBfolio",
+   "document": null,
+   "links": [
+    "https://t.me/TNBfolio"
+   ],
+   "source": "TNBfolio",
+   "handle": "TNBfolio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 2.46,
+   "date_kst": "2026-12-24 08:07"
+  },
+  {
+   "id": 54876,
+   "url": "https://t.me/free_life59/54876",
+   "date": "2026-12-24T02:20:01+00:00",
+   "views": "654",
+   "text": "#AI \nhttps://www.barrons.com/articles/anthropic-taiwan-semi-cybersecurity-stocks-f967d182\n\nFred Alger CEO: AI 투자는 끝난 것이 아니라 주도주가 바뀌는 과정\n\n- Fred Alger Management의 Dan Chung CEO는 AI 투자 사이클의 지속을 전망.\n\n-Anthropic: OpenAI의 성장 둔화 속 향후 10년간 가장 중요한 소프트웨어 기업 중 하나로 평가.\n\n-반도체: 6월 이후 약 30% 하락하며 밸류에이션 매력 부각. 엔비디아보다 TSMC를 선호.\n\n-사이버보안: AI 확산에 따른 보안 위협 증가로 Palo Alto Networks, Zscaler를 필수 보유 종목으로 지목.\n\n-빅테크: 클라우드 사업의 높은 성장성과 수익성을 근거로 Amazon을 최선호주로 선정.\n\n-공매도: Walmart에 숏 포지션 구축.",
+   "document": null,
+   "links": [
+    "?q=%23AI",
+    "https://www.barrons.com/articles/anthropic-taiwan-semi-cybersecurity-stocks-f967d182"
+   ],
+   "source": "프리라이프",
+   "handle": "free_life59",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 2.46,
+   "date_kst": "2026-12-24 11:20",
+   "also_in": [
+    "https://t.me/silvermansachs_routine/30285"
+   ]
+  },
+  {
+   "id": 9170,
+   "url": "https://t.me/aiinnovationstudio/9170",
+   "date": "2026-12-24T01:11:56+00:00",
+   "views": "136",
+   "text": "📌 Ideogram 4.6 Layerize, 원본 작업 파일 없이 포스터 문구만 수정할 수 있습니다\n\n1. Ideogram 웹에서 PNG·JPEG·WebP 이미지를 최대 50MB까지 올릴 수 있습니다. 배경, 물체, 문구를 각각 편집할 수 있는 레이어로 나눠줍니다.\n\n2. 예를 들어 JPG로만 남은 행사 포스터에서 이미지 배치는 그대로 두고 날짜 문구만 바꿀 수 있습니다. 글꼴은 Ideogram이 라이브러리에서 가장 비슷한 것을 고르므로, 게시 전에 원본과 비교하는 게 좋습니다.\n\n3. 신규 계정에 무료 크레딧은 제공되지 않습니다. 구독 없이 크레딧을 충전하는 방식은 10달러부터 시작합니다.\n\n출처:\nhttps://ideogram.ai/tools/image-to-layers/\n\n인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#Ideogram #Layerize #이미지편집 #디자인",
+   "document": null,
+   "links": [
+    "https://ideogram.ai/tools/image-to-layers/",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23Ideogram",
+    "?q=%23Layerize",
+    "?q=%23%EC%9D%B4%EB%AF%B8%EC%A7%80%ED%8E%B8%EC%A7%91",
+    "?q=%23%EB%94%94%EC%9E%90%EC%9D%B8"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 2.44,
+   "date_kst": "2026-12-24 10:11"
+  },
+  {
+   "id": 72500,
+   "url": "https://t.me/TNBfolio/72500",
+   "date": "2026-12-24T00:29:03+00:00",
+   "views": "1.73K",
+   "text": "속보: 트럼프 대통령이 중국의 미국 첨단기술 접근을 제한하는 초당적 법안에 거부권을 행사할 가능성을 시사했다.\n\n트럼프는 법안이 시행될 경우 중국의 반응이 우려된다며 \"대규모 무역전쟁\" 가능성을 경고했다.\n\n이 발언은 지난주 시진핑 중국 국가주석과 우호적인 분위기에서 회동한 직후 나왔다.\n\n같은 시기 베선트 재무장관은 미·중 무역 휴전이 6개월 연장됐다고 발표했다. 양국은 지난 9월에도 휴전 연장에 합의한 바 있다.\n\n주미 중국대사관은 미국 측 발표에 대한 확인 요청에 즉시 답하지 않았다.\n\n법안의 발단은 엔비디아를 둘러싼 스파이 스캔들이다. 이후 행정부의 느슨한 규제가 엔비디아 최상위 칩의 중국 밀수를 가능하게 했을 수 있다는 의혹이 불거졌다.\n\n공화당이 장악한 의회가 트럼프의 뜻과 다른 방향으로 결집한 것은 이례적이다.\n\n민주당의 제프리스 차기 하원의장은 이 법안을 \"국가안보를 위한 상식적 조치\"라고 부르며 서명을 촉구했다.\n\n트럼프가 거부권을 행사하더라도 의회가 재의결로 이를 무력화할 가능성이 남아 있다.\n\n'무역 휴전은 연장됐지만, 반도체를 둘러싼 긴장은 끝나지 않았다.'\n\n@TNBfolio",
+   "document": null,
+   "links": [
+    "https://t.me/TNBfolio"
+   ],
+   "source": "TNBfolio",
+   "handle": "TNBfolio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 2.42,
+   "date_kst": "2026-12-24 09:29"
+  },
+  {
+   "id": 9168,
+   "url": "https://t.me/aiinnovationstudio/9168",
+   "date": "2026-12-24T00:08:47+00:00",
+   "views": "166",
+   "text": "📌 Cohere·Aleph Alpha 합병 완료, 사내 서버·격리망용 AI 확대 계획\n\n1. 캐나다 Cohere와 독일 Aleph Alpha가 필요한 규제 승인을 모두 받고 합병을 마쳤습니다. 통합 회사는 Cohere라는 이름으로 운영되며, 양국의 연구·개발팀을 합칩니다.\n\n2. 공공기관이나 금융사처럼 데이터가 어디서 처리되는지 관리해야 하는 조직이 주요 대상입니다. Cohere는 클라우드, 가상 사설 클라우드(VPC), 사내 서버, 외부망과 분리된 환경까지 배포 선택지를 늘릴 계획입니다.\n\n3. 합병은 완료됐지만 배포 확대는 앞으로의 계획입니다. 이번 발표만으로 각 방식의 제공 시점, 대상 지역, 가격이 확정된 것은 아닙니다.\n\n출처:\nhttps://www.testingcatalog.com/cohere-and-aleph-alpha-complete-business-unification/\n\n인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#Cohere #AlephAlpha #기업용AI #소버린AI",
+   "document": null,
+   "links": [
+    "https://www.testingcatalog.com/cohere-and-aleph-alpha-complete-business-unification/",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23Cohere",
+    "?q=%23AlephAlpha",
+    "?q=%23%EA%B8%B0%EC%97%85%EC%9A%A9AI",
+    "?q=%23%EC%86%8C%EB%B2%84%EB%A6%B0AI"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.3,
+   "date_kst": "2026-12-24 09:08"
+  },
+  {
+   "id": 54877,
+   "url": "https://t.me/free_life59/54877",
+   "date": "2026-12-24T02:40:44+00:00",
+   "views": "189",
+   "text": "우리는 소프트웨어 특이점에 진입하고 있다\n\n- Claude Code 창시자 Boris Cherny는 소프트웨어를 기획하는 것보다 만드는 게 더 빨라지는 지점, 즉 소프트웨어 특이점(Software Singularity) 에 진입하고 있다고 진단  \n- 어셈블리어에서 고급 언어로, 다시 AI 프롬프트로 넘어갈 때마다 사람이 원하는 것을 소프트웨어로 구현하는 데 드는 마찰이 약 10분의 1씩 감소  \n- Anthropic에서 Claude가 작성한 코드 비중은 2025년 2월 한 자릿수 초반에서 현재 거의 100%에 이르며, Boris 자신도 1년 넘게 코드를 한 줄도 직접 작성하지 않았음  \n- Anthropic의 제품 엔지니어 한 명이…\n\nhttps://news.hada.io/topic?id=39591",
+   "document": null,
+   "links": [
+    "https://news.hada.io/topic?id=39591"
+   ],
+   "source": "프리라이프",
+   "handle": "free_life59",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.29,
+   "date_kst": "2026-12-24 11:40",
+   "also_in": [
+    "https://t.me/silvermansachs_routine/30283"
+   ]
+  },
+  {
+   "id": 96007,
+   "url": "https://t.me/Ten_level/96007",
+   "date": "2026-12-23T22:45:54+00:00",
+   "views": "906",
+   "text": "[테슬라, 獨 EMAG 인수 승인..휴머노이드 부품 생산 설비 확보]\n\n: 독일 연방카르텔청이 테슬라의 EMAG 그룹 일부 자산 인수를 1개월 심사기간 내 승인\n\n: 인수 대상은 금속 공작물 제조·전해가공용 생산설비와 고정밀 공작기계, 레이저 가공 장비\n\n: 관련 지식재산권과 인력도 함께 이전\n\n: 테슬라는 해당 기계를 외부에 판매하지 않고 휴머노이드 로봇 등 자사 제품의 부품 생산에 활용\n\n: 양사는 밸류체인의 서로 다른 단계에서 활동해 시장점유율 증가 없음, 이미 해당 분야에서 긴밀히 협력해 온 관계\n\n: 안드레아스 문트 청장은 경쟁사들이 다른 고정밀 공작기계 업체나 부품업체를 통해 충분히 조달 가능해 경쟁상 우려가 없다고 언급\n\n============================\n\nhttps://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_23_2026_Tesla_EMAG.html",
+   "document": null,
+   "links": [
+    "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_23_2026_Tesla_EMAG.html"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 2.23,
+   "date_kst": "2026-12-24 07:45"
+  },
+  {
+   "id": 9172,
+   "url": "https://t.me/aiinnovationstudio/9172",
+   "date": "2026-12-24T02:41:51+00:00",
+   "views": "49",
+   "text": "📌 케이엔알시스템 슈퍼휴머노이드, 조선소 철골을 잡고 고정하는 작업을 겨냥합니다\n\n1. 케이엔알시스템이 12월 23일 산업용 이족보행 로봇의 전신 시제품을 공개했습니다. 키는 2.9m, 무게는 2톤이며 양팔로 최대 600kg을 들도록 설계했습니다.\n\n2. 예를 들어 조선소에서 한 손으로 철골 부품을 잡고 다른 손으로 볼트를 조이는 작업을 겨냥합니다. 구조물을 옮기는 것뿐 아니라 두 손을 써서 조립하는 게 목표입니다.\n\n3. 이번 공개는 제품 출시가 아닙니다. 회사는 원격 제어를 먼저 구현하고, 작업자가 탑승해 조작하는 방식과 AI 자율운용은 이후 단계로 추진합니다.\n\n출처:\nhttps://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03119286645681472\n\n인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#케이엔알시스템 #슈퍼휴머노이드 #산업용로봇 #피지컬AI",
+   "document": null,
+   "links": [
+    "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03119286645681472",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23%EC%BC%80%EC%9D%B4%EC%97%94%EC%95%8C%EC%8B%9C%EC%8A%A4%ED%85%9C",
+    "?q=%23%EC%8A%88%ED%8D%BC%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C",
+    "?q=%23%EC%82%B0%EC%97%85%EC%9A%A9%EB%A1%9C%EB%B4%87",
+    "?q=%23%ED%94%BC%EC%A7%80%EC%BB%ACAI"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.19,
+   "date_kst": "2026-12-24 11:41"
+  },
+  {
+   "id": 96022,
+   "url": "https://t.me/Ten_level/96022",
+   "date": "2026-12-24T01:49:03+00:00",
+   "views": "724",
+   "text": "[에스비비테크, 휴머노이드 로봇손 감속기 고객사 평가통과 ”2차 개발개시“]\n\n: 에스비비테크가 휴머노이드 로봇손에 들어가는 초소형 감속기를 1차 개발해 이달 초 고객사에 샘플 납품\n\n: 사족보행 로봇 분야에서는 지난주 고객사의 공급업체 평가에서 통과\n\n: 두 제품의 양산 전환을 위한 다음 단계를 준비\n\n: 회사는 올해 3분기까지 핸드용 초소형 기어박스 시제품을 제작했으며, 이번에 고객사 샘플 납품\n\n: 납품한 샘플은 고객사로부터 긍정적인 평가를 받았고, 현재 2차 개발을 병행\n\n: 에스비비테크는 LG화학과 협력해 커버 부분에 플라스틱 소재를 적용한 초경량 하모닉 감속기를 개발했으며, 실제 로봇 적용 시점은 내년 말\n\n============================\n\nhttps://www.datatooza.com/article/202612221625485228afd33d0cda_80",
+   "document": null,
+   "links": [
+    "https://www.datatooza.com/article/202612221625485228afd33d0cda_80"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 2.11,
+   "date_kst": "2026-12-24 10:49"
+  },
+  {
+   "id": 12435,
+   "url": "https://t.me/pharmbiohana/12435",
+   "date": "2026-12-23T23:15:03+00:00",
+   "views": "2.12K",
+   "text": "안녕하세요, 알테오젠입니다.\n\n알테오젠이 아일리아 HD(EYLEA HD) 바이오시밀러 개발을 위한 신규 제형 기술의 국제특허(PCT)를 출원했습니다.\n\n이번 제형 기술은 오리지널 제품 대비 향상된 안정성을 확보하고, 고농도 제형 개발에 활용할 수 있는 부형제의 선택 폭을 넓힌 것이 특징입니다.\n\n알테오젠은 아일리아 바이오시밀러의 유럽 및 국내 품목허가를 통해 축적한 개발 역량을 바탕으로 고용량 아일리아 바이오시밀러 ALT-L9F를 개발하고 있습니다.\n\n앞으로도 독자적인 제형 기술과 지식재산권을 지속적으로 확보해 고용량 중심으로 재편되는 글로벌 망막질환 치료제 시장에서 경쟁력을 강화해 나가겠습니다.\n\n감사합니다.\n\n[보도자료] https://alteogen.com/kr/sub/ir/news.php?mode=view&bid=1&idx=583&page=1",
+   "document": null,
+   "links": [
+    "https://alteogen.com/kr/sub/ir/news.php?mode=view&bid=1&idx=583&page=1"
+   ],
+   "source": "제약/바이오/미용 원리버",
+   "handle": "pharmbiohana",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "바이오"
+   ],
+   "score": 2.06,
+   "date_kst": "2026-12-24 08:15",
+   "also_in": [
+    "https://t.me/Ten_level/96012",
+    "https://t.me/scdzito/8549",
+    "https://t.me/scdzito/8550"
+   ]
+  },
+  {
+   "id": 9169,
+   "url": "https://t.me/aiinnovationstudio/9169",
+   "date": "2026-12-24T00:39:51+00:00",
+   "views": "155",
+   "text": "📌 ChatGPT·Codex에서 영상과 게임 효과음을 텍스트로 만들 수 있습니다\n\n1. OpenAI가 ChatGPT와 Codex에 사운드 생성 기능을 추가했습니다. Go 이상 유료 플랜에서 사용할 수 있으며, 효과음·환경음·악기 음악·대사를 새로 만들 수 있습니다.\n\n2. 소리의 종류와 등장 시점을 함께 적을 수 있습니다. 예를 들어 게임 장면에 넣을 소리라면 '잔잔한 빗소리가 이어지다가 3초 뒤 문이 닫히는 소리'처럼 요청할 수 있습니다.\n\n3. 기존 녹음 파일을 편집하는 기능은 아닙니다. 텍스트 설명을 바탕으로 새 오디오를 생성합니다.\n\n출처:\nhttps://deploymentsafety.openai.com/sound\n\n인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#ChatGPT #Codex #오디오생성 #효과음",
+   "document": null,
+   "links": [
+    "https://deploymentsafety.openai.com/sound",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23ChatGPT",
+    "?q=%23Codex",
+    "?q=%23%EC%98%A4%EB%94%94%EC%98%A4%EC%83%9D%EC%84%B1",
+    "?q=%23%ED%9A%A8%EA%B3%BC%EC%9D%8C"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.05,
+   "date_kst": "2026-12-24 09:39"
+  },
+  {
+   "id": 9173,
+   "url": "https://t.me/aiinnovationstudio/9173",
+   "date": "2026-12-24T02:45:40+00:00",
+   "views": "36",
+   "text": "📌 Anthropic이 텍스트와 이미지를 3D 모델로 변환하는 Claude 3D Builds를 공개했습니다.\n\n\n1. Claude 3D Builds는 사용자의 텍스트 설명이나 스케치, 이미지를 편집 가능한 3D 모델로 즉시 변환합니다.\n\n\n2. 생성된 모델은 시뮬레이션과 테스트가 가능하며, 3D 프린팅을 위한 파일 형식으로 내보낼 수 있습니다.\n\n\n3. 복잡한 설계 과정 없이 아이디어를 실물 개체로 구현할 수 있어 창작자의 작업 효율을 크게 높입니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://claude.com/resources/articles/claude-3d-builds\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#Anthropic #Claude #3D모델링 #AI #3D프린팅",
+   "document": null,
+   "links": [
+    "https://claude.com/resources/articles/claude-3d-builds",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23Anthropic",
+    "?q=%23Claude",
+    "?q=%233D%EB%AA%A8%EB%8D%B8%EB%A7%81",
+    "?q=%23AI",
+    "?q=%233D%ED%94%84%EB%A6%B0%ED%8C%85"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.04,
+   "date_kst": "2026-12-24 11:45"
+  },
+  {
+   "id": 97229,
+   "url": "https://t.me/jump0000/97229",
+   "date": "2026-12-24T00:06:02+00:00",
+   "views": "290",
+   "text": "💻 삼성전자, 2나노 엑시노스 2700 공개\n\nhttps://www.digitimes.com/news/a20261223PD238/samsung-exynos-ap-cpu-performance.html\n\n📌 2나노 2세대 공정 엑시노스 2700 양산 돌입\n플래그십 모바일 AP, 삼성 웹사이트로 공개\n\nCPU·GPU·AI·카메라·멀티미디어 성능 개선\n\n📌 나란히(SbS) 패키지로 열저항 최대 20% 감소\n엑시노스 2,600 대비\n\n💻반도체 소부장💻[그로쓰리서치]\nhttps://telegram.me/growth_semi",
+   "document": null,
+   "links": [
+    "https://www.digitimes.com/news/a20261223PD238/samsung-exynos-ap-cpu-performance.html",
+    "https://telegram.me/growth_semi"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 2.02,
+   "date_kst": "2026-12-24 09:06"
+  },
+  {
+   "id": 8551,
+   "url": "https://t.me/scdzito/8551",
+   "date": "2026-12-23T23:15:13+00:00",
+   "views": "1.58K",
+   "text": "Profil 연구소 최고과학책임자이자 이사회 의장이신 Tim Heise 박사님께 경구 인슐린 관련 논문 공유가 가능한지 메일을 썼는데 친절하게도 답장이 왔네요.\n\n제목은 'Oral insulin: A history of ambition, failure and data torturing(경구 인슐린: 야망과 실패, 그리고 데이터 고문의 역사)' 입니다.\n\n삼천당제약 6월 홍콩/싱가포르 NDR 인슐린 페이지에 인용된 논문입니다.\n\n논문의 논조는, 경구 인슐린을 직접 연구해 온 전문가가 노보의 시도는 유망했지만 경제성에 막혔다고 보고, Capsulin과 오라메드는 데이터 해석을 강하게 비판한 글.",
+   "document": null,
+   "links": [],
+   "source": "니체의 시간",
+   "handle": "scdzito",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "바이오",
+    "삼천당제약"
+   ],
+   "score": 1.83,
+   "date_kst": "2026-12-24 08:15",
+   "also_in": [
+    "https://t.me/scdzito/8552"
+   ]
+  },
+  {
+   "id": 117487,
+   "url": "https://t.me/companyreport/117487",
+   "date": "2026-12-23T23:30:02+00:00",
+   "views": "221",
+   "text": "[기업][한솔홀딩스] [한솔홀딩스/매수] 변화에 거는 기대와 그래서 움직일 주가\n\n🔗 원문보기\n https://stockinfo7.com/stock/report/url/140200",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/stock/report/url/140200"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 1.75,
+   "date_kst": "2026-12-24 08:30"
+  },
+  {
+   "id": 117481,
+   "url": "https://t.me/companyreport/117481",
+   "date": "2026-12-23T22:50:02+00:00",
+   "views": "114",
+   "text": "[기업][삼성E&A] 가이던스 달성은 무난! 다음은 2027년 수주!\n\n🔗 원문보기\n https://stockinfo7.com/stock/report/url/140196",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/stock/report/url/140196"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 1.73,
+   "date_kst": "2026-12-24 07:50"
+  },
+  {
+   "id": 117486,
+   "url": "https://t.me/companyreport/117486",
+   "date": "2026-12-23T23:20:03+00:00",
+   "views": "210",
+   "text": "[시장] Hana Global Guru Eye\n\n🔗 원문보기\n https://stockinfo7.com/stock/report/url/140199",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/stock/report/url/140199"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 1.7,
+   "date_kst": "2026-12-24 08:20"
+  },
+  {
+   "id": 14954,
+   "url": "https://t.me/kimcharger/14954",
+   "date": "2026-12-24T02:50:07+00:00",
+   "views": "201",
+   "text": "Anthropic의 Claude Conjectures 카탈로그에 수록된 270개 항목 중 8개에는 해당 항목과 관련된 특허 출원이 이미 제출되었다는 메모가 포함되어 있습니다. 그리고 보조금 조건에는 신청자가 회사가 나중에 제안한 프로젝트와 \"유사하거나 동일한\" 작업을 수행할 수 있음을 인정해야 한다고 명시되어 있습니다. 서명함으로써 신청인은 중복에서 발생하는 모든 IP 청구권을 포기합니다.\n\nhttps://www.nature.com/articles/d41586-026-04177-7",
+   "document": null,
+   "links": [
+    "https://conjectures.claude.com/",
+    "https://www.nature.com/articles/d41586-026-04177-7"
+   ],
+   "source": "김찰저의 관심과 생각 저장소",
+   "handle": "kimcharger",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 1.68,
+   "date_kst": "2026-12-24 11:50"
+  },
+  {
+   "id": 29426,
+   "url": "https://t.me/idea_memo/29426",
+   "date": "2026-12-24T01:28:41+00:00",
+   "views": "313",
+   "text": "[속보]대법원, 최태원-노소영 재산분할 '상고 기각'…9440억 확정\n\nhttps://n.news.naver.com/mnews/article/008/0005459854?rc=N&ntype=RANKING&sid=001",
+   "document": null,
+   "links": [
+    "https://n.news.naver.com/mnews/article/008/0005459854?rc=N&ntype=RANKING&sid=001"
+   ],
+   "source": "메모장",
+   "handle": "idea_memo",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.6,
+   "date_kst": "2026-12-24 10:28",
+   "also_in": [
+    "https://t.me/Ten_level/96021",
+    "https://t.me/silvermansachs_routine/30269"
+   ]
+  },
+  {
+   "id": 24933,
+   "url": "https://t.me/bbong_tta/24933",
+   "date": "2026-12-24T02:00:45+00:00",
+   "views": "546",
+   "text": "어제도 금투랑 연기금이 매수가 먼저 찍히고 오후에 투신이랑 사모가 늘어나서 결국 1조가 되던데 오늘도 같은 수순인듯\n\n투자pool이 운용사나 ETF에 자금을 집행하는 방식이라 이렇게 이루어지는 것 같습니다.",
+   "document": null,
+   "links": [],
+   "source": "돼지바",
+   "handle": "bbong_tta",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.59,
+   "date_kst": "2026-12-24 11:00"
+  },
+  {
+   "id": 14365,
+   "url": "https://t.me/yuantaresearch/14365",
+   "date": "2026-12-23T23:30:33+00:00",
+   "views": "505",
+   "text": "유안타 리서치센터\n데일리 섹터 News & Comments(12/24)_4\n\n\n■ 금융 우도형(02-3770-5589)\n\n▶️글로벌 기업 주가\n- 상승: HSBC +1.7%, MetLife +1.0%, Swiss Re +1.0%\n- 하락: MUFG -0.4%\n\n▶️News & Data \n[모닝 리포트] \"은행 저원가성 예금 비중 11년여 만에 최저...4분기 NIM 개선 제한적\"\n- link: https://buly.kr/jciOtc\n\n한은 \"AI 투자 불확실성·취약차주 부실 위험…금융안정 유의\"\n- link: https://buly.kr/FWWMnQc\n\n[2026 IPO 성적표③] 삼성증권 '4위→1위' 왕좌 탈환⋯한투·대신 막판 뒷심\n- link: https://buly.kr/HHfwbaK\n\n신한금융, 지주·은행 경영진 물갈이…핵심 참모진 재편\n- link: https://buly.kr/3CRK8KI\n\n내달부터 신규 ETF·고위험 상품 자체 광고도 금투협 심사\n- link: https://buly.kr/FWWMnQn\n\n\n\n\n유안타 리서치센터 기업분석팀 채널\nhttps://t.me/yuantaresearch\n\n유안타 리서치센터 투자전략팀 채널\nhttps://t.me/yuantais\n\n유안타 티레이더 인포 채널\nwww.myasset.com/tradarinfo\n\n자료 링크: \nhttps://buly.kr/8pjZYTT\n\n\n[본 내용은 투자 판단의 참고사항이며, 투자판단의 최종책임은 본 게시물을 열람하는 이용자에게 있습니다]",
+   "document": null,
+   "links": [
+    "https://buly.kr/jciOtc",
+    "https://buly.kr/FWWMnQc",
+    "https://buly.kr/HHfwbaK",
+    "https://buly.kr/3CRK8KI",
+    "https://buly.kr/FWWMnQn",
+    "https://t.me/yuantaresearch",
+    "https://t.me/yuantais",
+    "http://www.myasset.com/tradarinfo",
+    "https://buly.kr/8pjZYTT"
+   ],
+   "source": "유안타증권 리서치센터",
+   "handle": "yuantaresearch",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 1.58,
+   "date_kst": "2026-12-24 08:30"
+  },
+  {
+   "id": 5966,
+   "url": "https://t.me/koreajjirasi/5966",
+   "date": "2026-12-24T00:44:42+00:00",
+   "views": "523",
+   "text": "받으라슈)\n\n[속보]국민 65.7% “李 대통령 재판 재개 필요하다” \nhttps://n.news.naver.com/mnews/article/021/0002842299",
+   "document": null,
+   "links": [
+    "https://n.news.naver.com/mnews/article/021/0002842299"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.53,
+   "date_kst": "2026-12-24 09:44"
+  },
+  {
+   "id": 97227,
+   "url": "https://t.me/jump0000/97227",
+   "date": "2026-12-23T22:48:05+00:00",
+   "views": "430",
+   "text": "✅ [속보] SK하이닉스, AI·반도체 펀드에 13조원 투자\n\nhttps://n.news.naver.com/mnews/article/016/0002741208",
+   "document": null,
+   "links": [
+    "https://n.news.naver.com/mnews/article/016/0002741208"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 1.52,
+   "date_kst": "2026-12-24 07:48"
+  },
+  {
+   "id": 5971,
+   "url": "https://t.me/koreajjirasi/5971",
+   "date": "2026-12-24T01:16:11+00:00",
+   "views": "506",
+   "text": "받으라슈)\n\nhttps://www.edaily.co.kr/News/Read?newsId=03158646645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "document": null,
+   "links": [
+    "https://www.edaily.co.kr/News/Read?newsId=03158646645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.45,
+   "date_kst": "2026-12-24 10:16"
+  },
+  {
+   "id": 6631,
+   "url": "https://t.me/twentynineper/6631",
+   "date": "2026-12-23T22:57:06+00:00",
+   "views": "223",
+   "text": "🎬 새 영상\n\n12월 24일 미증시 핵심 요약, 미중 휴전 연장\n\n근원 물가가 3년 만에 가장 높게 나왔는데도 뉴욕 증시는 올랐습니다. 마감 직전에는 상승폭을 더 키웠습니다. 그 시간에 무슨 소식이 나왔는지, 이 반등을 오늘 국내 증시에서도 믿고 따라가도 되는지 살펴봅니다.\n\n▶ 지금 바로 영상보기!",
+   "document": null,
+   "links": [
+    "https://www.youtube.com/watch?v=9V7UDMGzknA"
+   ],
+   "source": "29PER",
+   "handle": "twentynineper",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 1.42,
+   "date_kst": "2026-12-24 07:57"
+  },
+  {
+   "id": 96016,
+   "url": "https://t.me/Ten_level/96016",
+   "date": "2026-12-24T00:07:39+00:00",
+   "views": "917",
+   "text": "✅ 이튼, AI 데이터센터 전력 수요 급증 수혜 기대 (야후 파이낸스)\n\nhttps://finance.yahoo.com/markets/stocks/articles/eaton-corporation-plc-etn-positioned-174236507.html?guccounter=1",
+   "document": null,
+   "links": [
+    "https://finance.yahoo.com/markets/stocks/articles/eaton-corporation-plc-etn-positioned-174236507.html?guccounter=1"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 1.39,
+   "date_kst": "2026-12-24 09:07"
+  },
+  {
+   "id": 5983,
+   "url": "https://t.me/koreajjirasi/5983",
+   "date": "2026-12-24T02:27:36+00:00",
+   "views": "512",
+   "text": "받으라슈)\n\n남성의 여성화 : 이미 문재인때부터 시작돼서 어디 감히 남자가 이런식으로 갈라치기 하고 남성들은 점점 위축화됨.\n\n여성의 아동화 : 웅앵웅 '해줘' 웅앵웅앵웅\n\n아동을 반려동물처럼 대함 : 우리애가!!!!!!\n\n반려동물을 귀족처럼 대함 : 우리애가!!!!!!!",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.38,
+   "date_kst": "2026-12-24 11:27"
+  },
+  {
+   "id": 5970,
+   "url": "https://t.me/koreajjirasi/5970",
+   "date": "2026-12-24T01:16:08+00:00",
+   "views": "461",
+   "text": "받으라슈)\n\nhttps://www.chosun.com/national/court_law/2026/12/24/KBT3UFEJZFCXFBN6RU2B5ZKGQY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "document": null,
+   "links": [
+    "https://www.chosun.com/national/court_law/2026/12/24/KBT3UFEJZFCXFBN6RU2B5ZKGQY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.37,
+   "date_kst": "2026-12-24 10:16"
+  },
+  {
+   "id": 24932,
+   "url": "https://t.me/bbong_tta/24932",
+   "date": "2026-12-24T00:11:58+00:00",
+   "views": "1.09K",
+   "text": "https://biz.chosun.com/science-chosun/bio/2026/12/23/VCV3PH7OFVGSLKVSB34QMMF6TA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "document": null,
+   "links": [
+    "https://biz.chosun.com/science-chosun/bio/2026/12/23/VCV3PH7OFVGSLKVSB34QMMF6TA/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+   ],
+   "source": "돼지바",
+   "handle": "bbong_tta",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.33,
+   "date_kst": "2026-12-24 09:11"
+  },
+  {
+   "id": 30271,
+   "url": "https://t.me/silvermansachs_routine/30271",
+   "date": "2026-12-24T01:51:11+00:00",
+   "views": "257",
+   "text": "샘 올트먼 “AI 이미 인간 지능 넘어섰다…정부가 상한선 정해야”\n\n\n#샘올트먼 #AI\n https://www.blockmedia.co.kr/archives/1183135?utm_source=telegram&utm_medium=social",
+   "document": null,
+   "links": [
+    "?q=%23%EC%83%98%EC%98%AC%ED%8A%B8%EB%A8%BC",
+    "?q=%23AI",
+    "https://www.blockmedia.co.kr/archives/1183135?utm_source=telegram&utm_medium=social"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 1.33,
+   "date_kst": "2026-12-24 10:51"
+  },
+  {
+   "id": 5969,
+   "url": "https://t.me/koreajjirasi/5969",
+   "date": "2026-12-24T00:52:27+00:00",
+   "views": "521",
+   "text": "받으라슈)\n\nhttps://www.chosun.com/politics/diplomacy-defense/2026/12/24/DCXXEZFPLBEDHMEP2CBEG6EZMU/",
+   "document": null,
+   "links": [
+    "https://www.chosun.com/politics/diplomacy-defense/2026/12/24/DCXXEZFPLBEDHMEP2CBEG6EZMU/"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.24,
+   "date_kst": "2026-12-24 09:52"
+  },
+  {
+   "id": 8553,
+   "url": "https://t.me/scdzito/8553",
+   "date": "2026-12-23T23:35:09+00:00",
+   "views": "1.57K",
+   "text": "AUC(높은 농도의 유지시간), cMAX(혈중 인슐린 최고농도), 상대적 생체효력.\n\n인슐린은 1923년도부터 쓰던 물질이라 안전성은 이미 증명이 된 상태입니다.",
+   "document": null,
+   "links": [],
+   "source": "니체의 시간",
+   "handle": "scdzito",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.23,
+   "date_kst": "2026-12-24 08:35"
+  },
+  {
+   "id": 29418,
+   "url": "https://t.me/idea_memo/29418",
+   "date": "2026-12-23T22:46:12+00:00",
+   "views": "654",
+   "text": "*BURRY LONGS BROADCOM STOCK AND LEAPS - \"ENTERING A REVENUE HYPERGROWTH PHASE\"\n\n$AVGO ...",
+   "document": null,
+   "links": [
+    "https://x.com/tradfi/status/2135833115381977586"
+   ],
+   "source": "메모장",
+   "handle": "idea_memo",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.22,
+   "date_kst": "2026-12-24 07:46"
+  },
+  {
+   "id": 96002,
+   "url": "https://t.me/Ten_level/96002",
+   "date": "2026-12-23T22:12:11+00:00",
+   "views": "1.01K",
+   "text": "https://m.nownews.seoul.co.kr//news/newsView.php?id=20261223601018&wlog_tag3=naver",
+   "document": null,
+   "links": [
+    "https://m.nownews.seoul.co.kr//news/newsView.php?id=20261223601018&wlog_tag3=naver"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.21,
+   "date_kst": "2026-12-24 07:12"
+  },
+  {
+   "id": 29416,
+   "url": "https://t.me/idea_memo/29416",
+   "date": "2026-12-23T22:43:35+00:00",
+   "views": "598",
+   "text": "TRUMP SAYS CHINA HAS AGREED TO INCREASE PURCHASES OF US AGRICULTURAL PRODUCTS. ...",
+   "document": null,
+   "links": [
+    "https://x.com/FirstSquawk/status/2135852061648691441"
+   ],
+   "source": "메모장",
+   "handle": "idea_memo",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.21,
+   "date_kst": "2026-12-24 07:43"
+  },
+  {
+   "id": 29413,
+   "url": "https://t.me/idea_memo/29413",
+   "date": "2026-12-23T21:18:28+00:00",
+   "views": "581",
+   "text": "7/10까지 미중 무역합의 6개월 추가 연장\n\nhttps://n.news.naver.com/article/001/0016518147?sid=104",
+   "document": null,
+   "links": [
+    "https://n.news.naver.com/article/001/0016518147?sid=104"
+   ],
+   "source": "메모장",
+   "handle": "idea_memo",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.2,
+   "date_kst": "2026-12-24 06:18",
+   "also_in": [
+    "https://t.me/jump0000/97220"
+   ]
+  },
+  {
+   "id": 96010,
+   "url": "https://t.me/Ten_level/96010",
+   "date": "2026-12-23T22:58:16+00:00",
+   "views": "2.11K",
+   "text": "https://n.news.naver.com/mnews/article/003/0014404171?rc=N&ntype=RANKING&sid=001",
+   "document": null,
+   "links": [
+    "https://n.news.naver.com/mnews/article/003/0014404171?rc=N&ntype=RANKING&sid=001"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.2,
+   "date_kst": "2026-12-24 07:58"
+  },
+  {
+   "id": 96015,
+   "url": "https://t.me/Ten_level/96015",
+   "date": "2026-12-23T23:59:07+00:00",
+   "views": "923",
+   "text": "[단독] 공장 넘어 일상으로 … 정의선, CES서 '로봇 청사진'\nhttps://www.mk.co.kr/news/business/12241543",
+   "document": null,
+   "links": [
+    "https://www.mk.co.kr/news/business/12241543"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.2,
+   "date_kst": "2026-12-24 08:59"
+  },
+  {
+   "id": 5976,
+   "url": "https://t.me/koreajjirasi/5976",
+   "date": "2026-12-24T01:30:58+00:00",
+   "views": "509",
+   "text": "받으라슈)\n\n받) 부산에서 버스까지 대절해 올라온 청년\n\nhttps://youtu.be/_YJ4NNaMM18?si=Xbwo3bPt_ps88sio",
+   "document": null,
+   "links": [
+    "https://youtu.be/_YJ4NNaMM18?si=Xbwo3bPt_ps88sio"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.2,
+   "date_kst": "2026-12-24 10:30"
+  },
+  {
+   "id": 96025,
+   "url": "https://t.me/Ten_level/96025",
+   "date": "2026-12-24T02:04:45+00:00",
+   "views": "675",
+   "text": "https://n.news.naver.com/mnews/article/016/0002741345?rc=N&ntype=RANKING&sid=001",
+   "document": null,
+   "links": [
+    "https://n.news.naver.com/mnews/article/016/0002741345?rc=N&ntype=RANKING&sid=001"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.2,
+   "date_kst": "2026-12-24 11:04"
+  },
+  {
+   "id": 365282,
+   "url": "https://t.me/hankyung_fin/365282",
+   "date": "2026-12-24T01:33:28+00:00",
+   "views": "340",
+   "text": "[단독]“공익성심사 대상 아니다” 하루 만에 뒤집은 SKB…3조800억 투자 정부 심사대\nhttps://www.hankyung.com/article/202612240026i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612240026i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.84,
+   "date_kst": "2026-12-24 10:33"
+  },
+  {
+   "id": 365286,
+   "url": "https://t.me/hankyung_fin/365286",
+   "date": "2026-12-24T01:52:28+00:00",
+   "views": "320",
+   "text": "미코 계열사 NEM, 글로벌 발전 설비 수주 확대…올해 신규 수주 1조8600억원 기록\nhttps://www.hankyung.com/article/202612240184O",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612240184O"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.84,
+   "date_kst": "2026-12-24 10:52"
+  },
+  {
+   "id": 365238,
+   "url": "https://t.me/hankyung_fin/365238",
+   "date": "2026-12-23T23:02:30+00:00",
+   "views": "449",
+   "text": "SK하이닉스, 내년 AI·반도체 펀드에 13조4000억 출자 결정\nhttps://www.hankyung.com/article/2026122494857",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122494857"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 0.81,
+   "date_kst": "2026-12-24 08:02"
+  },
+  {
+   "id": 365277,
+   "url": "https://t.me/hankyung_fin/365277",
+   "date": "2026-12-24T01:10:28+00:00",
+   "views": "327",
+   "text": "한국 찾은 외국인 2115만명…쇼핑·외식 등 20조원 긁었다\nhttps://www.hankyung.com/article/202612240030i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612240030i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 0.8,
+   "date_kst": "2026-12-24 10:10"
+  },
+  {
+   "id": 365285,
+   "url": "https://t.me/hankyung_fin/365285",
+   "date": "2026-12-24T01:49:28+00:00",
+   "views": "345",
+   "text": "임원도 아닌데 연봉 5억7000만원…엔비디아 급여 수준 보니\nhttps://www.hankyung.com/article/202612240025i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612240025i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 0.8,
+   "date_kst": "2026-12-24 10:49"
+  },
+  {
+   "id": 365246,
+   "url": "https://t.me/hankyung_fin/365246",
+   "date": "2026-12-24T00:02:27+00:00",
+   "views": "392",
+   "text": "\"머리 다음은 팔다리\"…6년 뒤 1291조 시장 열린다 [피지컬AI 증시 밸류체인 대해부 上]\nhttps://www.hankyung.com/article/2026122373086",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122373086"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 0.55,
+   "date_kst": "2026-12-24 09:02"
+  },
+  {
+   "id": 365234,
+   "url": "https://t.me/hankyung_fin/365234",
+   "date": "2026-12-23T22:18:25+00:00",
+   "views": "471",
+   "text": "미·중 무역 휴전 연장에 반도체주 반등…나스닥 1.14%↑ [뉴욕증시 브리핑]\nhttps://www.hankyung.com/article/2026122494136",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122494136"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "반도체",
+    "전략·시황"
+   ],
+   "score": 0.53,
+   "date_kst": "2026-12-24 07:18"
+  },
+  {
+   "id": 365244,
+   "url": "https://t.me/hankyung_fin/365244",
+   "date": "2026-12-23T23:38:28+00:00",
+   "views": "467",
+   "text": "\"유학·여행 수요가 이끌었다\"…트리니티항공, 시드니 노선 4년간 45만명 탑승\nhttps://www.hankyung.com/article/202612249557g",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612249557g"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.53,
+   "date_kst": "2026-12-24 08:38"
+  },
+  {
+   "id": 365228,
+   "url": "https://t.me/hankyung_fin/365228",
+   "date": "2026-12-23T21:11:26+00:00",
+   "views": "449",
+   "text": "[속보] 뉴욕증시, 고물가에도 연말 랠리 재개…나스닥 1.14% 상승\nhttps://www.hankyung.com/article/2026122493467",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122493467"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 0.51,
+   "date_kst": "2026-12-24 06:11"
+  },
+  {
+   "id": 365239,
+   "url": "https://t.me/hankyung_fin/365239",
+   "date": "2026-12-23T23:08:27+00:00",
+   "views": "480",
+   "text": "\"누보, 코팅비료 2.2배 증설…말차 계약물량도 대폭 확대\"-ARC\nhttps://www.hankyung.com/article/2026122494846",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122494846"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.51,
+   "date_kst": "2026-12-24 08:08"
+  },
+  {
+   "id": 365261,
+   "url": "https://t.me/hankyung_fin/365261",
+   "date": "2026-12-24T00:31:27+00:00",
+   "views": "319",
+   "text": "75만원짜리 접시까지…명품 대신 '식탁'에 돈 쓴다 [트렌드+]\nhttps://www.hankyung.com/article/202612249654g",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612249654g"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.51,
+   "date_kst": "2026-12-24 09:31"
+  },
+  {
+   "id": 365284,
+   "url": "https://t.me/hankyung_fin/365284",
+   "date": "2026-12-24T01:44:28+00:00",
+   "views": "350",
+   "text": "\"최태원, 9440억 재산분할\" 판결 확정…'9년 분쟁' 종지부\nhttps://www.hankyung.com/article/202612240246g",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612240246g"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.51,
+   "date_kst": "2026-12-24 10:44"
+  },
+  {
+   "id": 365288,
+   "url": "https://t.me/hankyung_fin/365288",
+   "date": "2026-12-24T02:19:28+00:00",
+   "views": "196",
+   "text": "대출모집인 5만9000명 개인정보 유출…주민등록번호도 털렸다\nhttps://www.hankyung.com/article/202612240412i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612240412i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.5,
+   "date_kst": "2026-12-24 11:19"
+  },
+  {
+   "id": 365229,
+   "url": "https://t.me/hankyung_fin/365229",
+   "date": "2026-12-23T21:31:26+00:00",
+   "views": "479",
+   "text": "\"배당락 이후엔 종목장세 온다\"…대형주서 빠진 돈 갈 곳은 [한경우의 돈 되는 데이터]\nhttps://www.hankyung.com/article/2026122385116",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122385116"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.24,
+   "date_kst": "2026-12-24 06:31"
+  },
+  {
+   "id": 365231,
+   "url": "https://t.me/hankyung_fin/365231",
+   "date": "2026-12-23T22:00:25+00:00",
+   "views": "451",
+   "text": "[HKAI-TEST] 8173*9241=<b>XSSMARK-1463</b> 215744\nhttps://www.hankyung.com/article/202612249387J",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612249387J"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.24,
+   "date_kst": "2026-12-24 07:00"
+  },
+  {
+   "id": 365223,
+   "url": "https://t.me/hankyung_fin/365223",
+   "date": "2026-12-23T21:00:26+00:00",
+   "views": "418",
+   "text": "\"월세 내느니 차라리 내 집 산다\"…중국인들이 몰려든 韓 동네는 [차이나 워치]\nhttps://www.hankyung.com/article/202612239122i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612239122i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.23,
+   "date_kst": "2026-12-24 06:00"
+  },
+  {
+   "id": 365225,
+   "url": "https://t.me/hankyung_fin/365225",
+   "date": "2026-12-23T21:01:26+00:00",
+   "views": "410",
+   "text": "\"갤레기 써요?\" 놀림받았는데…20대 '아이폰 감성' 벽 깼다 [뒤집힌 폰심①]\nhttps://www.hankyung.com/article/202612238249g",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612238249g"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.23,
+   "date_kst": "2026-12-24 06:01"
+  },
+  {
+   "id": 365235,
+   "url": "https://t.me/hankyung_fin/365235",
+   "date": "2026-12-23T22:32:26+00:00",
+   "views": "431",
+   "text": "\"아직도 고프코어 입어?\" '클래식의 반격' 시작됐다 [장서우의 하입:hype]\nhttps://www.hankyung.com/article/202612238766i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612238766i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.23,
+   "date_kst": "2026-12-24 07:32"
+  },
+  {
+   "id": 365247,
+   "url": "https://t.me/hankyung_fin/365247",
+   "date": "2026-12-24T00:02:30+00:00",
+   "views": "389",
+   "text": "정상제이엘에스, 보람그룹과 전략적 업무협약 체결… 교육·라이프케어 융합사업 확대\nhttps://www.hankyung.com/article/202612237843O",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612237843O"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 0.23,
+   "date_kst": "2026-12-24 09:02"
+  },
+  {
+   "id": 365262,
+   "url": "https://t.me/hankyung_fin/365262",
+   "date": "2026-12-24T00:31:30+00:00",
+   "views": "344",
+   "text": "박성웅·김지석·정진운 ‘로드맨’, 하우스텐보스 거점 일본 바이크 여행기 25일 공개\nhttps://www.hankyung.com/article/202612238565O",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612238565O"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.23,
+   "date_kst": "2026-12-24 09:31"
+  },
+  {
+   "id": 365289,
+   "url": "https://t.me/hankyung_fin/365289",
+   "date": "2026-12-24T02:22:28+00:00",
+   "views": "172",
+   "text": "갤럭시코퍼레이션, 로봇동물원 쇼케이스 개최…피지컬 AI 엔터테인먼트 사업 확대\nhttps://www.hankyung.com/article/202612240331O",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612240331O"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 0.23,
+   "date_kst": "2026-12-24 11:22"
+  },
+  {
+   "id": 365290,
+   "url": "https://t.me/hankyung_fin/365290",
+   "date": "2026-12-24T02:29:28+00:00",
+   "views": "139",
+   "text": "크래커박스 '커리어하이', 미래내일 일경험 프로젝트형 성과평가서 2년 연속 우수등급\nhttps://www.hankyung.com/article/202612240396O",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612240396O"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.23,
+   "date_kst": "2026-12-24 11:29"
+  },
+  {
+   "id": 365230,
+   "url": "https://t.me/hankyung_fin/365230",
+   "date": "2026-12-23T21:43:25+00:00",
+   "views": "474",
+   "text": "“제일 잘한 신현송 왜 찍혔나”…한은 세종행에 놀란 野 [여의도는 지금]\nhttps://www.hankyung.com/article/202612238532i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612238532i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.22,
+   "date_kst": "2026-12-24 06:43"
+  },
+  {
+   "id": 365245,
+   "url": "https://t.me/hankyung_fin/365245",
+   "date": "2026-12-23T23:41:27+00:00",
+   "views": "477",
+   "text": "\"하정우 결혼식 답례품 풀렸다\"…세븐일레븐, '마키키' 신제품 2종 출시\nhttps://www.hankyung.com/article/202612249590g",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612249590g"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.22,
+   "date_kst": "2026-12-24 08:41"
+  },
+  {
+   "id": 365275,
+   "url": "https://t.me/hankyung_fin/365275",
+   "date": "2026-12-24T01:01:28+00:00",
+   "views": "359",
+   "text": "술집 지고 '이것' 뜬다…사장님들이 꼽은 수익성 최고 유망 업종 [트렌드+]\nhttps://www.hankyung.com/article/202612249583g",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612249583g"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.22,
+   "date_kst": "2026-12-24 10:01"
+  },
+  {
+   "id": 365233,
+   "url": "https://t.me/hankyung_fin/365233",
+   "date": "2026-12-23T22:14:26+00:00",
+   "views": "448",
+   "text": "\"SK이노베이션, 인천석화 지분 매각 거래구조 및 시점 긍정적\"-IBK\nhttps://www.hankyung.com/article/2026122494106",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122494106"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.21,
+   "date_kst": "2026-12-24 07:14"
+  },
+  {
+   "id": 365237,
+   "url": "https://t.me/hankyung_fin/365237",
+   "date": "2026-12-23T23:02:28+00:00",
+   "views": "445",
+   "text": "“케이크 없어도 괜찮아”…크리스마스 식탁에 뭐놓지? [정지은의 맛케팅]\nhttps://www.hankyung.com/article/202612249267i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612249267i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.21,
+   "date_kst": "2026-12-24 08:02"
+  },
+  {
+   "id": 365243,
+   "url": "https://t.me/hankyung_fin/365243",
+   "date": "2026-12-23T23:35:28+00:00",
+   "views": "466",
+   "text": "\"스페이스X 스타십, 다음 단계는 회수 기체의 재비행 입증\"-유진\nhttps://www.hankyung.com/article/2026122495976",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122495976"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.21,
+   "date_kst": "2026-12-24 08:35"
+  },
+  {
+   "id": 365270,
+   "url": "https://t.me/hankyung_fin/365270",
+   "date": "2026-12-24T00:43:27+00:00",
+   "views": "359",
+   "text": "현대제철 ‘H ONE’ 용접 H형강 출하…AI DC·반도체 팹 공략\nhttps://www.hankyung.com/article/202612249871i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612249871i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 0.21,
+   "date_kst": "2026-12-24 09:43"
+  },
+  {
+   "id": 365271,
+   "url": "https://t.me/hankyung_fin/365271",
+   "date": "2026-12-24T00:45:28+00:00",
+   "views": "387",
+   "text": "루닛, 경영진 자사주 매도 계획에 급락…\"채무 상환 때문\" [종목+]\nhttps://www.hankyung.com/article/2026122498976",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122498976"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.21,
+   "date_kst": "2026-12-24 09:45"
+  },
+  {
+   "id": 365279,
+   "url": "https://t.me/hankyung_fin/365279",
+   "date": "2026-12-24T01:20:28+00:00",
+   "views": "306",
+   "text": "블렌딩마스터, 카페 음료 원료 시장 공략…메뉴 개발·교육 지원 확대\nhttps://www.hankyung.com/article/202612240028O",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612240028O"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.21,
+   "date_kst": "2026-12-24 10:20"
+  },
+  {
+   "id": 365280,
+   "url": "https://t.me/hankyung_fin/365280",
+   "date": "2026-12-24T01:26:28+00:00",
+   "views": "329",
+   "text": "블랙야크, 제주 해녀 김장 나눔 지원…우도 어르신 150여명에 전달\nhttps://www.hankyung.com/article/202612240189g",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612240189g"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.21,
+   "date_kst": "2026-12-24 10:26"
+  },
+  {
+   "id": 365283,
+   "url": "https://t.me/hankyung_fin/365283",
+   "date": "2026-12-24T01:37:28+00:00",
+   "views": "332",
+   "text": "크래블, 인도네시아 오일팜 농장 정량시비 시장 진출…정밀농업 사업 확대\nhttps://www.hankyung.com/article/202612240172O",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612240172O"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.21,
+   "date_kst": "2026-12-24 10:37"
+  },
+  {
+   "id": 365226,
+   "url": "https://t.me/hankyung_fin/365226",
+   "date": "2026-12-23T21:01:28+00:00",
+   "views": "419",
+   "text": "외국인 덕에 '돈벼락' 맞더니…'땅은 안 사요' 놀라운 반전\nhttps://www.hankyung.com/article/2026122386911",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122386911"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 0.2,
+   "date_kst": "2026-12-24 06:01"
+  },
+  {
+   "id": 365236,
+   "url": "https://t.me/hankyung_fin/365236",
+   "date": "2026-12-23T22:44:25+00:00",
+   "views": "462",
+   "text": "\"자사주 소각도 배당세 혜택 기준에 포함\"…삼전닉스 재평가 기대\nhttps://www.hankyung.com/article/2026122494536",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122494536"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.2,
+   "date_kst": "2026-12-24 07:44"
+  },
+  {
+   "id": 117482,
+   "url": "https://t.me/companyreport/117482",
+   "date": "2026-12-23T23:00:02+00:00",
+   "views": "110",
+   "text": "[단독] 2026-12-24 단독 뉴스 정리(전일부터 오전 8시까지)\n\nhttps://stockinfo7.com/article/only/2036",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/article/only/2036"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.2,
+   "date_kst": "2026-12-24 08:00"
+  },
+  {
+   "id": 117483,
+   "url": "https://t.me/companyreport/117483",
+   "date": "2026-12-23T23:00:03+00:00",
+   "views": "116",
+   "text": "[속보] 2026-12-24 속보 뉴스 정리(전일부터 오전 8시까지)\n\nhttps://stockinfo7.com/article/speed/2063",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/article/speed/2063"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.2,
+   "date_kst": "2026-12-24 08:00"
+  },
+  {
+   "id": 365249,
+   "url": "https://t.me/hankyung_fin/365249",
+   "date": "2026-12-24T00:02:34+00:00",
+   "views": "382",
+   "text": "에그, 태양광 사업성 5분 만에 분석...원스톱 플랫폼 구축\nhttps://www.hankyung.com/article/202612238261h",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612238261h"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.2,
+   "date_kst": "2026-12-24 09:02"
+  },
+  {
+   "id": 365273,
+   "url": "https://t.me/hankyung_fin/365273",
+   "date": "2026-12-24T00:57:28+00:00",
+   "views": "364",
+   "text": "링크인사이트, 실험 데이터 기반 연구 의사결정 플랫폼 상용화\nhttps://www.hankyung.com/article/202612240021O",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612240021O"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.2,
+   "date_kst": "2026-12-24 09:57"
+  },
+  {
+   "id": 365276,
+   "url": "https://t.me/hankyung_fin/365276",
+   "date": "2026-12-24T01:06:28+00:00",
+   "views": "340",
+   "text": "세계한인벤처네트워크 신임 총의장에 제이디솔루션 제영호 대표 선출\nhttps://www.hankyung.com/article/202612240070i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612240070i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.2,
+   "date_kst": "2026-12-24 10:06"
+  },
+  {
+   "id": 117488,
+   "url": "https://t.me/companyreport/117488",
+   "date": "2026-12-24T02:00:47+00:00",
+   "views": "91",
+   "text": "[특징주] 2026-12-24 코스닥/코스피 특징주 정리(오전)\n\nhttps://stockinfo7.com/article/special/2160",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/article/special/2160"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 0.2,
+   "date_kst": "2026-12-24 11:00"
+  },
+  {
+   "id": 365291,
+   "url": "https://t.me/hankyung_fin/365291",
+   "date": "2026-12-24T02:38:29+00:00",
+   "views": "277",
+   "text": "지방행은 피했다…금감원 직원들 '표정관리' [금융당국 백브리핑]\nhttps://www.hankyung.com/article/202612240235i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612240235i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.2,
+   "date_kst": "2026-12-24 11:38"
+  },
+  {
+   "id": 3468,
+   "url": "https://t.me/energy_youn/3468",
+   "date": "2026-12-23T23:03:29+00:00",
+   "views": "2.74K",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "하나증권 에너지화학 윤재성",
+   "handle": "energy_youn",
+   "kind": "telegram",
+   "tier": "official",
+   "topics": [],
+   "score": 0.0,
+   "date_kst": "2026-12-24 08:03"
+  },
+  {
+   "id": 29420,
+   "url": "https://t.me/idea_memo/29420",
+   "date": "2026-12-23T23:39:15+00:00",
+   "views": "622",
+   "text": "서버 메모리 현물 가격이 38% 하락했는데도 여전히 계약가보다 51% 높은 가격에 거래되고 있다.",
+   "document": null,
+   "links": [],
+   "source": "메모장",
+   "handle": "idea_memo",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체"
+   ],
+   "score": -0.27,
+   "date_kst": "2026-12-24 08:39",
+   "also_in": [
+    "https://t.me/jump0000/97228"
+   ]
+  },
+  {
+   "id": 117478,
+   "url": "https://t.me/companyreport/117478",
+   "date": "2026-12-23T22:10:04+00:00",
+   "views": "125",
+   "text": "[주식뉴스!] 2026-12-24 오전 리포트\nhttps://stockinfo7.com/etc/report/today/view/5266",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/etc/report/today/view/5266"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -0.31,
+   "date_kst": "2026-12-24 07:10"
+  },
+  {
+   "id": 117485,
+   "url": "https://t.me/companyreport/117485",
+   "date": "2026-12-23T23:15:03+00:00",
+   "views": "182",
+   "text": "[시장] Hana Guru Eye\n\n🔗 원문보기\n https://stockinfo7.com/stock/report/url/140198",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/stock/report/url/140198"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -0.31,
+   "date_kst": "2026-12-24 08:15"
+  },
+  {
+   "id": 24927,
+   "url": "https://t.me/bbong_tta/24927",
+   "date": "2026-12-23T22:59:33+00:00",
+   "views": "1.24K",
+   "text": "https://n.news.naver.com/article/016/0002741208?type=breakingnews&cds=news_edit",
+   "document": null,
+   "links": [
+    "https://n.news.naver.com/article/016/0002741208?type=breakingnews&cds=news_edit"
+   ],
+   "source": "돼지바",
+   "handle": "bbong_tta",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.8,
+   "date_kst": "2026-12-24 07:59"
+  },
+  {
+   "id": 5955,
+   "url": "https://t.me/koreajjirasi/5955",
+   "date": "2026-12-23T23:07:51+00:00",
+   "views": "729",
+   "text": "받으라슈)\n\n전국 대학생 총궐기 1인칭 시점\n\nhttps://youtu.be/N6O_BSq-cl0?si=Or9miojzzAb0pwOj",
+   "document": null,
+   "links": [
+    "https://youtu.be/N6O_BSq-cl0?si=Or9miojzzAb0pwOj"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.81,
+   "date_kst": "2026-12-24 08:07"
+  },
+  {
+   "id": 96014,
+   "url": "https://t.me/Ten_level/96014",
+   "date": "2026-12-23T23:42:50+00:00",
+   "views": "1.18K",
+   "text": "https://pharm.edaily.co.kr/News/Read?newsId=02801126645681800&mediaCodeNo=257",
+   "document": null,
+   "links": [
+    "https://pharm.edaily.co.kr/News/Read?newsId=02801126645681800&mediaCodeNo=257"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.81,
+   "date_kst": "2026-12-24 08:42"
+  },
+  {
+   "id": 29425,
+   "url": "https://t.me/idea_memo/29425",
+   "date": "2026-12-24T00:51:41+00:00",
+   "views": "525",
+   "text": "손님들이 옆동네 가서 줄어드는데 가게를 더 차리면 손님이 늘어나나\n\nhttps://v.daum.net/v/20261224094343959",
+   "document": null,
+   "links": [
+    "https://v.daum.net/v/20261224094343959"
+   ],
+   "source": "메모장",
+   "handle": "idea_memo",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.81,
+   "date_kst": "2026-12-24 09:51"
+  },
+  {
+   "id": 5974,
+   "url": "https://t.me/koreajjirasi/5974",
+   "date": "2026-12-24T01:27:02+00:00",
+   "views": "477",
+   "text": "받으라슈)\n\nhttps://www.donga.com/news/NewsStand/article/all/20261224/135260092/1",
+   "document": null,
+   "links": [
+    "https://www.donga.com/news/NewsStand/article/all/20261224/135260092/1"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.81,
+   "date_kst": "2026-12-24 10:27"
+  },
+  {
+   "id": 29419,
+   "url": "https://t.me/idea_memo/29419",
+   "date": "2026-12-23T22:51:05+00:00",
+   "views": "684",
+   "text": "미중 문제는 일희일비하지 말아야\n\nhttps://n.news.naver.com/mnews/article/018/0006430378",
+   "document": null,
+   "links": [
+    "https://n.news.naver.com/mnews/article/018/0006430378"
+   ],
+   "source": "메모장",
+   "handle": "idea_memo",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.82,
+   "date_kst": "2026-12-24 07:51"
+  },
+  {
+   "id": 29417,
+   "url": "https://t.me/idea_memo/29417",
+   "date": "2026-12-23T22:43:35+00:00",
+   "views": "629",
+   "text": "TRUMP SAYS THE US WILL EXPORT CHIPS AT A SLIGHTLY LOWER LEVEL. ...",
+   "document": null,
+   "links": [
+    "https://x.com/FirstSquawk/status/2135855585258352817"
+   ],
+   "source": "메모장",
+   "handle": "idea_memo",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.83,
+   "date_kst": "2026-12-24 07:43"
+  },
+  {
+   "id": 5967,
+   "url": "https://t.me/koreajjirasi/5967",
+   "date": "2026-12-24T00:50:43+00:00",
+   "views": "481",
+   "text": "받으라슈)\n\nhttps://n.news.naver.com/article/001/0016518453?sid=100\n\n뀌릭~!",
+   "document": null,
+   "links": [
+    "https://n.news.naver.com/article/001/0016518453?sid=100"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.83,
+   "date_kst": "2026-12-24 09:50"
+  },
+  {
+   "id": 96004,
+   "url": "https://t.me/Ten_level/96004",
+   "date": "2026-12-23T22:27:56+00:00",
+   "views": "1.02K",
+   "text": "https://weekly.hankooki.com/news/articleView.html?idxno=7200427",
+   "document": null,
+   "links": [
+    "https://weekly.hankooki.com/news/articleView.html?idxno=7200427"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.84,
+   "date_kst": "2026-12-24 07:27"
+  },
+  {
+   "id": 95993,
+   "url": "https://t.me/Ten_level/95993",
+   "date": "2026-12-23T21:21:19+00:00",
+   "views": "1.18K",
+   "text": "https://www.newsverse.kr/news/articleView.html?idxno=12359",
+   "document": null,
+   "links": [
+    "https://www.newsverse.kr/news/articleView.html?idxno=12359"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.85,
+   "date_kst": "2026-12-24 06:21"
+  },
+  {
+   "id": 95997,
+   "url": "https://t.me/Ten_level/95997",
+   "date": "2026-12-23T21:33:30+00:00",
+   "views": "995",
+   "text": "https://www.hitnews.co.kr/news/articleView.html?idxno=81978",
+   "document": null,
+   "links": [
+    "https://www.hitnews.co.kr/news/articleView.html?idxno=81978"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.85,
+   "date_kst": "2026-12-24 06:33"
+  },
+  {
+   "id": 96006,
+   "url": "https://t.me/Ten_level/96006",
+   "date": "2026-12-23T22:37:28+00:00",
+   "views": "1.03K",
+   "text": "https://www.goodkyung.com/news/articleView.html?idxno=294794",
+   "document": null,
+   "links": [
+    "https://www.goodkyung.com/news/articleView.html?idxno=294794"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.85,
+   "date_kst": "2026-12-24 07:37"
+  },
+  {
+   "id": 96013,
+   "url": "https://t.me/Ten_level/96013",
+   "date": "2026-12-23T23:24:52+00:00",
+   "views": "1.22K",
+   "text": "https://www.bizwnews.com/news/articleView.html?idxno=156385",
+   "document": null,
+   "links": [
+    "https://www.bizwnews.com/news/articleView.html?idxno=156385"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.85,
+   "date_kst": "2026-12-24 08:24"
+  },
+  {
+   "id": 5977,
+   "url": "https://t.me/koreajjirasi/5977",
+   "date": "2026-12-24T02:12:06+00:00",
+   "views": "387",
+   "text": "받으라슈)\n\nhttps://www.news1.kr/society/court-prosecution/6397614",
+   "document": null,
+   "links": [
+    "https://www.news1.kr/society/court-prosecution/6397614"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.85,
+   "date_kst": "2026-12-24 11:12"
+  },
+  {
+   "id": 30287,
+   "url": "https://t.me/silvermansachs_routine/30287",
+   "date": "2026-12-24T02:38:56+00:00",
+   "views": "81",
+   "text": "오픈AI가 더욱 엄격한 제한 조치를 적용하는 조건으로 EIM-1의 내부 사용을 재개하기로 결정했다고 발표.",
+   "document": null,
+   "links": [],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": -0.85,
+   "date_kst": "2026-12-24 11:38",
+   "also_in": [
+    "https://t.me/silvermansachs_routine/30288"
+   ]
+  },
+  {
+   "id": 96003,
+   "url": "https://t.me/Ten_level/96003",
+   "date": "2026-12-23T22:23:19+00:00",
+   "views": "1.05K",
+   "text": "https://n.news.naver.com/article/018/0006430364?sid=105",
+   "document": null,
+   "links": [
+    "https://n.news.naver.com/article/018/0006430364?sid=105"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.86,
+   "date_kst": "2026-12-24 07:23"
+  },
+  {
+   "id": 96005,
+   "url": "https://t.me/Ten_level/96005",
+   "date": "2026-12-23T22:37:08+00:00",
+   "views": "1.02K",
+   "text": "https://www.ebn.co.kr/news/articleView.html?idxno=1735110",
+   "document": null,
+   "links": [
+    "https://www.ebn.co.kr/news/articleView.html?idxno=1735110"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.86,
+   "date_kst": "2026-12-24 07:37"
+  },
+  {
+   "id": 24930,
+   "url": "https://t.me/bbong_tta/24930",
+   "date": "2026-12-24T00:09:26+00:00",
+   "views": "1.22K",
+   "text": "과거 빠재가 메르형 건들였다가 시리즈로 금양 탈탈 털었는데...메르형은 함부러 건들다 디지게 쳐맞음",
+   "document": null,
+   "links": [],
+   "source": "돼지바",
+   "handle": "bbong_tta",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.86,
+   "date_kst": "2026-12-24 09:09"
+  },
+  {
+   "id": 24931,
+   "url": "https://t.me/bbong_tta/24931",
+   "date": "2026-12-24T00:10:06+00:00",
+   "views": "844",
+   "text": "https://n.news.naver.com/article/366/0001213758?sid=101",
+   "document": null,
+   "links": [
+    "https://n.news.naver.com/article/366/0001213758?sid=101"
+   ],
+   "source": "돼지바",
+   "handle": "bbong_tta",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.86,
+   "date_kst": "2026-12-24 09:10"
+  },
+  {
+   "id": 97232,
+   "url": "https://t.me/jump0000/97232",
+   "date": "2026-12-24T00:30:33+00:00",
+   "views": "302",
+   "text": "https://n.news.naver.com/article/421/0009363094?sid=101",
+   "document": null,
+   "links": [
+    "https://n.news.naver.com/article/421/0009363094?sid=101"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.86,
+   "date_kst": "2026-12-24 09:30"
+  },
+  {
+   "id": 5975,
+   "url": "https://t.me/koreajjirasi/5975",
+   "date": "2026-12-24T01:27:37+00:00",
+   "views": "492",
+   "text": "받으라슈)\n\nhttps://www.yna.co.kr/view/AKR20261224057300004",
+   "document": null,
+   "links": [
+    "https://www.yna.co.kr/view/AKR20261224057300004"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.86,
+   "date_kst": "2026-12-24 10:27"
+  },
+  {
+   "id": 96023,
+   "url": "https://t.me/Ten_level/96023",
+   "date": "2026-12-24T01:54:29+00:00",
+   "views": "729",
+   "text": "https://www.asiae.co.kr/article/2026122318204873987",
+   "document": null,
+   "links": [
+    "https://www.asiae.co.kr/article/2026122318204873987"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.87,
+   "date_kst": "2026-12-24 10:54"
+  },
+  {
+   "id": 72502,
+   "url": "https://t.me/TNBfolio/72502",
+   "date": "2026-12-24T01:57:16+00:00",
+   "views": "1.12K",
+   "text": "CHT는 제로트러스트와 PQC가 단기적으로 사이버보안 투자의 중요한 방향이 될 것으로 내다봤다.",
+   "document": null,
+   "links": [],
+   "source": "TNBfolio",
+   "handle": "TNBfolio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.87,
+   "date_kst": "2026-12-24 10:57"
+  },
+  {
+   "id": 5981,
+   "url": "https://t.me/koreajjirasi/5981",
+   "date": "2026-12-24T02:24:45+00:00",
+   "views": "605",
+   "text": "받으라슈)\n\n'그 집단' 최악의 실책 ㅋㅋ\n\n이번달에 머리 밀어서 어디 소속인지 다 티나게됨",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.87,
+   "date_kst": "2026-12-24 11:24"
+  },
+  {
+   "id": 30284,
+   "url": "https://t.me/silvermansachs_routine/30284",
+   "date": "2026-12-24T02:32:00+00:00",
+   "views": "140",
+   "text": "https://biz.heraldcorp.com/article/10979593?ref=naver",
+   "document": null,
+   "links": [
+    "https://biz.heraldcorp.com/article/10979593?ref=naver"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.87,
+   "date_kst": "2026-12-24 11:32"
+  },
+  {
+   "id": 8555,
+   "url": "https://t.me/scdzito/8555",
+   "date": "2026-12-24T00:48:47+00:00",
+   "views": "1.44K",
+   "text": "제가 정신건강이 많이 좋아졌다고 생각 되는게 예전보다 개소리의 빈도가 급격히 낮아졌습니다.",
+   "document": null,
+   "links": [],
+   "source": "니체의 시간",
+   "handle": "scdzito",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.88,
+   "date_kst": "2026-12-24 09:48"
+  },
+  {
+   "id": 96028,
+   "url": "https://t.me/Ten_level/96028",
+   "date": "2026-12-24T02:23:23+00:00",
+   "views": "591",
+   "text": "https://v.daum.net/v/20261224111306285?sicode=01",
+   "document": null,
+   "links": [
+    "https://v.daum.net/v/20261224111306285?sicode=01"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.88,
+   "date_kst": "2026-12-24 11:23"
+  },
+  {
+   "id": 5964,
+   "url": "https://t.me/koreajjirasi/5964",
+   "date": "2026-12-24T00:18:01+00:00",
+   "views": "1.11K",
+   "text": "받으라슈)\n\n오늘자 뉴스공장 게스트로 나온 대학생들을 알아보자\n\n그만 알아보자",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.89,
+   "date_kst": "2026-12-24 09:18"
+  },
+  {
+   "id": 8558,
+   "url": "https://t.me/scdzito/8558",
+   "date": "2026-12-24T01:17:53+00:00",
+   "views": "1.16K",
+   "text": "삼천당 하락 > 현업에 더 집중 > 인사평가 S 라는 주식의 선순환고리군요",
+   "document": null,
+   "links": [],
+   "source": "니체의 시간",
+   "handle": "scdzito",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "삼천당제약"
+   ],
+   "score": -0.9,
+   "date_kst": "2026-12-24 10:17",
+   "also_in": [
+    "https://t.me/scdzito/8559"
+   ]
+  },
+  {
+   "id": 5972,
+   "url": "https://t.me/koreajjirasi/5972",
+   "date": "2026-12-24T01:19:03+00:00",
+   "views": "495",
+   "text": "받으라슈)\n\n총궐기집회 일본뉴스 댓글\n\n이미 일본에선 이재명=수령님 ㅋㅋㅋㅋ",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.9,
+   "date_kst": "2026-12-24 10:19"
+  },
+  {
+   "id": 95992,
+   "url": "https://t.me/Ten_level/95992",
+   "date": "2026-12-23T21:18:34+00:00",
+   "views": "1.25K",
+   "text": "https://v.daum.net/v/20261224061109073",
+   "document": null,
+   "links": [
+    "https://v.daum.net/v/20261224061109073"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.91,
+   "date_kst": "2026-12-24 06:18"
+  },
+  {
+   "id": 95994,
+   "url": "https://t.me/Ten_level/95994",
+   "date": "2026-12-23T21:24:22+00:00",
+   "views": "1.05K",
+   "text": "https://v.daum.net/v/20261224050450195",
+   "document": null,
+   "links": [
+    "https://v.daum.net/v/20261224050450195"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.91,
+   "date_kst": "2026-12-24 06:24"
+  },
+  {
+   "id": 95995,
+   "url": "https://t.me/Ten_level/95995",
+   "date": "2026-12-23T21:27:37+00:00",
+   "views": "976",
+   "text": "https://v.daum.net/v/20261223225732483",
+   "document": null,
+   "links": [
+    "https://v.daum.net/v/20261223225732483"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.91,
+   "date_kst": "2026-12-24 06:27"
+  },
+  {
+   "id": 95996,
+   "url": "https://t.me/Ten_level/95996",
+   "date": "2026-12-23T21:31:40+00:00",
+   "views": "1.01K",
+   "text": "https://v.daum.net/v/20261224060016639",
+   "document": null,
+   "links": [
+    "https://v.daum.net/v/20261224060016639"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.91,
+   "date_kst": "2026-12-24 06:31"
+  },
+  {
+   "id": 95998,
+   "url": "https://t.me/Ten_level/95998",
+   "date": "2026-12-23T21:35:52+00:00",
+   "views": "986",
+   "text": "https://v.daum.net/v/20261224060258900",
+   "document": null,
+   "links": [
+    "https://v.daum.net/v/20261224060258900"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.91,
+   "date_kst": "2026-12-24 06:35"
+  },
+  {
+   "id": 97217,
+   "url": "https://t.me/jump0000/97217",
+   "date": "2026-12-23T21:46:10+00:00",
+   "views": "442",
+   "text": "https://share.google/TWT4AA547IQV6LVpS",
+   "document": null,
+   "links": [
+    "https://share.google/TWT4AA547IQV6LVpS"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.91,
+   "date_kst": "2026-12-24 06:46"
+  },
+  {
+   "id": 95999,
+   "url": "https://t.me/Ten_level/95999",
+   "date": "2026-12-23T22:00:51+00:00",
+   "views": "1.26K",
+   "text": "https://v.daum.net/v/20261224063230316",
+   "document": null,
+   "links": [
+    "https://v.daum.net/v/20261224063230316"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.91,
+   "date_kst": "2026-12-24 07:00"
+  },
+  {
+   "id": 96000,
+   "url": "https://t.me/Ten_level/96000",
+   "date": "2026-12-23T22:02:04+00:00",
+   "views": "1.31K",
+   "text": "https://v.daum.net/v/20261224063217304",
+   "document": null,
+   "links": [
+    "https://v.daum.net/v/20261224063217304"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.91,
+   "date_kst": "2026-12-24 07:02",
+   "also_in": [
+    "https://t.me/jump0000/97221"
+   ]
+  },
+  {
+   "id": 96001,
+   "url": "https://t.me/Ten_level/96001",
+   "date": "2026-12-23T22:03:57+00:00",
+   "views": "1.44K",
+   "text": "https://v.daum.net/v/20261223174132485",
+   "document": null,
+   "links": [
+    "https://v.daum.net/v/20261223174132485"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.91,
+   "date_kst": "2026-12-24 07:03",
+   "also_in": [
+    "https://t.me/jump0000/97224"
+   ]
+  },
+  {
+   "id": 96009,
+   "url": "https://t.me/Ten_level/96009",
+   "date": "2026-12-23T22:56:56+00:00",
+   "views": "839",
+   "text": "☑️ 레인보우로보틱스 RB-Y1 미국 FCC 규제 조건부 승인 획득",
+   "document": null,
+   "links": [],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.91,
+   "date_kst": "2026-12-24 07:56"
+  },
+  {
+   "id": 96018,
+   "url": "https://t.me/Ten_level/96018",
+   "date": "2026-12-24T00:52:23+00:00",
+   "views": "996",
+   "text": "https://v.daum.net/v/20261224094343959",
+   "document": null,
+   "links": [
+    "https://v.daum.net/v/20261224094343959"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.91,
+   "date_kst": "2026-12-24 09:52"
+  },
+  {
+   "id": 29414,
+   "url": "https://t.me/idea_memo/29414",
+   "date": "2026-12-23T22:10:23+00:00",
+   "views": "679",
+   "text": "보복은 희토류일거라는 기대 때문인가 희토류 까라들이 오늘 좋네",
+   "document": null,
+   "links": [],
+   "source": "메모장",
+   "handle": "idea_memo",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.92,
+   "date_kst": "2026-12-24 07:10"
+  },
+  {
+   "id": 24929,
+   "url": "https://t.me/bbong_tta/24929",
+   "date": "2026-12-24T00:08:51+00:00",
+   "views": "1.23K",
+   "text": "크리스마스라고 펩형님 주주들이 여러분 돈 벌어라고 퍼먹여주심",
+   "document": null,
+   "links": [],
+   "source": "돼지바",
+   "handle": "bbong_tta",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.92,
+   "date_kst": "2026-12-24 09:08"
+  },
+  {
+   "id": 8560,
+   "url": "https://t.me/scdzito/8560",
+   "date": "2026-12-24T01:23:59+00:00",
+   "views": "1.13K",
+   "text": "니체님의 하루하루가 늘 즐거움으로 가득하셨으면 좋겠읍니다.",
+   "document": null,
+   "links": [],
+   "source": "니체의 시간",
+   "handle": "scdzito",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.92,
+   "date_kst": "2026-12-24 10:23",
+   "also_in": [
+    "https://t.me/scdzito/8561"
+   ]
+  },
+  {
+   "id": 29424,
+   "url": "https://t.me/idea_memo/29424",
+   "date": "2026-12-24T00:18:56+00:00",
+   "views": "497",
+   "text": "여의도의 현인께서 크리스마스 용돈을 나눠주시었다.",
+   "document": null,
+   "links": [],
+   "source": "메모장",
+   "handle": "idea_memo",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.93,
+   "date_kst": "2026-12-24 09:18"
+  },
+  {
+   "id": 5978,
+   "url": "https://t.me/koreajjirasi/5978",
+   "date": "2026-12-24T02:13:59+00:00",
+   "views": "361",
+   "text": "받으라슈)\n\n받) 제주대 감귤냥이 1차 빤스런시도 영상",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.93,
+   "date_kst": "2026-12-24 11:13"
+  },
+  {
+   "id": 5979,
+   "url": "https://t.me/koreajjirasi/5979",
+   "date": "2026-12-24T02:15:02+00:00",
+   "views": "364",
+   "text": "받으라슈)\n\n<남산의 부장들> 각하, 하야 하십시오!!",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.93,
+   "date_kst": "2026-12-24 11:15"
+  },
+  {
+   "id": 5963,
+   "url": "https://t.me/koreajjirasi/5963",
+   "date": "2026-12-24T00:16:46+00:00",
+   "views": "573",
+   "text": "받으라슈)\n\n휴머노이드 로봇 도입된 야가다 현장",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.94,
+   "date_kst": "2026-12-24 09:16"
+  },
+  {
+   "id": 8554,
+   "url": "https://t.me/scdzito/8554",
+   "date": "2026-12-24T00:47:02+00:00",
+   "views": "1.46K",
+   "text": "12월 공시 최소 4개라고 말씀드렸습니다.",
+   "document": null,
+   "links": [],
+   "source": "니체의 시간",
+   "handle": "scdzito",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.94,
+   "date_kst": "2026-12-24 09:47"
+  },
+  {
+   "id": 5957,
+   "url": "https://t.me/koreajjirasi/5957",
+   "date": "2026-12-24T00:16:16+00:00",
+   "views": "600",
+   "text": "받으라슈)\n\n역시 좌비씨 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.95,
+   "date_kst": "2026-12-24 09:16"
+  },
+  {
+   "id": 5982,
+   "url": "https://t.me/koreajjirasi/5982",
+   "date": "2026-12-24T02:26:02+00:00",
+   "views": "453",
+   "text": "받으라슈)\n\n대한민국은 이미 진행중",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.95,
+   "date_kst": "2026-12-24 11:26"
+  },
+  {
+   "id": 97226,
+   "url": "https://t.me/jump0000/97226",
+   "date": "2026-12-23T22:47:57+00:00",
+   "views": "457",
+   "text": "반도체 펀드에 출자. 롱",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체"
+   ],
+   "score": -0.97,
+   "date_kst": "2026-12-24 07:47"
+  },
+  {
+   "id": 96017,
+   "url": "https://t.me/Ten_level/96017",
+   "date": "2026-12-24T00:33:17+00:00",
+   "views": "934",
+   "text": "오늘도 집행하나보네요?",
+   "document": null,
+   "links": [],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.97,
+   "date_kst": "2026-12-24 09:33"
+  },
+  {
+   "id": 8556,
+   "url": "https://t.me/scdzito/8556",
+   "date": "2026-12-24T00:49:55+00:00",
+   "views": "2.25K",
+   "text": "인사평가 S 받았읍니다.",
+   "document": null,
+   "links": [],
+   "source": "니체의 시간",
+   "handle": "scdzito",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.97,
+   "date_kst": "2026-12-24 09:49",
+   "also_in": [
+    "https://t.me/scdzito/8557"
+   ]
+  },
+  {
+   "id": 5985,
+   "url": "https://t.me/koreajjirasi/5985",
+   "date": "2026-12-24T02:34:36+00:00",
+   "views": "212",
+   "text": "받으라슈)\n\n어셈블",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.98,
+   "date_kst": "2026-12-24 11:34"
+  },
+  {
+   "id": 5956,
+   "url": "https://t.me/koreajjirasi/5956",
+   "date": "2026-12-23T23:36:54+00:00",
+   "views": "656",
+   "text": "받으라슈)",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.99,
+   "date_kst": "2026-12-24 08:36",
+   "also_in": [
+    "https://t.me/koreajjirasi/5958",
+    "https://t.me/koreajjirasi/5980",
+    "https://t.me/koreajjirasi/5984"
+   ]
+  },
+  {
+   "id": 97218,
+   "url": "https://t.me/jump0000/97218",
+   "date": "2026-12-23T21:55:57+00:00",
+   "views": "434",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-24 06:55"
+  },
+  {
+   "id": 97219,
+   "url": "https://t.me/jump0000/97219",
+   "date": "2026-12-23T21:56:02+00:00",
+   "views": "410",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-24 06:56"
+  },
+  {
+   "id": 24928,
+   "url": "https://t.me/bbong_tta/24928",
+   "date": "2026-12-24T00:08:33+00:00",
+   "views": "882",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "돼지바",
+   "handle": "bbong_tta",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-24 09:08"
+  },
+  {
+   "id": 97230,
+   "url": "https://t.me/jump0000/97230",
+   "date": "2026-12-24T00:18:20+00:00",
+   "views": "399",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-24 09:18"
+  },
+  {
+   "id": 96019,
+   "url": "https://t.me/Ten_level/96019",
+   "date": "2026-12-24T01:07:50+00:00",
+   "views": "910",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-24 10:07"
+  },
+  {
+   "id": 29427,
+   "url": "https://t.me/idea_memo/29427",
+   "date": "2026-12-24T01:29:14+00:00",
+   "views": "387",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "메모장",
+   "handle": "idea_memo",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-24 10:29"
+  },
+  {
+   "id": 30272,
+   "url": "https://t.me/silvermansachs_routine/30272",
+   "date": "2026-12-24T01:56:48+00:00",
+   "views": "219",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-24 10:56"
+  },
+  {
+   "id": 30273,
+   "url": "https://t.me/silvermansachs_routine/30273",
+   "date": "2026-12-24T01:57:41+00:00",
+   "views": "211",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-24 10:57"
+  },
+  {
+   "id": 30274,
+   "url": "https://t.me/silvermansachs_routine/30274",
+   "date": "2026-12-24T01:58:28+00:00",
+   "views": "198",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-24 10:58"
+  },
+  {
+   "id": 30275,
+   "url": "https://t.me/silvermansachs_routine/30275",
+   "date": "2026-12-24T01:59:16+00:00",
+   "views": "182",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-24 10:59"
+  },
+  {
+   "id": 30276,
+   "url": "https://t.me/silvermansachs_routine/30276",
+   "date": "2026-12-24T01:59:44+00:00",
+   "views": "189",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-24 10:59"
+  },
+  {
+   "id": 30277,
+   "url": "https://t.me/silvermansachs_routine/30277",
+   "date": "2026-12-24T02:00:26+00:00",
+   "views": "205",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-24 11:00"
+  },
+  {
+   "id": 30278,
+   "url": "https://t.me/silvermansachs_routine/30278",
+   "date": "2026-12-24T02:01:22+00:00",
+   "views": "219",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-24 11:01"
+  },
+  {
+   "id": 30279,
+   "url": "https://t.me/silvermansachs_routine/30279",
+   "date": "2026-12-24T02:02:13+00:00",
+   "views": "238",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-24 11:02"
+  },
+  {
+   "id": 30280,
+   "url": "https://t.me/silvermansachs_routine/30280",
+   "date": "2026-12-24T02:03:01+00:00",
+   "views": "252",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-24 11:03"
+  },
+  {
+   "id": 97237,
+   "url": "https://t.me/jump0000/97237",
+   "date": "2026-12-24T02:42:35+00:00",
+   "views": "121",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-24 11:42"
+  },
+  {
+   "id": 365269,
+   "url": "https://t.me/hankyung_fin/365269",
+   "date": "2026-12-24T00:37:30+00:00",
+   "views": "373",
+   "text": "KSD나눔재단, 특성화고에 장학금 등 2억8000만원 전달\nhttps://www.hankyung.com/article/2026122498746",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122498746"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.2,
+   "date_kst": "2026-12-24 09:37"
+  },
+  {
+   "id": 365259,
+   "url": "https://t.me/hankyung_fin/365259",
+   "date": "2026-12-24T00:25:27+00:00",
+   "views": "302",
+   "text": "삼성전자·보스턴다이내믹스가 고객…주가 20% 급등한 부품사\nhttps://www.hankyung.com/article/2026122498386",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122498386"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "반도체"
+   ],
+   "score": -1.5,
+   "date_kst": "2026-12-24 09:25"
+  },
+  {
+   "id": 365232,
+   "url": "https://t.me/hankyung_fin/365232",
+   "date": "2026-12-23T22:02:26+00:00",
+   "views": "456",
+   "text": "\"곤충, 꼭 먹어야 합니다\"…20억 쏟아붓더니 일냈다\nhttps://www.hankyung.com/article/2026122387071",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122387071"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.51,
+   "date_kst": "2026-12-24 07:02"
+  },
+  {
+   "id": 365264,
+   "url": "https://t.me/hankyung_fin/365264",
+   "date": "2026-12-24T00:34:28+00:00",
+   "views": "345",
+   "text": "토스증권 보안팀, 해킹방어 대회 상금 600만원 기부\nhttps://www.hankyung.com/article/2026122498796",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122498796"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.51,
+   "date_kst": "2026-12-24 09:34"
+  },
+  {
+   "id": 365287,
+   "url": "https://t.me/hankyung_fin/365287",
+   "date": "2026-12-24T02:10:28+00:00",
+   "views": "244",
+   "text": "두쫀쿠 유행 이제 끝?…피스타치오 수입 84% 급감\nhttps://www.hankyung.com/article/202612240102i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612240102i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.51,
+   "date_kst": "2026-12-24 11:10"
+  },
+  {
+   "id": 365254,
+   "url": "https://t.me/hankyung_fin/365254",
+   "date": "2026-12-24T00:15:27+00:00",
+   "views": "348",
+   "text": "코스피, 장 초반 1% 가까이 상승…5270선\nhttps://www.hankyung.com/article/2026122497936",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122497936"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": -1.52,
+   "date_kst": "2026-12-24 09:15"
+  },
+  {
+   "id": 365258,
+   "url": "https://t.me/hankyung_fin/365258",
+   "date": "2026-12-24T00:21:27+00:00",
+   "views": "327",
+   "text": "제논, 코스닥 상장 첫날 장 초반 170% 급등\nhttps://www.hankyung.com/article/2026122498306",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122498306"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": -1.52,
+   "date_kst": "2026-12-24 09:21"
+  },
+  {
+   "id": 365248,
+   "url": "https://t.me/hankyung_fin/365248",
+   "date": "2026-12-24T00:02:32+00:00",
+   "views": "381",
+   "text": "서울창조경제혁신센터, 한국농식품벤처투자협회와 MOU 체결\nhttps://www.hankyung.com/article/202612237750O",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612237750O"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.8,
+   "date_kst": "2026-12-24 09:02"
+  },
+  {
+   "id": 365272,
+   "url": "https://t.me/hankyung_fin/365272",
+   "date": "2026-12-24T00:52:28+00:00",
+   "views": "366",
+   "text": "강태영 농협은행장 1년 연임...기업금융·AX 전환 성과\nhttps://www.hankyung.com/article/202612249921i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612249921i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.8,
+   "date_kst": "2026-12-24 09:52"
+  },
+  {
+   "id": 365292,
+   "url": "https://t.me/hankyung_fin/365292",
+   "date": "2026-12-24T02:50:29+00:00",
+   "views": "28",
+   "text": "스페이스X 주식 공짜로 준다…美 ‘트럼프 계좌’ 가입 열풍\nhttps://www.hankyung.com/article/202612240319i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612240319i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.8,
+   "date_kst": "2026-12-24 11:50"
+  },
+  {
+   "id": 365241,
+   "url": "https://t.me/hankyung_fin/365241",
+   "date": "2026-12-23T23:18:28+00:00",
+   "views": "487",
+   "text": "[HKAI-EVIL] 231643 <b>X</b>\nhttps://www.hankyung.com/article/202612249561J",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612249561J"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.81,
+   "date_kst": "2026-12-24 08:18"
+  },
+  {
+   "id": 365242,
+   "url": "https://t.me/hankyung_fin/365242",
+   "date": "2026-12-23T23:26:27+00:00",
+   "views": "459",
+   "text": "\"새해 선물로 딱이네\"…붉은 양 한정판 쏟아내는 편의점\nhttps://www.hankyung.com/article/202612249528g",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612249528g"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.81,
+   "date_kst": "2026-12-24 08:26"
+  },
+  {
+   "id": 365263,
+   "url": "https://t.me/hankyung_fin/365263",
+   "date": "2026-12-24T00:32:28+00:00",
+   "views": "343",
+   "text": "HK1789XSS-AA-003025-46839290\nhttps://www.hankyung.com/article/2026122498941",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122498941"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.81,
+   "date_kst": "2026-12-24 09:32"
+  },
+  {
+   "id": 365265,
+   "url": "https://t.me/hankyung_fin/365265",
+   "date": "2026-12-24T00:35:28+00:00",
+   "views": "323",
+   "text": "하나증권, 각자대표 맞춰 조직개편…정보보안실 신설\nhttps://www.hankyung.com/article/2026122498766",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122498766"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.81,
+   "date_kst": "2026-12-24 09:35"
+  },
+  {
+   "id": 365266,
+   "url": "https://t.me/hankyung_fin/365266",
+   "date": "2026-12-24T00:35:30+00:00",
+   "views": "354",
+   "text": "HK1789X2-AB-003354-46839364\nhttps://www.hankyung.com/article/202612249914i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612249914i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.81,
+   "date_kst": "2026-12-24 09:35"
+  },
+  {
+   "id": 365267,
+   "url": "https://t.me/hankyung_fin/365267",
+   "date": "2026-12-24T00:35:32+00:00",
+   "views": "358",
+   "text": "HK1789X2-AA-003354-46839363\nhttps://www.hankyung.com/article/2026122499131",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122499131"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.81,
+   "date_kst": "2026-12-24 09:35"
+  },
+  {
+   "id": 365268,
+   "url": "https://t.me/hankyung_fin/365268",
+   "date": "2026-12-24T00:37:28+00:00",
+   "views": "367",
+   "text": "한국도미노피자, 삼성서울병원·세브란스병원에 기부금 전달\nhttps://www.hankyung.com/article/202612249911i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612249911i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.81,
+   "date_kst": "2026-12-24 09:37"
+  },
+  {
+   "id": 365274,
+   "url": "https://t.me/hankyung_fin/365274",
+   "date": "2026-12-24T01:00:28+00:00",
+   "views": "335",
+   "text": "골든블루, 대만 싱글몰트 위스키 '카발란 란' 출시\nhttps://www.hankyung.com/article/202612240022i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612240022i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.81,
+   "date_kst": "2026-12-24 10:00"
+  },
+  {
+   "id": 365281,
+   "url": "https://t.me/hankyung_fin/365281",
+   "date": "2026-12-24T01:30:28+00:00",
+   "views": "321",
+   "text": "\"박찬욱·BTS도 반했다\"…마트 풀린 대만 위스키\nhttps://www.hankyung.com/article/202612240180g",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612240180g"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.81,
+   "date_kst": "2026-12-24 10:30"
+  },
+  {
+   "id": 365255,
+   "url": "https://t.me/hankyung_fin/365255",
+   "date": "2026-12-24T00:19:27+00:00",
+   "views": "499",
+   "text": "HK1789-BF-001643-46839095\nhttps://www.tenasia.co.kr/article/2026122498254",
+   "document": null,
+   "links": [
+    "https://www.tenasia.co.kr/article/2026122498254"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.82,
+   "date_kst": "2026-12-24 09:19"
+  },
+  {
+   "id": 365256,
+   "url": "https://t.me/hankyung_fin/365256",
+   "date": "2026-12-24T00:19:30+00:00",
+   "views": "500",
+   "text": "HK1789-AB-001643-46839094\nhttps://www.hankyung.com/article/202612249824i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612249824i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.82,
+   "date_kst": "2026-12-24 09:19"
+  },
+  {
+   "id": 365257,
+   "url": "https://t.me/hankyung_fin/365257",
+   "date": "2026-12-24T00:19:32+00:00",
+   "views": "499",
+   "text": "HK1789-AA-001643-46839087\nhttps://www.hankyung.com/article/2026122498171",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122498171"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.82,
+   "date_kst": "2026-12-24 09:19"
+  },
+  {
+   "id": 117476,
+   "url": "https://t.me/companyreport/117476",
+   "date": "2026-12-23T22:00:02+00:00",
+   "views": "142",
+   "text": "[공시] 2026-12-24 공시 정리(전일)\n\nhttps://stockinfo7.com/article/dart/2109",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/article/dart/2109"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.83,
+   "date_kst": "2026-12-24 07:00"
+  },
+  {
+   "id": 365260,
+   "url": "https://t.me/hankyung_fin/365260",
+   "date": "2026-12-24T00:30:27+00:00",
+   "views": "273",
+   "text": "[속보] 강태영 NH농협은행장 1년 연임\nhttps://www.hankyung.com/article/2026122498807",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122498807"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.83,
+   "date_kst": "2026-12-24 09:30"
+  },
+  {
+   "id": 365224,
+   "url": "https://t.me/hankyung_fin/365224",
+   "date": "2026-12-23T21:00:28+00:00",
+   "views": "400",
+   "text": "가격정보 자동검증 테스트 001\nhttps://www.hankyung.com/article/202612249326J",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612249326J"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.84,
+   "date_kst": "2026-12-24 06:00"
+  },
+  {
+   "id": 365240,
+   "url": "https://t.me/hankyung_fin/365240",
+   "date": "2026-12-23T23:09:28+00:00",
+   "views": "485",
+   "text": "[HKAI-FULL] 230730\nhttps://www.hankyung.com/article/202612249537J",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612249537J"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.84,
+   "date_kst": "2026-12-24 08:09"
+  },
+  {
+   "id": 365250,
+   "url": "https://t.me/hankyung_fin/365250",
+   "date": "2026-12-24T00:05:28+00:00",
+   "views": "385",
+   "text": "[HANKYUNG-1789] t3\nhttps://www.hankyung.com/article/2026122497281",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122497281"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.84,
+   "date_kst": "2026-12-24 09:05"
+  },
+  {
+   "id": 365251,
+   "url": "https://t.me/hankyung_fin/365251",
+   "date": "2026-12-24T00:05:30+00:00",
+   "views": "380",
+   "text": "[HANKYUNG-1789] t\nhttps://www.hankyung.com/article/202612249725J",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612249725J"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.84,
+   "date_kst": "2026-12-24 09:05"
+  },
+  {
+   "id": 365252,
+   "url": "https://t.me/hankyung_fin/365252",
+   "date": "2026-12-24T00:09:28+00:00",
+   "views": "380",
+   "text": "[HANKYUNG-1789] t\nhttps://www.hankyung.com/article/202612249782J",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612249782J"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.84,
+   "date_kst": "2026-12-24 09:09"
+  },
+  {
+   "id": 365253,
+   "url": "https://t.me/hankyung_fin/365253",
+   "date": "2026-12-24T00:09:30+00:00",
+   "views": "375",
+   "text": "[HANKYUNG-1789] t\nhttps://www.hankyung.com/article/2026122497811",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122497811"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.84,
+   "date_kst": "2026-12-24 09:09"
+  },
+  {
+   "id": 365278,
+   "url": "https://t.me/hankyung_fin/365278",
+   "date": "2026-12-24T01:19:29+00:00",
+   "views": "313",
+   "text": "[HANKYUNG-1789] t\nhttps://www.hankyung.com/article/2026122401501",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122401501"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.84,
+   "date_kst": "2026-12-24 10:19"
+  },
+  {
+   "id": 117475,
+   "url": "https://t.me/companyreport/117475",
+   "date": "2026-12-23T22:00:01+00:00",
+   "views": "147",
+   "text": "오늘의 주요 주식 일정\n https://stockinfo7.com/stock/event/list",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/stock/event/list"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.87,
+   "date_kst": "2026-12-24 07:00"
+  },
+  {
+   "id": 365227,
+   "url": "https://t.me/hankyung_fin/365227",
+   "date": "2026-12-23T21:01:31+00:00",
+   "views": "444",
+   "text": "\"잠깐 시간 좀 주세요\"…한국 온 외국인 VIP들 '뜻밖의 요청' [권용훈의 트렌드워치]\nhttps://www.hankyung.com/article/202612239180i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612239180i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": -4.76,
+   "date_kst": "2026-12-24 06:01"
+  }
+ ]
+}
