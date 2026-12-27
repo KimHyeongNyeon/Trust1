@@ -1,0 +1,1101 @@
+{
+ "generated_at": "2026-12-27T11:50:57.213301+09:00",
+ "window_hours": 6.0,
+ "n_posts": 55,
+ "errors": [
+  {
+   "source": "scrapscraptruth",
+   "error": "웹 미리보기 꺼짐 → 글별 위젯으로 대체 수집",
+   "fallback": {
+    "scanned_from": 41816,
+    "hidden": 0,
+    "resolved": 0,
+    "unresolved": 0,
+    "unresolved_from": {},
+    "last_id": 41816,
+    "last_url": "https://t.me/scrapscraptruth/41816"
+   }
+  },
+  {
+   "source": "bio_shinhan",
+   "error": "웹 미리보기 꺼짐 → 글별 위젯으로 대체 수집",
+   "fallback": {
+    "scanned_from": 5003,
+    "hidden": 0,
+    "resolved": 0,
+    "unresolved": 0,
+    "unresolved_from": {},
+    "last_id": 5003,
+    "last_url": "https://t.me/bio_shinhan/5003"
+   }
+  }
+ ],
+ "naver_blog_links": {
+  "tosoha1/224531221735": [
+   "https://t.me/slowstockT/30516"
+  ],
+  "tama2020/224532150316": [
+   "https://t.me/free_life59/54922",
+   "https://t.me/silvermansachs_routine/30317"
+  ]
+ },
+ "posts": [
+  {
+   "url": "https://blog.naver.com/tosoha1/224531221735",
+   "title": "[Review] 리더는 언제 차이를 만들어내는가 - 그리고 투자 관점에서는?",
+   "text": "[Review] 리더는 언제 차이를 만들어내는가 - 그리고 투자 관점에서는?\n리더는 언제 차이를 만들어내는가\n재레드 다이아몬드\n2026\n김영사\n블로그 글\n더보기\n총,균,쇠 로 유명한 재러드 다이아몬드의 신작(참고로 서문에서 저자는 한국을 사랑한다고 함. 한국에서의 책 판매량이 미국,중국과 비슷한 정도라고)\n\n총,균,쇠 에서는 지리와 환경의 영향을 설명\n하려 했다면 이 책에서는\n리더가 어떤 차이를 만들어 내는지\n에 탐구.\n\n\n굳이 이 책의 내용을 한문장으로 요약해보면 다음과 같다.\n리더는\n재량권이 크고 때와 장소와 시기가 맞을 때만\n\n결정적인 차이를 만든다.\n중간에 비지니스 리더에 대한 내용도 있어서 나름 재미있는데, 결국 중요한 것은 운과 실력의 결합이라는 것.\n\n몇 개의 사례를 들면.\n대륙을 지배한 징기스칸도 당시 수십 년간 이례적으로 초원지대에 비가 많이 내린 시기여서, 가축들에게 먹일 풀이 풍부했었다는 점. 즉 환경의 도움을 크게 받았을 가능성이 크다.\n빌 게이츠, 스티브 잡스, 제프 베이조스, 마크 저커버그 가 없었더라고 비슷한 사업은 누군가는 했을 것이다. (규모와 성공 정도는 달라도)\n생각해보면 워렌 버핏 도 마찬가지. 1929년 대공황이 도래한 다음해인 1930년에 태어난 뒤, 본격적으로 투자에 입문한 1950년대는 미국이 2차 세계대전을 거치고 완벽한 1위 국가가 되었고, 대공황 이후로 주식 시장의 상승이 본격화된 시기.\n\n결국\n엄청난 성과를 거두려면 최적의 타이밍에 최적의 기술\n\n이 필요한 것.\n\n반대로 말하면 우리는 크게 성공한 사람들을 보며 너무 큰 자괴감을 가질 필요도 없다는 것을 의미한다. 운과 타이밍이 성과의 폭과 기울기에는 엄청난 영향을 미치기 때문.\n\n이 책의 내용과 연관되어 몇 개의 (개인적인) 생각을 정리해보면\n\n\n\n\n\n\n1. 워렌 버핏, 찰리 멍거의 관점 - 토드 콤스의 시각\n\nhttps://www.youtube.com/watch?v=YYp8i_GjTSA\n2010년부터 15년 동안 버크셔 해서웨이에서 매니저로 일했던 토드 콤스.\n\nBYD 투자에 대한 찰리멍거와의 일화(1시간 41분 쯤)가 재밌음.\n\nBYD 투자 초기 일런 머스크와 찰리 멍거가 만날 기회. 머스크는 BYD의 배터리 사업이 실패할 것이라고 강하게 주장.\n\n그러나\n그 대화 이후 머스크의 조언과 반대로 찰리 멍거는 BYD의 투자를 2배로 늘렸고\n콤스에게 그 이유를 아래와 같이 말함.\nTodd, 그들(BYD)에겐 최고의 대학을 나온 세계 최고의 엔지니어가 12만 명 있네. 그들은 답을 찾아낼 거야.\n머스크와 대화가 가능한데도 나중에 테슬라에도 투자를 하지 않고 BYD만 투자한\n버크셔 해서웨이의 경우 확실히 리더(경영자)의 개인 능력보다는 기업이 처한 환경과 구조를 더 중요시\n함을 알 수 있음.\n\n실제로 버크셔해서웨이는 BYD 에 투자한뒤(2008년 9월) 거의 15년 넘게 투자해서 30배 이상의 수익(연평균 수익률 20% 중반대 추정)\n\n물론 테슬라를 투자했다면 더 큰 수익을 얻긴 했을 거지만,\n리더의 비전만 믿고 예측이 어려운 비지니스에 투자하는 방식은 버핏, 멍거의 것이 아니긴 함\n.\n\nhttps://blog.naver.com/tosoha1/221169965709\n워렌 버핏이 선택한 CEO들\n워렌버핏 바이블을 읽다가 이 책이 언급된 것을 보고 뒤늦게 찾아 읽게 되었음. 미국에서는 2001년, 한국에...\nblog.naver.com\n전에 \"워렌 버핏이 선택한  CEO들\" 이란 책을 읽었는데(재밌음. 추천) 머스크야 말로 버핏, 멍거가 선호할만한 경영자는 아니긴 함 ㅎ\n\n\n\n\n\n\n2. IT투자는 불변의 진리인가?\n\n20여년간 주식투자를 하며 느낀 점은 대략 앞의 10년과 뒤의 10년에 성공한 투자자들의 성향이나 투자 섹터가 다르다는 점.\n\n2005~2015년까지는 중국의 인프라투자 후 소비 붐이 핵심 테마\n였고, 이에 다양한 소재, 산업재, 혹은 소비재까지 다양한 가치투자 기회들이 있었고 실제로 많은 가치투자자들이 돈을 충분히 벌었음.\n\n그러나 그 뒤로\n2017년 이후 10년은 저평가 가치투자를 고집한 투자자들 보다는 유난히 IT에 집중한 투자자들이 성공한 사례들을 많이 보게 되었음\n(물론 다양한 섹터의 모멘텀을 잘 잡는 투자자도 있지만)\n\n미국의 필라델피아 반도체지수를 S&P500과 나스닥지수와 구간별로 나눠보면\n\n2000~2015년까지는 필반 지수는 시장을 상당이 언더퍼폼\n.\n\n\n그러나\n2016년부터는 필반 지수는 저점을 높혀가며 계속 우상향. 시장을 크게 아웃퍼폼.\n\n2015년 이후 중국의 10~20년간에 걸친 과잉 인프라 투자와 소비 부양의 약발이 끝나갔고, 트럼프의 등장으로 중국이 크게 둔화\n\n2016~2017년부터 미국의 클라우드 발 서버 투자가 본격화되기 시작한 점.\n\n그래서\n최근 10여년 간은 그냥 반도체 조정시 풀 매수가 항상 우위 전략\n이었음.\n\n한국에서도 IT집중 투자가 최근 10년간 상대적으로 시장 대비 우위 전략\n.\n\n\n\n\n\n\n3. 그래서\n\n언제까지 IT가 우위 전략이냐? 뭐 이런 궁금증이 생기시겠지만. 결론은 역시 저도 모릅니다 로 ㅎㅎ\n\n그냥 생각해보면 2015년 전까지 중국의 생산이나 소비에 관련된 기업들의 실적이 우월했고, 그 뒤로는 반대로 미국의 투자나 소비에 관련된 기업들의 실적이 우월했기 때문에 그런 것.\n\n주의점은 최근 몇 년간의 성과 때문에 특정 섹터나 특정 기업에 대한 맹신 같은 것을 가지기 전에 그 실적을 일으키는 근본 동력의 지속성과 성장성에 대한 고민을 계속하는 수 밖에.\n\n\n역사상 유명한 리더들도 그들의 성과가 그들의 능력 때문이었는지 환경의 영향이었는지 그들 자신도 몰랐을 테고, 결국 시간이 지나고 나서야 어느 정도 평가가 가능\n한 것.\n\n투자 역시 마찬가지.\n\n그러나\n중요한 점은 운과 환경의 영향도를 너무 과소평가하고, 자신의 능력만을 과대평가하면 어느 순간 큰 실패를 맞이할 가능성이 높다는 점\n. (참고로 저도 2005년에 주식투자 시작해서 2007년까지 돈벌고 능력 과신으로 2008년에 망했음)\n\n\n\n역시 곁다리로 샌 리뷰는 여기서 급히 마무리.\n\n이 책은 빌 게이츠가 선정한 올해의 책 추천 5선에도 들어가 있긴 함.\n\n총,균,쇠 를 재밌게 본 분이라면 또 다른 시각에서 이 책도 재미있을 듯!\n\n\n그림 소스 :\nhttps://namu.wiki/w/%EB%B2%A0%EC%8A%A4%ED%8B%B0\n\n왜 13년전 노래로 베스티는 1위를 할 수 있는 것인가. 지금에야 말로 이 그룹의 이미지와 노래가 맞고, 시장이 원하는 시기와 장소를 찾은 것인가.\n\n같은 실적 성장률이라도 어떤 회사의 주가가 더 오르는 것인가. 같은 PER 10배라도 왜 어떤 회사의 주가는 리레이팅 되고 어떤 회사는 디레이팅 되는가.\n\n환경의 변화와 차이에 대해 많은 고민이 항상 필요.\n\n과연 제러드 다이아몬드 할아버지는 자기 책 리뷰의 블로그 이미지로 자기 사진 대신 베스티가 쓰이는 것까지도 좋아할 것인지도 고민이 필요.",
+   "blog_date": "1시간 전",
+   "source": "네이버 블로그 tosoha1",
+   "blog_id": "tosoha1",
+   "kind": "blog_linked",
+   "tier": "individual",
+   "date": null,
+   "links": [
+    "https://blog.naver.com/tosoha1/224531221735"
+   ],
+   "document": null,
+   "views": null,
+   "shared_by": [
+    "https://t.me/slowstockT/30516"
+   ],
+   "topics": [
+    "반도체",
+    "전략·시황"
+   ],
+   "score": 8.4
+  },
+  {
+   "id": 9233,
+   "url": "https://t.me/aiinnovationstudio/9233",
+   "date": "2026-12-27T01:12:17+00:00",
+   "views": "108",
+   "text": "📌 OpenAI가 다음 Sol 모델을 파트너사와 시험 중이라는 관측이 나왔습니다 (GPT-6.3 Sol 추정)\n\n1. 테스터들이 공개한 화면에는 haylo-alpha, hanova-alpha 두 코드네임이 provider \"openai\", early access 켜진 상태로 입력 100만 토큰당 2달러·출력 10달러에 잡혀 있습니다. 6.2 Sol과 같은 단가입니다. 같은 코드네임은 공개 GitHub에서도 확인됩니다. macOS 받아쓰기 앱 Inlay의 PR 19건이 구현과 리뷰 주체를 \"Codex (haylo-alpha, ultra reasoning)\"으로 적었고, GitHub API로 19건을 직접 확인했습니다.\n\n2. 일부 사용자는 6.2 Sol 요청이 새 모델로 라우팅된다고 보고합니다. 비율은 아주 낮습니다. 테스터 TokenGremlin은 12월 17일 파트너들이 GPT-6.3 Luna 변형을 먼저 받았고 어제 같은 파트너에 비공개 모델 두 개가 추가됐다며, 정식 업데이트는 연휴가 끝난 1월이 될 것으로 봅니다.\n\n3. OpenAI는 GPT-6.3 Sol도, 두 코드네임도, 파트너 테스트도 확인하지 않았습니다. 이름과 시점은 모두 추정입니다. 참고로 6.2 Astra·Sol은 11월 17일, 6.3 Astra는 12월 11일에 나왔습니다.\n\n출처:\nhttps://www.testingcatalog.com/openai-reportedly-tests-new-sol-model-with-selected-partners/\n\n인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#OpenAI #GPT6 #Sol #AI모델 #인공지능",
+   "document": null,
+   "links": [
+    "https://www.testingcatalog.com/openai-reportedly-tests-new-sol-model-with-selected-partners/",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23OpenAI",
+    "?q=%23GPT6",
+    "?q=%23Sol",
+    "?q=%23AI%EB%AA%A8%EB%8D%B8",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 5.46,
+   "date_kst": "2026-12-27 10:12"
+  },
+  {
+   "id": 97435,
+   "url": "https://t.me/jump0000/97435",
+   "date": "2026-12-27T00:57:21+00:00",
+   "views": "207",
+   "text": "#삼성전자 #HBM\n26일 시장조사업체 카운터포인트리서치에 따르면 삼성전자는 내년 전 세계 HBM 시장에서 출하량 기준 점유율 40%를 기록할 것으로 전망된다. 삼성전자의 점유율이 올해 31%보다 9%포인트(P) 늘어 업계 1위를 차지한다는 전망이다. SK하이닉스는 올해 점유율 46%로 압도적 1위지만 내년에는 9%P 떨어진 37%에 그치며 2위로 내려앉을 것으로 보인다.\n\n양사 간 점유율 격차는 이미 올해 3분기 9%P(삼성전자 35%·SK하이닉스 44%)로 지난해 동기 33%P(삼성전자 23%·SK하이닉스 56%)에 비해 크게 줄어든 상태다. SK하이닉스가 엔비디아를 상대로 5세대 HBM인 HBM3E 양산과 공급을 서두르며 먼저 시장 주도권을 잡았지만 올해 하반기 들어 본격적으로 공급이 확대된 ‘베라 루빈’향(向) 6세대 HBM(HBM4) 경쟁에서는 삼성전자가 앞서면서 점유율도 빠르게 따라잡고 있는 것이다.\nhttps://www.sedaily.com/article/20130834",
+   "document": null,
+   "links": [
+    "?q=%23%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90",
+    "?q=%23HBM",
+    "https://www.sedaily.com/article/20130834"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 5.25,
+   "date_kst": "2026-12-27 09:57"
+  },
+  {
+   "id": 30307,
+   "url": "https://t.me/silvermansachs_routine/30307",
+   "date": "2026-12-27T00:21:16+00:00",
+   "views": "216",
+   "text": "유동성·신용 모니터 12/27\n🔴 경보 6개 · 회사채 BBB- - 국고채 (3년), 국고채 10년 - 3년, 미국 하이일드 스프레드, 미국 투자등급 스프레드, 미국 10년 - 2년, VKOSPI\n▫️ 회사채 AA- - 국고채 (3년): 69bp (1M +1bp)\n🔴 회사채 BBB- - 국고채 (3년): 652bp (1M +0bp)\n▫️ CP 91일 - CD 91일: 49bp (1M -1bp)\n🔴 국고채 10년 - 3년: 19bp (1M +1bp)\n🔴 미국 하이일드 스프레드: 355bp (1M -8bp)\n🔴 미국 투자등급 스프레드: 96bp (1M -1bp)\n▫️ 미국 순유동성: 5,899 (1M +75)\n🔴 미국 10년 - 2년: 19bp (1M -9bp)\n▫️ VIX: 14.8 (1M -11.5)\n▫️ VIX / VIX3M: 0.79x (1M -0.24)\n▫️ MOVE: 82.7 (1M -16.1)\n🔴 VKOSPI: 41.6 (1M -14.2)",
+   "document": null,
+   "links": [],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 5.2,
+   "date_kst": "2026-12-27 09:21"
+  },
+  {
+   "url": "https://blog.naver.com/tama2020/224532150316",
+   "title": "멀티태스킹 덕분에 우리는 이제 하루 32시간을 살고 있습니다. 우리의 뇌는 지쳐가고 있습니다_WSJ",
+   "text": "멀티태스킹 덕분에 우리는 이제 하루 32시간을 살고 있습니다. 우리의 뇌는 지쳐가고 있습니다_WSJ\n넷플릭스를\n보면서 친구가 보낸 인스타그램 릴스를 확인하고, 클로드와 이야기하면서 배드 버니의 음악을 스트리밍으로 듣고, 단체 채팅방에 메시지를 보내면서 \"GTA VI\"로 집을 꾸미고 있습니다. 하루 종일 디지털 피드는 끊임없이 이어져서 서로 겹쳐 보입니다. 우리는 하루 평균 13.5시간을 기술과 미디어 사용에 소비합니다.\n수면, 업무, 가사, 디지털 기기와 관련 없는 여가 활동을 모두 합치면 하루 32시간이 됩니다.\n\n코로나19 팬데믹 기간 동안 기술 및 미디어 이용 시간은 급증하여 2020년에는 하루 평균 13시간 11분을 기록했는데, 이는 2019년의 12시간 24분에서 증가한 수치입니다. 이 수치는 몇 년간 비교적 안정적인 수준을 유지하다가 올해에는 인공지능 기반의 콘텐츠 생성으로 인해 약 13시간 32분으로 다시 증가한 것으로 추산됩니다.\n\nAI 사용으로 인해 향후 4년 동안 하루에 20분이 추가될 것으로 추정 했습니다. 이 회사는 자체 연구와 미국 노동통계국, 닐슨 등 외부 기관의 시간 사용 연구 자료를 바탕으로 32시간을 기준으로 계산했습니다.\n\n“멀티태스킹이 가장 활발하게 이루어지는 매체는 오디오입니다. 오디오 는 항상 켜져 있죠.”\n인공지능 사용이 증가한다는 것은 아이러니하게도 우리가 멀티태스킹을 덜 하게 된다는 것을 의미합니다. 챗봇에 빠져드는 동안에는 다른 일을 하기가 어렵기 때문입니다.\n울프는 “이러한 활동들 중 상당수는 매우 집중적이고 몰입도가 높은 활동입니다.”라고 덧붙였습니다.\n\n“하지만 사람들이 포기하는 것은 인간관계와 사회생활입니다.”\n\n우리는 32시간짜리 미디어 시대를 만들어냈을지 모르지만, 우리의 뇌는 여전히 24시간 내내 작동합니다.\n\n\"여러 연구 결과에 따르면 두 가지 정보를 동시에 처리하려고 하면 두 가지 현상이 발생합니다. 실수를 더 많이 하게 되고 처리 속도가 느려집니다.\"\n\n생성형 AI가 2030년까지 미디어 및 기술 사용 증가분의 대부분을 차지할 것\"이라고 말했습니다 . 그녀는 \"하지만 이는 AI 사용이 시간과 인지적 노력을 절약해주는지, 아니면 오히려 증가시키는지는 알려주지 않습니다. AI와의 30초 상호작용이 누군가에게는 한 시간을 절약해 줄 수도 있습니다.\n\n우리가 인공지능에 점점 더 몰두한다고 해도 다른 알림은 멈추지 않을 겁니다. 여전히 방해를 받을 거예요. 이렇게 집중력이 분산되는 현상을 '지속적인 부분적 주의'라고 부르는 용어까지 있죠\n\n\"연구에 따르면 이렇게 끊임없이 작업을 전환하는 것은 술에 취하는 것만큼 해롭습니다.\"\n\n하리는 끊임없는 기술 사용이 우리가 더 많은 일을 하고 있다고 느끼게 하지만 실제로는 인지적으로 우리를 지치게 만든다고 말합니다.\n\n그런데도 우리는 잠을 잘 수가 없어요.\n2024년 갤럽 여론조사\n에서 대다수의 미국인들은 수면 시간을 늘리면 기분이 더 좋아질 것이라고 답했습니다. 하지만 사람들은 잠자리에 들 때 스마트폰을 사용하는 경향이 있어\n뇌가 불안정해집니다\n. 작은 화면에 나타나는 정보는 우리를 흥분시키거나 불안하게 만들고, 각각 코르티솔이나 도파민 수치를 높입니다.\n수면 부족은 결국\n집중력을 떨어뜨려\n생산성을 저하시킵니다.\n그래서 제가 여러분께 드리고 싶은 마지막 말은 제가 매일 밤 스스로에게 하는 말입니다. \"휴대폰 내려놓고 잠자리에 들어라.\"",
+   "blog_date": "4시간 전",
+   "source": "네이버 블로그 tama2020",
+   "blog_id": "tama2020",
+   "kind": "blog_linked",
+   "tier": "individual",
+   "date": null,
+   "links": [
+    "https://blog.naver.com/tama2020/224532150316"
+   ],
+   "document": null,
+   "views": null,
+   "shared_by": [
+    "https://t.me/free_life59/54922",
+    "https://t.me/silvermansachs_routine/30317"
+   ],
+   "topics": [
+    "AI산업"
+   ],
+   "score": 5.17
+  },
+  {
+   "id": 30318,
+   "url": "https://t.me/silvermansachs_routine/30318",
+   "date": "2026-12-27T02:39:40+00:00",
+   "views": "64",
+   "text": "드론이 방위산업의 성장 공식을 바꿨다 ― MS(12/21)\n\n최근 전쟁에서 드론의 활용도가 높아진 것은 기존 재래식 무기 체계 중심의 산업 구조를 바꾸는 계기가 됐다. 예를 들어 고가의 재래식 군사 장비를 다수의 저가 드론으로 대응해야 하는 상황이 늘어나면서 국방 분야에서도 방어 비용을 낮추는 기술과 대량생산 능력이 중요해졌다.\n\n미국 소형 드론 운용 대수는 2025년 215만 대 → 2030년 615만 대로 연평균 23% 성장하고 2050년 1억 대1400만 대에 이를 전망이다. 2050년 기준 용도별 비중은 소비자용 드론 64%, 상업용 22%, 물류 7%, 국방 5%다.\n\n드론 보급이 확대되면서 공항·발전소·군사시설 등 주요 인프라를 보호하기 위한 안티드론(Counter-UAS) 산업도 성장하고 있다. 전파 기반 대응, 지향성 에너지, 물리적 포획, 요격 등 여러 방어 기술이 있다. 대표 기업으로 Anduril, DroneShield, RTX, AeroVironment, Axon, L3Harris, Rheinmetall, Elbit Systems가 거론된다.",
+   "document": null,
+   "links": [],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 5.06,
+   "date_kst": "2026-12-27 11:39"
+  },
+  {
+   "id": 117523,
+   "url": "https://t.me/companyreport/117523",
+   "date": "2026-12-26T22:00:13+00:00",
+   "views": "105",
+   "text": "미국 주식 요약 2026-12-27\n\n[미중 무역휴전 연장과 빅테크 강세 속 3대 지수 상승, 단축장 마감]\n\n1. 미중 무역휴전: 미국과 중국이 무역휴전을 연장하면서 시장 심리가 개선됐습니다. 재무장관 스콧 베선트와 무역대표 제이미슨 그리어가 연장을 발표했으며, 기존 협정은 1월 10일 만료 예정이었으나 2027년 7월 10일까지 유지됩니다.\n\n2. 지수 마감: 12월 24일 단축장에서 3대 지수가 모두 상승했습니다. S&P 500은 0.71% 상승한 7,430.93, 다우는 0.86% 상승한 50,539.15, 나스닥 종합지수는 0.63% 상승한 25,187.15로 마감했습니다. S&P 500은 11월 13일 이후 가장 높은 종가를 기록했습니다.\n\n3. 빅테크와 반도체: 대형 기술주가 상승을 주도했으나 반도체는 약세였습니다. 마이크로소프트는 1.40%, 애플은 0.95% 올라 지수 상승에 기여했습니다. 반면 반도체 지수는 0.90% 하락했으며, 트럼프 대통령의 AI 칩 수출 법안 서명 보도 이후 반도체주가 장중 저점을 기록했다가 대부분 낙폭을 회복했습니다.\n\n4. 금리와 연준: 높은 금리 수준이 성장주 부담 요인으로 남아 있습니다. 10년 만기 국채금리는 5.03%에서 보합권을 유지했습니다. 연준은 2026년에 금리를 두 차례 인상했으며, 2027년 말까지 50bp의 추가 인상을 전망하고 있습니다.\n\n5. 연말 전망: 산타랜드 랠리 기대가 이어지지만 조정 여지가 남아 있습니다. S&P 500은 사상 최고치인 7,818.93 대비 4.96% 낮은 수준에서 마감했습니다. 미국 증시는 12월 25일 크리스마스로 휴장하며, 정규 거래는 12월 28일 월요일에 재개됩니다.\n\n[출처] https://stockinfo7.com/info/comment/market/us/list?page=0&search=2026-12-27",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/info/comment/market/us/list?page=0&search=2026-12-27"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "반도체",
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 4.99,
+   "date_kst": "2026-12-27 07:00"
+  },
+  {
+   "id": 30309,
+   "url": "https://t.me/silvermansachs_routine/30309",
+   "date": "2026-12-27T00:31:22+00:00",
+   "views": "188",
+   "text": "캐나다 중앙은행 총재 ”모든 금리 결정이 열려 있다“\n\n맥클렘 총재가 글로브앤드메일 인터뷰에서 물가 대응이 늦으면 금리를 더 빠르고 크게 움직여야 한다고 말했습니다. 캐나다는 최근 두 회의에서 연속으로 0.25%p씩 올려 2.75%가 됐습니다. 11월 물가 상승률은 2.4%로 10월 3.1%보다 낮아졌습니다.\n\n💡 왜 중요: 물가가 내려왔는데도 추가 인상을 닫지 않았습니다. 2027년 증시의 걱정거리로 꼽히는 ’중앙은행 긴축‘의 한 예입니다.\n\nhttps://www.bloomberg.com/news/articles/2026-12-26/every-canada-rate-move-is-live-macklem-tells-globe-and-mail",
+   "document": null,
+   "links": [
+    "https://www.bloomberg.com/news/articles/2026-12-26/every-canada-rate-move-is-live-macklem-tells-globe-and-mail"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 3.1,
+   "date_kst": "2026-12-27 09:31"
+  },
+  {
+   "id": 6256,
+   "url": "https://t.me/koreajjirasi/6256",
+   "date": "2026-12-27T02:28:20+00:00",
+   "views": "172",
+   "text": "받으라슈)\n\n오래보라고 박제해둠\n\n제목 : 삭제될 예정입니다\n2026. 12. 25.\n\n김현지 대통령실 제1부속실장. 성남시민모임 간사에서 시작해 성남시청, 경기도청, 국회 보좌관실을 거쳐 대통령 옆자리까지 온 사람입니다. 두 번의 국정감사에 이름이 올랐지만 증인석에는 한 번도 앉지 않았습니다.\n\n이번 편은 그 이름이 나온 자리를 처음부터 차례로 놓았습니다. 2004년 성남시의회 사건과 국정감사장에서 읽힌 판결문, 성남시의원에게 보낸 문자 사건, 경기도청 PC 파일 삭제 지시 의혹 녹음, 이화영 전 부지사 변호인이 방송에서 한 말, 유동규 씨의 주장, 김용 전 부원장 재판에서 나온 질문, 강선우 후보자 통화, 국방부 장관 답변, 유튜버 백광현 씨가 공개한 '김현지 추정' 300억 녹음, 산림청장 통화, 본회의장에서 찍힌 인사 추천 문자, 그리고 성남 시민단체에서 이어진 사람들의 지금 자리입니다.\n\n영상에 나오는 의혹은 말한 사람과 보도한 곳을 화면과 해설에 밝혔습니다. 당사자와 대통령실의 부인도 같은 자리에 넣었습니다. 체포영장 의혹에 대통령실 관계자는 \"어불성설 끝판왕\"이라고 했습니다. 설주완 변호사는 김현지 씨의 전화가 질책은 아니었다고 했고, 이화영 전 부지사는 전혀 사실이 아니라고 했습니다.",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 2.86,
+   "date_kst": "2026-12-27 11:28"
+  },
+  {
+   "id": 30315,
+   "url": "https://t.me/silvermansachs_routine/30315",
+   "date": "2026-12-27T00:36:57+00:00",
+   "views": "295",
+   "text": "스텔란티스, 부족한 건 현금이 아니라 신뢰 (리암 데닝, 12/23)\n\n시가총액이 3년도 안 돼 약 90% 줄었습니다. 현금과 미사용 한도는 €430억이라 당장 위기는 아닙니다. 문제는 북미 재고 119일치로, 포드와 GM의 68일보다 훨씬 많습니다. 그런데도 칩 원가 상승 때문에 미국 가격을 2% 올릴 것으로 알려졌고, 내년 초 일부 공장을 몇 주 쉽니다.\n\n💡 왜 중요: 칩값 상승이 완성차 원가까지 번졌습니다. 재고가 많은 회사는 그 비용을 가격에 넘기기 어렵습니다.\n\nhttps://www.bloomberg.com/opinion/articles/2026-12-23/stellantis-isn-t-short-of-cash-it-s-short-of-credibility",
+   "document": null,
+   "links": [
+    "https://www.bloomberg.com/opinion/articles/2026-12-23/stellantis-isn-t-short-of-cash-it-s-short-of-credibility"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 2.84,
+   "date_kst": "2026-12-27 09:36"
+  },
+  {
+   "id": 30310,
+   "url": "https://t.me/silvermansachs_routine/30310",
+   "date": "2026-12-27T00:33:03+00:00",
+   "views": "191",
+   "text": "콜센터 기업 코넥타, 빚 €11.5억을 주식으로 전환\n\n사모펀드 ICG가 경영권을 창업자와 대출기관에 넘깁니다. 대출기관은 선순위 대출 전액을 주식으로 바꾸고, 창업자와 함께 약 €1.2억을 새로 넣습니다. 직원 10만 명이 넘는 회사로, AI 소프트웨어와의 경쟁에 밀려 어려움을 겪었습니다.\n\n💡 왜 중요: AI가 사람이 하던 외주 업무를 대체하면서, 그 손실이 사모펀드와 대출기관까지 번진 사례입니다.\n\nhttps://www.bloomberg.com/news/articles/2026-12-26/konecta-lenders-find-deal-to-cut-1-1-billion-debt-raise-money",
+   "document": null,
+   "links": [
+    "https://www.bloomberg.com/news/articles/2026-12-26/konecta-lenders-find-deal-to-cut-1-1-billion-debt-raise-money"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.75,
+   "date_kst": "2026-12-27 09:33",
+   "also_in": [
+    "https://t.me/silvermansachs_routine/30311"
+   ]
+  },
+  {
+   "id": 9231,
+   "url": "https://t.me/aiinnovationstudio/9231",
+   "date": "2026-12-27T00:07:14+00:00",
+   "views": "139",
+   "text": "📌 Anthropic이 Claude에 '플레이어블 페이지'라는 새 형식을 준비 중인 것으로 확인됐습니다\n\n1. 대화 안에 제목·부제와 썸네일이 붙은 미리보기 카드가 뜨고, 누르면 웹·데스크톱에서는 옆 패널, 모바일 앱에서는 전체 화면으로 열립니다. 각 페이지는 자기 샌드박스에서 따로 돌고, 새로고침해도 열린 채로 고정됩니다.\n\n2. 진행 상황을 기억합니다. '4단계 중 2단계'처럼 현재 위치와 누른 요소를 추적하고, 페이지 안에서 던진 질문은 대화 스레드로 되돌아와 답을 이어받습니다. 기사 예시는 케플러 법칙을 설명하는 4단계 '궤도 탐험' 페이지였습니다.\n\n3. 아직 공식 발표도 출시도 없습니다. TestingCatalog가 미공개 상태로 확인한 기능이라 출시 시점과 대상 요금제는 알 수 없고, 공유·관전 화면에는 보이지 않는 개인 세션 전용으로 설계돼 있습니다.\n\n출처:\nhttps://www.testingcatalog.com/anthropic-is-developing-playable-pages-for-claude/\n\n인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#Claude #Anthropic #생성형UI #AI에이전트 #아티팩트",
+   "document": null,
+   "links": [
+    "https://www.testingcatalog.com/anthropic-is-developing-playable-pages-for-claude/",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23Claude",
+    "?q=%23Anthropic",
+    "?q=%23%EC%83%9D%EC%84%B1%ED%98%95UI",
+    "?q=%23AI%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8",
+    "?q=%23%EC%95%84%ED%8B%B0%ED%8C%A9%ED%8A%B8"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.51,
+   "date_kst": "2026-12-27 09:07"
+  },
+  {
+   "id": 30312,
+   "url": "https://t.me/silvermansachs_routine/30312",
+   "date": "2026-12-27T00:34:08+00:00",
+   "views": "188",
+   "text": "일본 ’마이넘버‘ 포털 해킹, 약 30만 명 정보 유출 가능성 (12/25)\n\n지난 토요일 접속 오류를 조사하다 침입을 발견했습니다. 지금까지 계좌번호 약 1만1천 개와 신분증 번호 약 9천 개의 유출 가능성이 확인됐습니다. 연금과 여권 신청에 쓰는 서비스인데, 1월 복구가 목표입니다.\n\n💡 왜 중요: 정부의 핵심 신원 시스템이 뚫렸습니다. 일본의 공공 보안 예산 논의로 이어질 수 있습니다.\n\nhttps://www.bloomberg.com/news/articles/2026-12-25/japan-national-id-site-hack-exposes-personal-data-of-thousands",
+   "document": null,
+   "links": [
+    "https://www.bloomberg.com/news/articles/2026-12-25/japan-national-id-site-hack-exposes-personal-data-of-thousands"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 2.44,
+   "date_kst": "2026-12-27 09:34"
+  },
+  {
+   "id": 9234,
+   "url": "https://t.me/aiinnovationstudio/9234",
+   "date": "2026-12-27T01:41:48+00:00",
+   "views": "78",
+   "text": "[ AI와 실시간 합주가 가능해졌다 ]\n\n구글 딥마인에서 실시간 음악 반주 모델인 Magenta RealTime 3(MRT3)을 공개 했습니다🔥🔥\n\n사용자가 어떤 방식으로든 연주를 하면 320ms 이후를 예측해 박자를 맞추며 음악 스타일부터 베이스, 드럼 등 AI가 담당하는 악기를 지정도 가능해요🚀\n\n✅ 영상을 순서대로 보면\n1️⃣ Live Accompaniment Model\n- 사용자가 허밍하며 악기를 드럼을 선택하고 비트를 설정하면 그대로 따라쳐줌\n- 이후 70년대 펑크 리듬 섹션으로 바꿨더니 베이스와 드럼으로 연결\n\n2️⃣ Plays along with any audio\n- 일렉&베이스 연주를 하며 드럼을 쳐달라고 옵션을 설정\n- MIDI 없이도 두 사람의 연주를 듣고 알아서 쳐줌\n\n3️⃣ Improvise new layers\n- 인풋을 참고해서 새로운 레이어를 짜줌\n- 설정은 인풋을 얼마나 참고할지를 수치로 정할 수 있음\n\n등등 너무 신기한 데모영상입니다😎\n\n특정 영역이 부족하거나 없는 아티스트들이 AI의 도움을 받아 많은 기회를 만들 기회가 오고 있네요👍👍\n\n👉 원문 보기 👈",
+   "document": null,
+   "links": [
+    "https://x.com/GoogleMagenta/status/2130345319649219027?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E2130345319649219027%7Ctwgr%5Ed7cc43e410bd91bec7a79cd6afc00802883e46e2%7Ctwcon%5Es1_&amp;ref_url=https%3A%2F%2Fwww.gongosam.com%2Fblog%2Fgoogle-magenta-realtime-3-live-accompaniment"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.4,
+   "date_kst": "2026-12-27 10:41"
+  },
+  {
+   "id": 97434,
+   "url": "https://t.me/jump0000/97434",
+   "date": "2026-12-27T00:57:11+00:00",
+   "views": "148",
+   "text": "💻 SK하이닉스, 8단 HBM4E 생산 시작 [Reuters]\n\n📌 1c DRAM 기반 8단 HBM4E, 엔비디아 공급사 생산 돌입\n엔비디아(NVDA) 공급사 SK하이닉스, 27일 발표\n\n6세대 10나노급(1c) DRAM 적용, 32Gb 다이로 HBM4보다 용량 증가\n\n성능·전력효율 개선\n\n📌 샘플 공급용 생산, 대량 양산은 루빈 울트라 시기에 달려\n저스틴 김 사장 \"여러 고객사에 퀄 테스트용 제품 공급 가능\", 시점은 밝히지 않음\n\n옴디아 송 수석애널리스트, 대량 출하보다 샘플 공급 목적으로 분석\n\n실제 양산은 베라 루빈 울트라 시기에 좌우, 빠르면 내년 하반기 시작 전망\n\n📌 삼성전자 추격, 내년 HBM 출하량 비슷해질 전망\n삼성전자는 올해 SK하이닉스와의 격차를 빠르게 좁힘\n\n송 수석애널리스트, 내년 삼성전자 HBM 출하량이 SK하이닉스와 비슷할 것으로 전망\n\n💻반도체 소부장💻[그로쓰리서치]\nhttps://telegram.me/growth_semi",
+   "document": null,
+   "links": [
+    "https://telegram.me/growth_semi"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 2.21,
+   "date_kst": "2026-12-27 09:57"
+  },
+  {
+   "id": 30314,
+   "url": "https://t.me/silvermansachs_routine/30314",
+   "date": "2026-12-27T00:36:10+00:00",
+   "views": "248",
+   "text": "자산을 나눠 줄까, 복지를 늘릴까 (앨리슨 슈레이거)\n\n공화당은 신생아에게 주식 계좌를 주는 ’트럼프 계좌‘로 개인의 자산 보유를 늘리려 합니다. 민주당은 의료와 연금 같은 보편 복지를 키우려 합니다. 필자는 부채가 $41조인 미국이 감당할 수 있는 쪽은 자산 모델이라고 주장합니다.\n\n💡 왜 중요: 자산 모델은 정부 돈이 증시로 들어가는 구조이고, 복지 모델은 재정과 국채 금리에 부담입니다. 필자는 보수 성향 연구소 소속입니다.\n\nhttps://www.bloomberg.com/opinion/articles/2026-12-26/this-is-the-defining-economic-policy-debate-of-our-time",
+   "document": null,
+   "links": [
+    "https://www.bloomberg.com/opinion/articles/2026-12-26/this-is-the-defining-economic-policy-debate-of-our-time"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 2.18,
+   "date_kst": "2026-12-27 09:36"
+  },
+  {
+   "id": 6260,
+   "url": "https://t.me/koreajjirasi/6260",
+   "date": "2026-12-27T02:39:42+00:00",
+   "views": "99",
+   "text": "받으라슈)\n\nhttps://www.youtube.com/watch?v=IxU_WRfxJcA\n\n흔들리는 캠퍼스마다\n탄핵 규탄이 울려 퍼진 거야\n겨울방학인 건가 뒤돌아보지만\n새벽 총회까지 모여든 거야\n\n신촌에서 국회 앞에서\n사법부 독립 외치는 거야\n정족수가 찰까 밤새워 기다려\n압도적 찬성으로 가결된 거야\n\n밀어붙이다 보면 항상 이렇게 당내\n찬반이 갈려 결국 철회론이 나올까 봐\n지금 대화하자며 계속 이렇게 문을\n열어둬야 한단 말과 단일대오 맞서네\n\n거세지는 여론 속에서\n조희대 탄핵 흔들린 거야\n표결해 보잔 말은 당에 위임하고\n졸속 추진이란 비판 남은 거야\n\n흔들리는 당론 속에서\n대학생 총회 함성만 커지네\n철회하긴 어렵단 의견이 많지만\n그냥 지지율만 바라보는 거야",
+   "document": null,
+   "links": [
+    "https://www.youtube.com/watch?v=IxU_WRfxJcA"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.93,
+   "date_kst": "2026-12-27 11:39"
+  },
+  {
+   "id": 30308,
+   "url": "https://t.me/silvermansachs_routine/30308",
+   "date": "2026-12-27T00:29:04+00:00",
+   "views": "183",
+   "text": "러시아 LNG, 유럽 금수 전 마지막 항해\n\n야말 LNG 공장을 떠난 2척이 EU 금지 시한 전에 도착하는 마지막 배가 될 수 있습니다. 한 척은 일요일, 다른 한 척은 12/31 도착 예정입니다. 12월 들어 26일까지 출항은 18건으로 1년 전 19건과 비슷합니다. 다음 배는 1/3 도착으로 표시돼 있어 터키로 갈 가능성이 거론됩니다.\n\n💡 왜 중요: 생산이 줄지 않아도 배와 보험이 막히면 물량이 몇 주 동안 시장에서 빠질 수 있습니다.\n\nhttps://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
+   "document": null,
+   "links": [
+    "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.91,
+   "date_kst": "2026-12-27 09:29"
+  },
+  {
+   "id": 30313,
+   "url": "https://t.me/silvermansachs_routine/30313",
+   "date": "2026-12-27T00:35:02+00:00",
+   "views": "218",
+   "text": "뱅크오브인디아, 해킹 시도에 이체 중단 (12/25)\n\n일부 고객의 로그인 정보가 새어 나간 것으로 의심됩니다. 개인과 기업의 인터넷뱅킹, 모바일뱅킹에서 이체와 수취인 추가를 막았습니다. 은행은 실적에 중대한 영향은 없다고 밝혔습니다. 인도에서는 스테이트뱅크 등 다른 은행 4곳도 최근 비슷한 사고를 알렸습니다.\n\n💡 왜 중요: 한 은행의 사고가 아니라 업계 전체의 문제로 번졌습니다.\n\nhttps://www.bloomberg.com/news/articles/2026-12-25/bank-of-india-halts-fund-transfers-after-suspected-data-breach",
+   "document": null,
+   "links": [
+    "https://www.bloomberg.com/news/articles/2026-12-25/bank-of-india-halts-fund-transfers-after-suspected-data-breach"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.82,
+   "date_kst": "2026-12-27 09:35"
+  },
+  {
+   "id": 97432,
+   "url": "https://t.me/jump0000/97432",
+   "date": "2026-12-27T00:50:32+00:00",
+   "views": "211",
+   "text": "SK하이닉스, 업계 최초 'HBM4E' 8단 조기 양산 돌입\n\n키워드: #급증\n\n지난 6월 HBM4E 12단(48GB) 샘플을 공급한 데 이어, 시장 수요 변화에 선제적으로 대응해 8단 제품 양산... 모듈) 수요가 급증하고 있다. 이에 따라 고객사 요구가 32Gb(기가비트) D램 단품 칩 8개를 쌓은 32GB 제품...\n\n본문보기",
+   "document": null,
+   "links": [
+    "?q=%23%EA%B8%89%EC%A6%9D",
+    "https://n.news.naver.com/mnews/article/030/0003500906?sid=105"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체"
+   ],
+   "score": 1.47,
+   "date_kst": "2026-12-27 09:50"
+  },
+  {
+   "id": 6259,
+   "url": "https://t.me/koreajjirasi/6259",
+   "date": "2026-12-27T02:33:19+00:00",
+   "views": "144",
+   "text": "받으라슈)\n\n민석이 ㅈ 병신새기 ㅋㅋㅋㅋㅋ \n대가리 존나 굴려봐도 답 안나오니까 \n이렇게 된 거 묻고 무조건 직진!!! 이지랄하고있네 ㅋㅋㅋㅋㅋㅋ\n\nhttps://www.yna.co.kr/view/AKR20261227023800001",
+   "document": null,
+   "links": [
+    "https://www.yna.co.kr/view/AKR20261227023800001"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.32,
+   "date_kst": "2026-12-27 11:33"
+  },
+  {
+   "id": 6261,
+   "url": "https://t.me/koreajjirasi/6261",
+   "date": "2026-12-27T02:47:41+00:00",
+   "views": "46",
+   "text": "받으라슈)\n\n봄)부즈엉무새들 갑자기 경북대에 긁혀서 크누피아(경북대 학생증 앱) 쓰지 말고 종이투표 하라고 개지랄 중\n\n학생총회가 즈그들 자유와 혁신 당대회처럼 100명 모여서 30명 투표하는 동네 반상회인줄 아는 듯",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.3,
+   "date_kst": "2026-12-27 11:47"
+  },
+  {
+   "id": 54922,
+   "url": "https://t.me/free_life59/54922",
+   "date": "2026-12-27T00:58:04+00:00",
+   "views": "485",
+   "text": "멀티태스킹 덕분에 우리는 이제 하루 32시간을 살고 있습니다. 우리의 뇌는 지쳐가고 있습니다_WSJ\n\nhttps://m.blog.naver.com/tama2020/224532150316\n\n#솔로몬 님",
+   "document": null,
+   "links": [
+    "https://m.blog.naver.com/tama2020/224532150316",
+    "?q=%23%EC%86%94%EB%A1%9C%EB%AA%AC"
+   ],
+   "source": "프리라이프",
+   "handle": "free_life59",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.28,
+   "date_kst": "2026-12-27 09:58",
+   "also_in": [
+    "https://t.me/silvermansachs_routine/30317"
+   ]
+  },
+  {
+   "id": 24944,
+   "url": "https://t.me/bbong_tta/24944",
+   "date": "2026-12-27T01:55:12+00:00",
+   "views": "419",
+   "text": "https://n.news.naver.com/mnews/article/001/0016521402?rc=N&ntype=RANKING\n\n원서 쓸 때 닉스 300\n붙고 나니 닉스 100\n\n가겠냐?ㅋㅋㅋ",
+   "document": null,
+   "links": [
+    "https://n.news.naver.com/mnews/article/001/0016521402?rc=N&ntype=RANKING"
+   ],
+   "source": "돼지바",
+   "handle": "bbong_tta",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.27,
+   "date_kst": "2026-12-27 10:55"
+  },
+  {
+   "id": 30516,
+   "url": "https://t.me/slowstockT/30516",
+   "date": "2026-12-27T01:03:38+00:00",
+   "views": "3.38K",
+   "text": "#농구천재 님\n[Review] 리더는 언제 차이를 만들어내는가 - 그리고 투자 관점에서는?\nhttps://m.blog.naver.com/tosoha1/224531221735",
+   "document": null,
+   "links": [
+    "?q=%23%EB%86%8D%EA%B5%AC%EC%B2%9C%EC%9E%AC",
+    "https://m.blog.naver.com/tosoha1/224531221735"
+   ],
+   "source": "주식과 부동산",
+   "handle": "slowstockT",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.24,
+   "date_kst": "2026-12-27 10:03"
+  },
+  {
+   "id": 365439,
+   "url": "https://t.me/hankyung_fin/365439",
+   "date": "2026-12-27T02:30:24+00:00",
+   "views": "76",
+   "text": "\"금리 0.25%P 오르면 이자 1.9조 늘어\"…저소득 자영업자 연체율 10년 만에 최고\nhttps://www.hankyung.com/article/2026122737297",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122737297"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 0.84,
+   "date_kst": "2026-12-27 11:30"
+  },
+  {
+   "id": 365436,
+   "url": "https://t.me/hankyung_fin/365436",
+   "date": "2026-12-27T01:40:25+00:00",
+   "views": "198",
+   "text": "생닭 1000원인데…치킨은 왜 2만원 넘을까 [정희원의 한입물가]\nhttps://www.hankyung.com/article/202612273620i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612273620i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.81,
+   "date_kst": "2026-12-27 10:40"
+  },
+  {
+   "id": 365429,
+   "url": "https://t.me/hankyung_fin/365429",
+   "date": "2026-12-27T00:45:24+00:00",
+   "views": "288",
+   "text": "10년간 6000만원 모았는데 맞선 5번 퇴짜…中 남성들의 눈물 [차이나 워치]\nhttps://www.hankyung.com/article/202612273638i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612273638i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.53,
+   "date_kst": "2026-12-27 09:45"
+  },
+  {
+   "id": 365434,
+   "url": "https://t.me/hankyung_fin/365434",
+   "date": "2026-12-27T01:25:24+00:00",
+   "views": "216",
+   "text": "\"35년간 3000만명 탔다\"…서울대공원 리프트, 추억 속으로\nhttps://www.hankyung.com/article/2026122736857",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122736857"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.5,
+   "date_kst": "2026-12-27 10:25"
+  },
+  {
+   "id": 365440,
+   "url": "https://t.me/hankyung_fin/365440",
+   "date": "2026-12-27T02:38:24+00:00",
+   "views": "52",
+   "text": "호떡·핫도그·고구마값 줄줄이 올랐다…겨울 간식도 ‘물가 한파’ [정지은의 맛케팅]\nhttps://www.hankyung.com/article/202612273798i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612273798i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.23,
+   "date_kst": "2026-12-27 11:38"
+  },
+  {
+   "id": 365435,
+   "url": "https://t.me/hankyung_fin/365435",
+   "date": "2026-12-27T01:25:26+00:00",
+   "views": "217",
+   "text": "'알바생 시점' 15분 영상에 열광…매출 급증한 '이 프랜차이즈'\nhttps://www.hankyung.com/article/202612273696i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612273696i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.21,
+   "date_kst": "2026-12-27 10:25"
+  },
+  {
+   "id": 365428,
+   "url": "https://t.me/hankyung_fin/365428",
+   "date": "2026-12-26T22:17:25+00:00",
+   "views": "1.23K",
+   "text": "밥은 110g, 고기는 120g…'한 끼만큼' 줄이는 식품업계\nhttps://www.hankyung.com/article/2026122734697",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122734697"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.2,
+   "date_kst": "2026-12-27 07:17"
+  },
+  {
+   "id": 117525,
+   "url": "https://t.me/companyreport/117525",
+   "date": "2026-12-26T23:00:12+00:00",
+   "views": "113",
+   "text": "[단독] 2026-12-27 단독 뉴스 정리(전일부터 오전 8시까지)\n\nhttps://stockinfo7.com/article/only/2042",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/article/only/2042"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.2,
+   "date_kst": "2026-12-27 08:00"
+  },
+  {
+   "id": 117526,
+   "url": "https://t.me/companyreport/117526",
+   "date": "2026-12-26T23:00:12+00:00",
+   "views": "117",
+   "text": "[속보] 2026-12-27 속보 뉴스 정리(전일부터 오전 8시까지)\n\nhttps://stockinfo7.com/article/speed/2069",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/article/speed/2069"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.2,
+   "date_kst": "2026-12-27 08:00"
+  },
+  {
+   "id": 365430,
+   "url": "https://t.me/hankyung_fin/365430",
+   "date": "2026-12-27T01:03:24+00:00",
+   "views": "254",
+   "text": "오리온 협력사 포털 해킹…주민번호 등 개인정보 2440건 유출\nhttps://www.hankyung.com/article/202612273667i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612273667i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.2,
+   "date_kst": "2026-12-27 10:03"
+  },
+  {
+   "id": 365431,
+   "url": "https://t.me/hankyung_fin/365431",
+   "date": "2026-12-27T01:12:25+00:00",
+   "views": "241",
+   "text": "크리스마스에 쓰러진 외국인 살린 CU 점주…심폐소생술로 구조\nhttps://www.hankyung.com/article/202612273684i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612273684i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 0.2,
+   "date_kst": "2026-12-27 10:12"
+  },
+  {
+   "id": 365438,
+   "url": "https://t.me/hankyung_fin/365438",
+   "date": "2026-12-27T02:24:24+00:00",
+   "views": "89",
+   "text": "HRCap '채용·컨설팅 통합' AI 엔진, 美 특허 정식 등록\nhttps://www.hankyung.com/article/202612273757i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612273757i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 0.2,
+   "date_kst": "2026-12-27 11:24"
+  },
+  {
+   "id": 117524,
+   "url": "https://t.me/companyreport/117524",
+   "date": "2026-12-26T22:10:03+00:00",
+   "views": "111",
+   "text": "[주식뉴스!] 2026-12-27 오전 리포트\nhttps://stockinfo7.com/etc/report/today/view/5269",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/etc/report/today/view/5269"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -0.31,
+   "date_kst": "2026-12-27 07:10"
+  },
+  {
+   "id": 30306,
+   "url": "https://t.me/silvermansachs_routine/30306",
+   "date": "2026-12-27T00:20:37+00:00",
+   "views": "188",
+   "text": "SK하이닉스, ‘HBM4E’ 개발 완료하고 양산 개시\nhttps://news.skhynix.co.kr/mass-production-hbm4e/",
+   "document": null,
+   "links": [
+    "https://news.skhynix.co.kr/mass-production-hbm4e/"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체"
+   ],
+   "score": -0.8,
+   "date_kst": "2026-12-27 09:20",
+   "also_in": [
+    "https://t.me/jump0000/97433"
+   ]
+  },
+  {
+   "id": 30316,
+   "url": "https://t.me/silvermansachs_routine/30316",
+   "date": "2026-12-27T00:40:49+00:00",
+   "views": "304",
+   "text": "#opinion \n\n계속 돌아가는 형태를 보면\n\n27년은 국내외 SI 기업들에게 P,Q 동시에 높이는 사업기회들이 꽤나 펼쳐지지않을까..",
+   "document": null,
+   "links": [
+    "?q=%23opinion"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.81,
+   "date_kst": "2026-12-27 09:40"
+  },
+  {
+   "id": 6255,
+   "url": "https://t.me/koreajjirasi/6255",
+   "date": "2026-12-27T02:25:23+00:00",
+   "views": "183",
+   "text": "받으라슈)\n\nhttps://youtu.be/9izN8YdkHE8?si=wsOu7L-gmCTL2gBC\n\n삭제되기전에 보세요",
+   "document": null,
+   "links": [
+    "https://youtu.be/9izN8YdkHE8?si=wsOu7L-gmCTL2gBC"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.83,
+   "date_kst": "2026-12-27 11:25"
+  },
+  {
+   "id": 6254,
+   "url": "https://t.me/koreajjirasi/6254",
+   "date": "2026-12-27T02:13:37+00:00",
+   "views": "219",
+   "text": "받으라슈)\n\nhttps://n.news.naver.com/article/023/0004017675?sid=103",
+   "document": null,
+   "links": [
+    "https://n.news.naver.com/article/023/0004017675?sid=103"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.84,
+   "date_kst": "2026-12-27 11:13"
+  },
+  {
+   "id": 24945,
+   "url": "https://t.me/bbong_tta/24945",
+   "date": "2026-12-27T01:56:05+00:00",
+   "views": "401",
+   "text": "https://n.news.naver.com/article/215/0001277591",
+   "document": null,
+   "links": [
+    "https://n.news.naver.com/article/215/0001277591"
+   ],
+   "source": "돼지바",
+   "handle": "bbong_tta",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.88,
+   "date_kst": "2026-12-27 10:56"
+  },
+  {
+   "id": 6258,
+   "url": "https://t.me/koreajjirasi/6258",
+   "date": "2026-12-27T02:31:46+00:00",
+   "views": "142",
+   "text": "받으라슈)\n\nhttps://www.youtube.com/watch?v=NAJX7OF86Zw",
+   "document": null,
+   "links": [
+    "https://www.youtube.com/watch?v=NAJX7OF86Zw"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.88,
+   "date_kst": "2026-12-27 11:31"
+  },
+  {
+   "id": 6253,
+   "url": "https://t.me/koreajjirasi/6253",
+   "date": "2026-12-26T23:47:39+00:00",
+   "views": "498",
+   "text": "받으라슈)\n\n받돌아슈 팔로워 3K ㅊㅋㅊㅋ 5K가즈아",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.93,
+   "date_kst": "2026-12-27 08:47"
+  },
+  {
+   "id": 19223,
+   "url": "https://t.me/cpshelter/19223",
+   "date": "2026-12-26T23:47:29+00:00",
+   "views": "379",
+   "text": "https://naver.me/50BNfBog",
+   "document": null,
+   "links": [
+    "https://naver.me/50BNfBog"
+   ],
+   "source": "반붐온? 방붐온?",
+   "handle": "cpshelter",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.94,
+   "date_kst": "2026-12-27 08:47"
+  },
+  {
+   "id": 8634,
+   "url": "https://t.me/scdzito/8634",
+   "date": "2026-12-27T01:54:08+00:00",
+   "views": "606",
+   "text": "삼천당❤️제인스트리트",
+   "document": null,
+   "links": [],
+   "source": "니체의 시간",
+   "handle": "scdzito",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "삼천당제약"
+   ],
+   "score": -0.97,
+   "date_kst": "2026-12-27 10:54"
+  },
+  {
+   "id": 19224,
+   "url": "https://t.me/cpshelter/19224",
+   "date": "2026-12-27T01:49:51+00:00",
+   "views": "191",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "반붐온? 방붐온?",
+   "handle": "cpshelter",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2026-12-27 10:49"
+  },
+  {
+   "id": 365432,
+   "url": "https://t.me/hankyung_fin/365432",
+   "date": "2026-12-27T01:19:24+00:00",
+   "views": "225",
+   "text": "영하권 추위에 히터 매출 42% 뛰었다…난방가전 ‘불티’\nhttps://www.hankyung.com/article/202612273701i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612273701i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.5,
+   "date_kst": "2026-12-27 10:19"
+  },
+  {
+   "id": 365433,
+   "url": "https://t.me/hankyung_fin/365433",
+   "date": "2026-12-27T01:22:24+00:00",
+   "views": "222",
+   "text": "SK하이닉스, HBM4E 8단 개발 완료…양산 체제 돌입\nhttps://www.hankyung.com/article/202612273664i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202612273664i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "반도체"
+   ],
+   "score": -1.8,
+   "date_kst": "2026-12-27 10:22"
+  },
+  {
+   "id": 365437,
+   "url": "https://t.me/hankyung_fin/365437",
+   "date": "2026-12-27T02:19:24+00:00",
+   "views": "99",
+   "text": "\"3년간 반값, 갈아 탈까\"…5세대 실손보험의 득과 실\nhttps://www.hankyung.com/article/2026122737627",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2026122737627"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.81,
+   "date_kst": "2026-12-27 11:19"
+  },
+  {
+   "id": 117522,
+   "url": "https://t.me/companyreport/117522",
+   "date": "2026-12-26T22:00:01+00:00",
+   "views": "90",
+   "text": "오늘의 주요 주식 일정\n https://stockinfo7.com/stock/event/list",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/stock/event/list"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.87,
+   "date_kst": "2026-12-27 07:00"
+  },
+  {
+   "id": 48187,
+   "url": "https://t.me/corevalue/48187",
+   "date": "2026-12-27T00:23:01+00:00",
+   "views": "2.52K",
+   "text": "연휴, 강추위에도\nhttps://naver.me/5qLQsDhZ",
+   "document": null,
+   "links": [
+    "https://naver.me/5qLQsDhZ"
+   ],
+   "source": "가치투자클럽",
+   "handle": "corevalue",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.91,
+   "date_kst": "2026-12-27 09:23"
+  },
+  {
+   "id": 48188,
+   "url": "https://t.me/corevalue/48188",
+   "date": "2026-12-27T00:27:02+00:00",
+   "views": "2.44K",
+   "text": "https://naver.me/FZoLKVm1",
+   "document": null,
+   "links": [
+    "https://naver.me/FZoLKVm1"
+   ],
+   "source": "가치투자클럽",
+   "handle": "corevalue",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.94,
+   "date_kst": "2026-12-27 09:27"
+  },
+  {
+   "id": 9232,
+   "url": "https://t.me/aiinnovationstudio/9232",
+   "date": "2026-12-27T01:02:23+00:00",
+   "views": "107",
+   "text": "AI 뉴스 (26/12/27)\n\n■ 앤트그룹, 5,600억 파라미터 멀티모달 AI 모델 Ling-3.3-flash 공개\n\n■ SK하이닉스, 차세대 8단 HBM4E 생산 개시\n\n■ 앤스로픽, Claude의 웹사이트 자동 로그인 기능 베타 확대\n\n■ 엔비디아, 추론 연산량을 조절하는 소형 AI 모델 Dory 2.0 주목\n\n■ 소프트뱅크, AI 데이터센터 개발 자회사 SB Energy의 IPO 계획 보류\n\n■ 텐센트, 중국 엔플레임과 2028년까지 AI 가속기 공급 계약 확대 추진\n\n■ 구글, AI 검색 광고 확대 및 Gemini 기반 업무 자동화 강화\n\n■ 일본 사카나 AI, 정부 지원 피지컬 AI 연구개발 사업에 선정\n\n■ 중국, AI 학습 데이터 활용 및 권리 보호 관련 제도 정비 가속화\n\n■ 스페인 BBVA은행, AI 에이전트에 고객 비밀번호 제공을 금지하는 약관 도입 추진\n\n■ 삼성전자, HBM4 공급 확대로 SK하이닉스와의 시장 격차 축소\n\n■ 글로벌 AI 기업, 개발 속도와 안전성 문제로 연구인력 이탈 관련 우려 확대\n\n인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n\n#인공지능정보 #AI정보 #인공지능뉴스 #AI뉴스",
+   "document": null,
+   "links": [
+    "https://t.me/aiinnovationstudio",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%A0%95%EB%B3%B4",
+    "?q=%23AI%EC%A0%95%EB%B3%B4",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EB%89%B4%EC%8A%A4",
+    "?q=%23AI%EB%89%B4%EC%8A%A4"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": -2.21,
+   "date_kst": "2026-12-27 10:02"
+  }
+ ]
+}
