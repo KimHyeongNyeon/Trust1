@@ -1,0 +1,1858 @@
+{
+ "generated_at": "2027-01-02T06:48:43.233672+09:00",
+ "window_hours": 12.0,
+ "n_posts": 81,
+ "errors": [
+  {
+   "source": "scrapscraptruth",
+   "error": "웹 미리보기 꺼짐 → 글별 위젯으로 대체 수집",
+   "fallback": {
+    "scanned_from": 41960,
+    "hidden": 4,
+    "resolved": 4,
+    "unresolved": 0,
+    "unresolved_from": {},
+    "last_id": 41964,
+    "last_url": "https://t.me/scrapscraptruth/41964"
+   }
+  }
+ ],
+ "naver_blog_links": {
+  "highk27/224534698686": [
+   "https://t.me/scrapscraptruth/41961"
+  ],
+  "a463508/224538698280": [
+   "https://t.me/scrapscraptruth/41963"
+  ],
+  "ranto28/224539637156": [
+   "https://t.me/slowstockT/30548",
+   "https://t.me/Ten_level/96206"
+  ]
+ },
+ "posts": [
+  {
+   "url": "https://blog.naver.com/ranto28/224539637156",
+   "title": "SK하이닉스가 20년된 구형 DUV를 9조원어치나 사는 비밀",
+   "text": "SK하이닉스가 20년된 구형 DUV를 9조원어치나 사는 비밀\nSK하이닉스가 네덜란드의 ASML로부터 9조3천억원어치의 반도체 장비를 구입한다고 공시했습니다.\n\n구입하는 장비의 종류에 의미가 있어 보여서, 히스토리와 함께 정리해 봅니다.\n\n공부하는 의미에서 이론적인 부분이 들어 있습니다.\n\n\n\n\n\n\n1. 반도체 회사들은 회로를 작게 그리고 싶어 함.\n\n\n2. 가로세로가 각각 1cm인 반도체를 만들다가, 똑같은 성능의 반도체를 가로세로 0.5cm로 만들 수 있게 되었다고 가정해 봄.\n\n\n3. 반도체 1개를 만들던 면적에서 4개의 반도체를 만들 수 있게 됨.\n\n\n4. 웨이퍼 한 장으로 반도체를 100개 만들던 회사가 400개를 만들 수 있다면 원가경쟁력이 크게 좋아질 수 있음.\n\n\n\n5. 같은 면적에 더 많은 회로를 집어넣어서 반도체의 성능과 용량을 높일 수도 있음.\n\n\n6. 반도체 회사들이 회로의 선폭을 줄이는 데 천문학적인 돈을 쏟아붓는 이유임.\n\n\n7. 반도체의 회로는 빛을 이용해서 그리는데, 빛이 파동의 성질을 가지고 있다는 게 문제임.\n\n\n8. 방파제 중간에 배들이 드나들 수 있도록 입구를 하나 만들어 놓았다고 가정해 봄.\n\n\n9. 바다에서 밀려오던 파도가 방파제 입구를 통과하면 입구의 폭만큼 일직선으로 들어오지 않음.\n\n\n10. 입구를 통과한 파도가 부채꼴 모양으로 퍼지면서 방파제 뒤쪽까지 들어오게 됨.\n\n\n\n\n11. 빛도 비슷함.\n\n\n12. 가느다란 틈을 만들어서 빛을 통과시켜도 틈의 크기만큼만 통과하지 않고 주변으로 퍼지게 됨.\n\n\n13. 회로 두 개를 바짝 붙여서 그리려고 하면 퍼진 빛들이 겹치면서 두 개의 회로를 구분하기 어려워지는 것임.\n\n\n14. 반도체 장비회사들이 이 문제를 해결하기 위해 처음 집중했던 것은 빛의 파장을 줄이는 것이었음.\n\n\n15. 무지개를 보면 빨주노초파남보의 순서로 색깔이 나타남.\n\n© CoolPubilcDomains, 출처 OGQ\n\n\n16. 빨간색은 파장이 길고 보라색으로 갈수록 파장이 짧아짐.\n\n\n17. 빨간색을 벗어나서 파장이 더 길어지면 적외선이 되고, 보라색을 벗어나서 파장이 더 짧아지면 자외선이 됨.\n\n\n18. 반도체 장비회사들은 점점 파장이 짧은 빛을 찾아가기 시작함.\n\n\n19. 수은램프(436nm)→ 불화크립톤(248nm)→ 불화아르곤(193nm)→ 불소(157nm)→ 극자외선(13.5nm) 순으로 파장이 짧아짐.\n\n\n20. 1나노미터(nm)는 10억분의 1m임.\n\n\n21. 불화크립톤(248nm)과 불화아르곤(193nm)의 빛을 이용하는 장비를 심자외선(Deep Ultraviolet) 노광장비라고 함.\n\n\n22. 줄여서 DUV라고 부르고 있음.\n\n\n23. 2000년대 초, 장비회사들은 193nm에서 157nm의 빛을 이용하는 노광장비로 넘어갈 준비를 하고 있었음.\n\n\n24. 그런데 기존 렌즈가 157nm의 빛을 제대로 통과시키지 못하는 것임.\n\n\n25. 렌즈 밑에 물을 조금 넣어보자는 아이디어가 나옴.\n\n\n26. 현미경을 사용하는 방법인데, 작은 물체를 관찰할 때 렌즈와 관찰 대상 사이에 기름 한 방울을 떨어뜨리는 것임.\n\n\n27. 유침렌즈(Oil Immersion Lens)라고 부르는 방식임.\n\n\n\n28. 공기의 굴절률은 대략 1인데, 193nm의 빛이 물을 통과할 때 물의 굴절률은 1.44 정도가 됨.\n\n\n29. 193nm의 빛을 물속에 통과시키면 물속에서의 파장이 134nm(193÷1.44) 정도로 짧아지는 것임.\n\n\n30. 193nm에서 157nm로 파장을 줄이려고 그렇게 고생했는데, 렌즈 밑에 물을 조금 넣었더니 134nm까지 줄어든 것임.\n\n\n31. 말이 쉽지, 상당히 골치 아픈 작업임.\n\n\n32. 반도체 노광장비는 웨이퍼를 올려놓은 받침대가 빠른 속도로 움직이면서 노광작업을 반복하고 있음.\n\n\n33. 빠르게 움직이는 웨이퍼와 렌즈 사이에 물을 넣어놓으면 물이 사방으로 튀고 기포가 발생함.\n\n\n34. 기포가 하나만 생겨도 물 대신 공기가 들어가게 되니 빛이 굴절되는 정도가 달라져서 불량이 발생할 수 있음.\n\n\n35. ASML은 렌즈의 아랫부분을 둥글게 감싸는 장치를 만들어서 렌즈 바로 밑에만 물이 머물도록 하는 방식으로 문제를 해결함.\n\n\n36. 액침노광(Immersion Lithography)이라고 함.\n\n\n37. 불화아르곤(ArF)에 액침(Immersion)의 첫 글자를 붙여서 ArFi라고 부르고 있음.\n\n\n\n38. 반도체 회사들은 여기에 만족하지 않고 회로를 더 작게 그려달라고 요구함.\n\n\n39. 이번에는 상당히 원초적인 방법이 등장함.\n\n\n40. 한 번에 그리기 힘들면 나눠서 그리는 것임.\n\n\n41. 1번부터 10번까지 10개의 선을 촘촘하게 그려야 한다고 가정해 봄.\n\n\n42. 선과 선 사이의 간격이 너무 좁아서 빛이 서로 겹치게 됨.\n\n\n43. 일단 1, 3, 5, 7, 9번 선만 먼저 그려줌.\n\n\n44. 선과 선 사이의 간격이 두 배로 벌어지니 그릴 수 있게 됨.\n\n\n45. 먼저 그린 모양을 아래쪽 물질에 옮겨놓고, 이번에는 2, 4, 6, 8, 10번 선을 그려 넣는 것임.\n\n\n46. 두 번에 나눠서 작업을 하면 기존 장비로는 한 번에 그리지 못하던 촘촘한 회로를 그릴 수 있게 됨.\n\n\n47. 더블 패터닝(Double Patterning)이라고 부르는 기술임.\n\n\n48. 두 배로도 부족하니 네 배로 촘촘하게 회로를 만드는 기술까지 동원하게 됨.\n\n\n49. 중국의 SMIC가 EUV 장비를 구입하지 못하는 상황에서도 7나노급 반도체를 만들 수 있었던 배경임.\n\n© CoolPubilcDomains, 출처 OGQ\n\n\n50. 더블 패터닝의 문제는 돈과 수율임.\n\n\n51. 회로를 나눠서 그리려면 노광뿐만 아니라 물질을 입히고 깎아내고 씻어내는 작업 등이 추가됨.\n\n\n52. 홀수 번째 선을 그려놓고 짝수 번째 선을 그릴 때 위치가 조금만 어긋나도 불량이 발생할 수 있음.\n\n\n53. 작업시간이 길어지고 비용은 올라가는데 수율까지 떨어질 수 있는 것임.\n\n\n54. 한쪽에서 기존 장비를 가지고 회로를 더 작게 그리는 방법을 연구하는 동안 다른 쪽에서는 아예 파장이 짧은 빛을 연구하고 있었음.\n\n\n55. 193nm,157nm 정도가 아니라 13.5nm급임.\n\n\n56. 13.5nm급은 극자외선(Extreme Ultraviolet), 줄여서 EUV라고 부르는 빛임.\n\n\n57. 이놈은 까다로운 성질이 있음.\n\n\n58. 유리렌즈 뿐만아니라 공기 중에서도 흡수됨.\n\n\n59. 공기 중에서도 흡수가 되니 빛이 지나가는 길을 진공으로 만들어줘야함.\n\n\n60. 렌즈로도 흡수되니 렌즈를 사용할 수 없어서 거울로 빛을 반사시키는 방식으로 장비를 설계함.\n\n\n\n61. 빛을 만드는 방법도 상당히 특이함.\n\n\n62. 녹인 주석을 아주 작은 물방울 모양으로 떨어뜨리고, 레이저를 쏴서 납작하게 펴줌.\n\n\n63. 납작해진 주석에 다시 강력한 레이저를 쏘면 주석이 고온의 플라스마 상태가 되면서 EUV가 발생함.\n\n\n64. 이 짓을 1초에 5만 번씩 반복하는 것임.\n\n\n65. 이렇게 만들어진 EUV를 여러 장의 특수거울에 반사시켜서 웨이퍼에 회로를 그려 넣게 됨.\n\n\n\n66. ASML이 EUV 노광장비의 상용화에 성공하면서 반도체 업계에서 대체하기 힘든 회사가 됨.\n\n\n67. 여기까지 읽으면 한 가지 의문이 생길 것임.\n\n\n68. EUV 장비가 등장했으니 기존의 DUV 장비는 슬슬 사라져야 하는 게 아닌가 하는 의문임.\n\n\n69. ASML의 2025년 사업보고서를 보면 ASML이 한 해 동안 판매한 EUV 장비는 48대였는데 DUV는 279대를 팔았음.\n\n\n70. DUV가 이렇게 많이 팔리는 이유는 반도체가 웨이퍼에 회로를 한 번 그려 넣으면 완성되는 물건이 아니기 때문임.\n\n\n71. 아파트를 짓는 것과 비슷함.\n\n© junjunsky, 출처 OGQ\n\n\n\n72. 아파트를 건설하려면 기초공사를 하고, 기둥을 세우고, 벽을 만들고, 수도관과 전선을 연결하는 작업 등을 해야 함.\n\n\n73. 반도체도 트랜지스터를 만들고, 절연막을 입히고, 구멍을 뚫고, 금속으로 배선을 만들어서 연결하는 작업 등을 함.\n\n\n74. 각각의 작업에 필요한 모양을 그려줘야 하니 웨이퍼 한 장이 노광장비를 수십 차례 거쳐 가게 됨.\n\n\n75. 그런데 모든 회로를 똑같이 가늘게 그릴 필요가 없음.\n\n\n76. 아파트 각 가정의 세면대에 연결되는 수도관과 단지 전체에 물을 공급하는 수도관의 굵기가 다른 것과 비슷함.\n\n\n77. 반도체도 트랜지스터 주변의 미세한 배선이 있는가 하면, 많은 전류를 흘려보내기 위해 일부러 굵게 만드는 전원선도 있음.\n\n\n78. 미세한 회로를 그려야 하는 곳에는 EUV를 사용하고, DUV로 충분히 그릴 수 있는 곳에는 DUV를 사용하는 것임.\n\n\n79. 그냥 EUV로 전부 그려버리면 편할 것 같은데, 장비 가격을 보면 이해가 될 것임.\n\n\n80. 위에 나온 ASML의 2025년 판매가격을 보면, DUV는 한 대에 619억원, EUV는 3,480억원이 나옴.\n\n\n81. DUV 장비로 한 번에 그릴 수 있는 회로를 굳이 3천억원이 넘는 EUV 장비에 집어넣어서 그릴 이유가 없는 것임.\n\n\n82. 2026년 12월 30일, SK하이닉스가 유형자산 취득결정이라는 공시를 하나 올림.\n\n\n83. 네덜란드의 ASML로부터 DUV 장비를 9조3천억원어치 구입하겠다는 내용이었음.\n\n유형자산 취득결정\n1. 취득물건 구분\n기계장치\n- 취득물건명\nDUV(Deep Ultraviolet) Scanner\n2. 취득내역\n취득가액(원)\n9,313,477,800,000\n자산총액(원)\n176,107,658,958,239\n자산총액대비(%)\n5.3\n대규모법인여부\n해당\n3. 거래상대\nASML Netherlands B.V.\n4. 취득목적\n메모리 반도체 생산 대응을 위한 DUV 장비 확보\n5. 취득예정일자\n2028-12-31\n6. 이사회결의일(결정일)\n2026-12-30\n- 독립(사외)이사* 참석여부\n참석(명)\n-\n불참(명)\n-\n- 감사(독립(사외)이사가 아닌 감사위원) 참석여부\n-\n7. 기타 투자판단과 관련한 중요사항\n- 상기 1항의 '취득물건'은 상대방인 ASML Netherlands B.V.와 기계장치 구매 계약을 통해 취득 예정입니다.\n\n\n84. ASML이 2025년 한 해 동안 전 세계 반도체 회사에 판매한 DUV 장비의 매출액이 120억유로였음.\n\n\n85. SK하이닉스가 이번에 계약한 금액이 65억3천만유로임.\n\n\n86. 2년간 도입하는 장비이기는 하지만, ASML의 2025년 전 세계 DUV 장비 매출액 54%에 해당하는 금액임.\n\n\n87. EUV 장비를 5번, DUV 장비를 35번 거쳐야 하는 공장이 있다고 가정해 봄.\n\n\n88. 한 달에 웨이퍼 10만 장을 투입하면 EUV 장비는 50만 번, DUV 장비는 350만 번의 노광작업을 처리해야 함.\n\n\n89. 생산량을 두 배로 늘리겠다고 EUV 장비만 두 배로 구입하면 EUV 장비에서 작업을 마친 웨이퍼들이 DUV 장비 앞에 줄을 서게 됨.\n\n\n90. 반도체 공장을 증설할 때 EUV 장비만큼이나 DUV 장비의 확보가 중요한 이유임.\n\n\n91. 신상 EUV가 나왔다고 해서 구형 DUV가 찬밥이 되는 것은 아님.\n\n\n\n\n\n\n\n\n\n© 노타, 출처\n\n\n한 줄 코멘트. 2026년 3월 EUV 12조원에 이어 12월 DUV 9조3천억원까지, 하이닉스가 1년간 공시한 노광장비만 21조원이 넘음. SK하이닉스는 메모리 반도체 증설에 상당히 공격적으로 나오는 것 같음. 방망이를 짧게 잡고 끊어 치는 삼전에 비해서 하이닉스는 방망이를 길게 잡고 풀스윙을 하는 느낌임. 잘 맞으면 홈런인데, 부담도 그만큼 큰 베팅방법임.",
+   "blog_date": "네이버 메이트・6시간 전",
+   "source": "네이버 블로그 ranto28",
+   "blog_id": "ranto28",
+   "kind": "blog_linked",
+   "tier": "individual",
+   "date": null,
+   "links": [
+    "https://blog.naver.com/ranto28/224539637156"
+   ],
+   "document": null,
+   "views": null,
+   "shared_by": [
+    "https://t.me/slowstockT/30548",
+    "https://t.me/Ten_level/96206"
+   ],
+   "topics": [
+    "반도체",
+    "바이오"
+   ],
+   "score": 9.0
+  },
+  {
+   "url": "https://blog.naver.com/highk27/224534698686",
+   "title": "2026년의 마지막 글, 행복 그리고 용기",
+   "text": "2026년의 마지막 글, 행복 그리고 용기\n1.행복\n\n과거에 가투소에 적은 글로 알바트로스님이 나를 알게 되었다고 하셨었다.\nhttps://cafe.naver.com/vilab/240160\n가치투자연구소와 함께 해 온 시간과 전환점.\n이제는 이미 많이 잊혀져서 이런 글이 의미가 있나 모르겠지만 2012년부터 가투소에 적어온 글들을 이제는 마무리를 해야할 것 같다는 생각이 들었습니다. 아무도 안궁금하겠지만ㅋ...\ncafe.naver.com\n이 글을 읽으니 당시의 내 감정이 어땠는지 떠오른다.\n그때는 뭔가 아무것도 모르는 것 같았다.\n돈을 벌면 행복해야 되는거 아니냐고. 왜 그렇지 않은거냐고.\n내가 이렇게 애써서 여기까지 왔는데 왜 돈만있고 행복은 없냐고.\n\n하지만, 이 글로 인해 알바트로스님과 만나게 되었고, 그 만남과 이후의 권유에 의해 책을 쓰게 되었고, 그것이 계기였던지 아니면 이런 시간들의 누적이었던지 모르겠지만 투자에서도 생활에서도 많이 누그러지고 편해졌다.\n덕분에 투자성과는 과거만큼 좋지 않지만\n근원을 알 수 없던 집착을 조금 덜어내고 투자이외의 것들도 투자만큼 중요하다는, 혹은 투자가 그렇게 중요하지 만은 않을 수 있다는 것을 받아들여 가고 있는 덕분에\n내 행동과 노력과 판단의 결과물을 부정하지 않고 받아들일 수 있게 되어서 과거만큼 자괴하지는 않게 되었다.\n\n위의 글을 적을때는 정말 이러지도 저러지도 못하는 내가 있었는데, 지금은 이래도 저래도 괜찮지 않나 하는 내가 있다. 이렇게 되고보니 투자가 과거보다 잘 안되는게 당연한가 싶기도 하다ㅋㅋㅋ\n\n..........\n\n전업을 하던 초기부터 나는 쓸데없는 생각이 많았다.\n이상한 테마에 얻어걸려 수익이 좀 나면 이런 회사들에 투자해서 돈을 버는게 맞냐거나 진정 회사의 가치가 높아지고 그렇게 가치에 의해 주가가 올라야 옳은거 아니냐 같은 선비같은 생각도 많이하고,\n투자라는게 그 어떤 부가가치를 생산하느냐는 생각.\n뭘했다고 이런 큰 돈을 버는가 라는 생각에 죄를 짓는것 같은 생각.\n이 사회에 전업투자자는 어떤 의미가 있냐는 생각.\n지금 생각하면 사춘기도 아닌데 정체성을 고민했던 것 같기도 하고, 목구멍이 포도청이라고 먹고살기 힘들면 이딴 생각도 못했을 것인데 '너 살만했구나' 라는 생각도 들고.\n자본주의 시장에서는 시장의 구성원으로서 할 일을 하고, 그것으로 돈을 벌고, 그것이 법적으로나 도덕적으로나 문제가 없다면 그렇게 번 돈으로 스스로와 주변을 돌보고 나아가 사회에 기여하면 충분하는 생각을 하기까지는 시간이 꽤 걸렸던 듯 하다.\n\n거기에 이어지는 생각으로 삶을 살아가는데 있어서 행복하다는 것은 무엇인가에 대한 생각도\n쓸데없는 생각인 듯 하지만 이것도 꽤 오랜 시간 이어졌다.\n\n무탈하면 행복한 거 아닌가.\n아무일이 없으면 행복한 것 아닌가.\n아프지 않은 것이 행복한 것 아닌가.\n존재하는 것으로 행복한 것이 아닌가.\n\n라는 것으로 귀결되어 가고 있다.\n\n\n\nhttps://blog.naver.com/jeunkim/222566845385\n왜 우리는 죽을 때가 돼서야 돈의 허무함을 깨달을까?\n수수께끼를 하나 풀어보자. Rich people need ( ). Poor people have ( ). If you eat (), you die. An...\nblog.naver.com\n\n< 일반적인 사람들의 돈에 대한 생각의 그래프 >\n< 조기은퇴를 꿈꾸며 빠르게 돈을 벌기위한 사람들의 돈에 대한 생각의 그래프 >\n조기은퇴를 하든 못하든 돈에 대한 생각의 고점만 높아질 뿐.....\n\n21년 말에 위 포스팅된 글을 읽으며 많은 부분이 해소되었다.(원래는 미국에 나온 기고문 같은 것이고 피우스님이 번역해주셨다.)\n저장하고 프린트도 해서 두고두고 읽었던 듯 하다. 최근까지도 읽었다.100번은 넘게 읽은 것 같다.\n위 포스팅에서 캡쳐한 위의 두 개의 그래프가 당시의 내가 '돈을 벌고나서의 나의 모습'이 '내가 상상하던 돈을 벌었을 때의 나의 모습'과 왜 다른지 이해하게 되었다.\n\n그 당시 이런 생각을 했다.\n'죽는 순간 나는 무엇을 가장 아쉬워 할까' 라는.\n\n죽는 임종의 순간에..\n\n'아 X발 돈 더벌었어야 되는데.'\n'아 X발 연평균 OO% 찍었어야 되는데.'\n'아 X발 누구누구 보다 수익율 높았어야 되는데.'\n\n.......이러고 숨이 넘어갈까? 하는 상상을 해봤다.\n이건 겪어보지 않아도 피식 웃길정도로 어처구니가 없는 상상이라는 걸 충분히 알 수 있었다.\n\n그 때부터 였다.\n돈에 대한 생각의 고점을 낮추기 위한 노력의 시작이.\n그리고 생각보다 아주 오래 걸리고 있다.\n\n\n\n\n\n\n2.용기\n\n아들이 원하는 대학을 갔다.\n투자모임마다 송년회 겸 아들넘 축하에 대한 감사겸 저녁식사를 샀다. 어제도 한우를 사서 100만원을 내고 온 터였는데.. 18년에 만든 '다모임'만 저녁식사를 안샀다. 의도한 건 아니고 당연히 송년회식을 내가 사려는 마음을 먹고 있었는데... 다들 사정이 좀 있어서 송년회 자리에 보니 절반정도가 참석을 못했어서 '오늘 사는게 맞나' 라는 생각을 하는 찰나... 참석한 절반정도의 모임원들이 대부분 투자로 몇십억씩 번 녀석들이어서 회식값 내려는 의지가 순간 사악... 사라짐을 느꼈다ㅋㅋㅋ 나는 올해 손실인데... 라는 생각?도 함께...^^;;;\n입시결과 나온지가 2주정도 지나서 아들 얘기도 별로 안나오기도 했고 돈많은 애들만 남았는데 뭐 굳이....하며 그냥 회비로 송년회를 했다ㅋㅋㅋ 아들넘 얘기가 많이 안나온 대신에 투자로 돈을 많이 벌었음에도 올해 힘들어하는 애들에게 이런저런 이야기를 열심히 해줬다. 내가 겪었던 마음들과 비슷한 과정을 겪고 있었기에 공감을 하리라 기대하며.\n\n특별히 배포가 큰 사람들을 제외하고 나처럼 그냥 새가슴인 사람들이 투자로 자산을 불려가는 과정을 돌이켜보면,\n1억에서 10억이 되는 과정이 가장 신나고 생활의 변화도 커서 투자에 대한 열정과 에너지가 가장 크다.\n가장 실질적으로 불편함을 벗어나고 내가 이런 돈을 벌 수 있다는 흥분이 넘친다.\n10억에서 20억까지도 그건 어느 정도 이어진다.\n사람에 따라 30억.. 40억... 까지도.\n그 이후부터는 돈이 주는 생활의 변화는 잘없지만 돈의 무게에 짓눌리기 쉬워지는 구간이 온다.\n돈을 벌어도 계좌의 숫자만 달라질 뿐 현실의 나는 달라진 게 없고\n벌 수 있었는데 못 번 돈의 단위는 몇억에서 몇십억이고..\n잘못해서 깨먹으면 몇억에서 몇십억 단위로 깨먹는다.\n뭔가 수익이 나서 아싸하며 기분이 좋은 순간은 찰나이고\n벌 수 있었던 것을 못벌거나 혹은 손실이 나면 사라진 돈은 문득 생각하기로도 너무 큰 돈이다.\n그 돈이 계좌에 있을때나 없을 때나 현실은 크게 다르지 않지만 스스로를 괴롭히는 학대는 그 돈의 크기가 클수록 심해진다.\n(물론, 생활이 무너질 정도로 깨먹으면..... 깨먹기 전에 상상하던 것 보다는 비교도 안될 정도의 고통이 찾아오고 내가 무슨짓을 한건지 정신이 아득해지며 가족을 보면 너무 큰 죄를 지은 기분도 들 것이다. 하지만 모임을 같이하는 동생들 중에 그렇게까지 망한 사람은 여태 아무도 없다.)\n\n100억이 넘으면 어떻게 될까.\n200억은?\n300억은?\n......................................1000억은.........?\n\n돈을 벌어서 행복한 것은 찰나로 지나가고, 만약 남들보다 못벌거나 손실을 내면 괴롭기만 할 것이다.\n나도 그렇게까지 돈을 벌어본게 아니라서 나도 못 가본 자산을 가져보신 분께 이야기를 듣고 싶었기에, 내가 만나자고 해볼 수 있는 사람중에 가장 자산이 많을 것 같은 알바트로스님께 한 번 뵙기를 청했었었다.\n처음 만나서 내 질문에 해주신 답은 \"다 똑같아~~~~\" 였다.\n\n딴세상 이야기 같을 것이다.\n나도 그렇게 느껴진다.\n\n다모임 송년회를 고깃집에서 했다. 그 고깃집은 유명한 곳이라 웨이팅도 있고 내부도 바글바글했다.\n하지만, 거기에 부동산을 제외한 주식이나 금융자산이 10억이 넘는 사람이 얼마나 있었을까. .\n매년 발행되는 부자보고서에 나오는 비율로 보면 몇명 없었을 것인데 그 부자보고서 상의 비율도 수도권이 많을테니.. 지방의 비율은 더 낮을 것이다. 한테이블에 1명은 없었을 것이고 네댓테이블에 한 명 있을까 말까 하지 않았을가.\n그런데, 우리 테이블에 있는 대부분은 그런 사람들이었다.\n딴세상에 있고 이야기도 딴세상 이야기였다.\n주식을 어떻게 하고 얼마를 깨먹고 얼마를 벌고..... 뭐 그런 얘기들.\n보통의 사람들은 평생 벌거라 상상하기도 힘든 돈이 HTS의 숫자상에서 왔다갔다하는 이야기들.\n자본주의의 꽃이자 막장에 가까운 곳의 이야기.\n주식시장이라는 거대한 카지노옆에 버크셔라는 커다란 교회를 세운 버핏과 멍거가 새삼 대단해 보이는 곳의 이야기.\n\n남들이 보면 행복에 겨운 이야기들을 정말 괴로움속에서 토로 하기도 한다.\n내가 문득 물어본다. 5년 아니 3년전보다 자산이 줄었냐고. 그러면 그렇다고 하는 애들은 없었던 것 같다.\n다들 잘하니까.\n그럼에도 힘든 건 안다. 나도 그렇고 그랬으니까.\n그런데 그건 어느순간 매듭지으려 노력하지 않으면 끝이 없다는 것도 안다.\n그리고 노력한다고 선 긋 듯 되는 것도 아니다. 꽤 오랜시간 마음을 다스리려 노력하고 운용도 거기에 맞춰가야 될까 말까하다. (위에 그래프 2개를 다시 보면 좀 더 와 닿을 것이다.)\n아마 이렇게 노력하는 사람보다 '조금 더 더 더..' 하다가 깡통차는 숫자가 더 많을 것 같다. 통계 내보지 않아도 그리 틀린 이야기는 아닐 것이다.\n\n이번 12월에 있었던 여러개의 투자모임에서 비슷하게 해 준 얘기들이 있다.\n\n올해는 투자성과가 극단으로 나뉘어진 경우가 많았기에, 모임 내에서도 성과가 많이 나뉘어졌다.\n그렇지만 올해 연말을 맞이하는 각자의 태도는 많이 다르다.\n성과가 좋으나 안좋으나 그냥 하던대로 꾸준히 하는 애도 있고\n성과는 나쁘지 않은데 진이 다 빠져버린 애도 있고\n성과가 나빠서 벽에 부딪힌듯 기운이 하나도 없는 애도 있고\n성과가 나빠서 어떻게든 재기하고자 더 푸닥거리하고 난리치는 애도 있고.\n..........성과도 좋고 의욕도 넘치는 애는 거의 없었던 듯 하다.\n\n나도 올해 성과가 좋은 것도 아니고 에너지가 넘치는 것도 아니라 뭔가 조언을 한다는게.. 이게 맞나 싶었지만.. 내년부터 어느 투자모임은 쉬고 어느 투자모임은 매달 안나가가기로 했는데 왠지 그러다보니 뭔가 연말에 어떤 이야기라도 해주고 싶은 마음이 들어서 조언같은 잔소리 혹은 잔소리같은 조언을 하게 되었다.\n아마도 정도의 차이는 있겠지만 내가 투자를 하며 느껴온 감정이기도 하고,나도 과거에 누군가에게 물어보고 싶었었던 감정이었기 때문이다. 그런데 나는 과거에 물어볼 사람도, 그리고 물어봐도 나와 비슷한 성향과 비슷한 고민을 한 사람도 거의 없었기에 답답하기도 했었다.\n나와 모임을 하는 사람들은 대체로 내가 주도해서 만든 모임에 나와 결이 맞는 사람들을 모아두다보니 나랑 비슷한 상황에 빠지는 동생들이 자주 있다. 그래서 나는 내가 누군가에게 물어보고 싶었던 마음만큼 걔들에게 내가 그런 상황에서 벗어나고자 해왔던 것들을 이야기해주곤 한다.\n누군가는 잔소리로 들을테고 누군가는 공감이 될 것이다. 그리고 같은 사람이라 하더라도 어떤 시기에 듣는 얘기는 잔소리로 들릴테고 어떤 시기에는 조언으로 들릴 것이다. 모두 상황에 따라 겪은 경험에 따라 똑같은 얘기가 다르게 들리곤 한다. 물론, 나도 그랬기에 그렇다는 것을 안다. 나는 누군가에게 조언을 들었던 적이 많이 없었기에 대부분 대가의 책에서 느꼈는데, 어떤 시기는 당연한 말처럼 읽히고 어떤시기는 투자의 모든것이 담겨있는 말처럼 읽혔다.\n결국, 아주 훌륭한 이야기는 아주 당연한 말이기도 하다.\n\n올 연말에 가장 뚜렷하게 한 이야기는 '용기를 잃으면 안된다'는 이야기였다.\n한 번 멀어지면 다시 돌아오기는 점점 힘들어진다.\n도망치면 반대의 상황에서의 두려움은 더욱 커진다.\n스스로를 점점 못믿게 된다.\n현금화 하는 것도 좋지만 완전히 주식계좌에서 빼버릴 현금화인지, 전략적인 현금화인지, 이러지도 저러지도 못하는 현금화인지 구분하려고 해라는 이야기.\n명확하게 구분짓기 힘들지만 그래도 그것을 내가 결정내리지 못하면, 주가가 떨어지면 다행이라 느끼면서도 못들어가고, 주가가 올라가면 현금을 쥐고 기회를 못잡은 것 같아 후회와 자괴가 또 밀려온다.\n그리고 억지로 용기내서 사고나면 조금 떨어지면 무서워지고,\n무서워서 팔기엔 팔고 오를까봐 무섭다.\n결국 이러지도 못하고 저러지도 못하는 굴레에 빠지고 심리는 점점 동굴로 밀려들어간다.\n\n나는 언젠가부터 항상 주식이 100%라고 했다. 왜 그럴까? 언제나 자신이 있어서? 아니다 나도 그렇게 용기를 잃은 적이 자주 있었기 때문이다. 용기를 잃고나니 모든게 결과에 따라 생각이 바뀌어 스스로를 괴롭혔다. 이러지도 저러지도 못하는데 이러지도 저러지도 못한 결과로 인해 괴로움만 커져갔다. 그것도 잘된건 아무렇지 않게 느껴지고 잘못된 것만 등신짓 한것 같은 기분. 자괴.\n그런 용기를 잃어버린 순간을 피하기 위해 그리고 도망가지 않기위해 주식은 100%로 유지했다.그렇지만 섹터를 나누고 배당주나 자산주를 섞어 구성해 변동성을 줄이고, 그 구분을 깨면서 까지 매수를 하려면 배당주나 자산주를 팔아야 하기에 한 번 더 생각해보게 하는 장치를 만들었다.\n똑같은 수비적인 종목이 장이 좋을때는 효율이 떨어져 바보같다 느끼고,\n장이 안좋을때는 수비가 되어서 다행이라 느낀다.\n그렇게 포트가 효율만을 추구하지 않고 안정성을 겸비해가는 스스로만의 방식이 조금식 정립이 되어야 언제나 최악을 생각하며 운용을 할 수 있게 된다.\n그래서, 나는 내가 '최고의 수익을 낼 수 있을거란 기대'는 애초에 없다. 그리고 그것을 당연하게 받아들인다. 하지만, 나는 손실이 나도 망하지는 않을 자신은 있다. 내 생활이 깨질 정도의 운용은 단 하루도 하지 않기 때문이다.\n이것은 내가 '나를 지키고' '용기를 잃지 않고 도망가지 않을 방법'이었다.\n모임을 같이하는 동생들이건 그 누구건 용기를 잃지 않을 방법은 모두 다르지만, 용기를 잃어가고 있다면 그것을 일단 자각하는 것이 중요하다. 심리학적 원리는 모두 공통적이다. 내가 내상태가 어떤지 '자각'하는 것이 첫번째다. 그 이후에야 해답을 찾을 수 있다.\n그리고 그 해답은 모두 다르다.\n\n이런 이야기들을 해주면 이런 이야기가 귀에 들어올 시기에 있는 애들은 마음으로 받아들이고, 내가 그랬듯 스스로의 방법을 찾아갈 것이다.\n\n\n.........  Don't be afraid\n\nhttps://youtu.be/b-3b462A40o?si=yuJ3xjt5VqUxQ6gR\n\n\n\n\nP.S.\n주식을 시작할땐 돈을 돈처럼 여겨서 돈이 소중한 줄 알아야하고 지키는게 중요한 줄 알아야 한다.\n그렇게 돈을 충분히 벌고 난 이후에  큰 돈을 벌려면 돈을 돈으로 안 볼 수 있어야 한다\n이 간극은 크다\n그리고 돈을 돈처럼 안봐야 가능한 지점이후의 돈은, 돈으로서의 역할보다는 자신의 만족을 위한 역할을한다\n나는 여기에서 한계가 왔다.\n26년에 투자를 하는 나의 상태와 심리를 유심히 관찰하였는데, 돈을 돈으로 안보기 위한 노력을 하다보니 나도 모르는 부작용이 커져서 과거와 다른 심리와 행동을 하는 것이 제어가 되지 않았다. 여차하면 나도 말년에 망할 수도 있겠다는 두려움이 들기도 했다.\n이쯤에서 전력으로 하는 투자는 한계에 다다른 것 같고, 내년부터는 투자는 적당히 해야겠다는 결론에 이르렀다.",
+   "blog_date": "2026. 12. 29. 2:46",
+   "source": "네이버 블로그 highk27",
+   "blog_id": "highk27",
+   "kind": "blog_linked",
+   "tier": "individual",
+   "date": null,
+   "links": [
+    "https://blog.naver.com/highk27/224534698686"
+   ],
+   "document": null,
+   "views": null,
+   "shared_by": [
+    "https://t.me/scrapscraptruth/41961"
+   ],
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 9.0
+  },
+  {
+   "id": 41962,
+   "url": "https://t.me/scrapscraptruth/41962",
+   "date": "2027-01-01T12:37:00+00:00",
+   "views": "1",
+   "text": "유료 AI 서비스의 대안이 하루 만에 GitHub에 등장한다? 무료 오픈소스 프로젝트 7가지\n\n개발자 Simon Høiberg가 유료 AI 서비스를 대체할 수 있는 무료 GitHub 프로젝트 7가지를 실제 사용 사례와 함께 소개했습니다.\n\n\n1. Freefall — OpenAI Skydive 대안\n화면을 인식하고 마우스와 키보드를 조작하는 데스크톱 AI 에이전트입니다. ChatGPT·Claude 또는 로컬 모델을 연결할 수 있습니다.\nhttps://github.com/walidboulanouar/freefall\n\n\n2. Open CoDesign — Claude Design 대안\nAI로 앱 프로토타입과 프레젠테이션을 제작합니다. 원하는 부분을 클릭해 수정하고 PowerPoint·PDF·웹 페이지로 내보낼 수 있습니다.\nhttps://github.com/OpenCoworkAI/open-codesign\n\n\n3. Concat — CapCut 대안\n자동 자막, 배경 제거, 4K 영상 내보내기를 지원하는 영상 편집기입니다. AI 에이전트를 통한 편집 작업도 가능합니다.\nhttps://github.com/jub0t/Concat\n\n\n4. ACE Music V1 Flash — Suno 대안\n개인 컴퓨터에서 보컬과 악기가 포함된 음악을 생성합니다. 최신 Mac 또는 VRAM 8GB 이상의 GPU가 필요합니다.\nhttps://github.com/ACE-Music/ACE-Music-V1-Flash\n\n\n5. Yogurt — Granola 대안\n회의 녹음부터 전사와 AI 요약까지 로컬 환경에서 처리합니다. 과거 회의 내용을 검색하고 관련 발언을 찾아볼 수 있습니다.\nhttps://github.com/FrigadeHQ/yogurt\n\n6. SurfSense — NotebookLM 대안\n문서를 분석하고 근거가 되는 출처 위치를 함께 제공합니다. 로컬 모델을 사용하면 오프라인 환경에서도 활용할 수 있습니다.\nhttps://github.com/MODSetter/SurfSense\n\n\n7. OpenMausBot — Grok Bot 대안\n여러 AI 봇에게 역할을 부여하고 협업시키는 에이전트 플랫폼입니다. 기존 ChatGPT·Claude 구독을 연결해 사용할 수 있습니다.\nhttps://github.com/milind-soni/OpenMausBot\n\n이번 목록에서 주목할 변화는 유료 서비스의 핵심 기능을 오픈소스 프로젝트가 빠르게 구현하고 있다는 점입니다.\n\n다만 무료라고 해서 모든 기능과 성능이 유료 서비스와 동일한 것은 아닙니다. 일부 프로젝트는 베타 단계이며, 로컬 실행을 위한 하드웨어나 별도의 API 비용이 필요할 수 있습니다.\n\n새로운 AI 구독을 결제하기 전에 GitHub에서 대안을 먼저 찾아보는 것도 좋은 방법입니다.\n\n영상:\nhttps://youtu.be/mPhPlmLrM7s\n\n\n인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#인공지능 #오픈소스 #GitHub #AI에이전트 #무료AI #Claude #ChatGPT",
+   "document": null,
+   "links": [
+    "https://github.com/walidboulanouar/freefall",
+    "https://github.com/OpenCoworkAI/open-codesign",
+    "https://github.com/jub0t/Concat",
+    "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "https://github.com/FrigadeHQ/yogurt",
+    "https://github.com/MODSetter/SurfSense",
+    "https://github.com/milind-soni/OpenMausBot",
+    "https://youtu.be/mPhPlmLrM7s",
+    "https://t.me/aiinnovationstudio"
+   ],
+   "forwarded_from": "AI_Innovation_Studio",
+   "forwarded_url": "https://t.me/aiinnovationstudio/9383",
+   "not_supported": true,
+   "origin_url": "https://t.me/aiinnovationstudio/9383",
+   "source": "스크랩(사용자 스크랩)",
+   "handle": "scrapscraptruth",
+   "kind": "telegram",
+   "tier": "user",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 6.72,
+   "date_kst": "2027-01-01 21:37",
+   "also_in": [
+    "https://t.me/aiinnovationstudio/9383"
+   ]
+  },
+  {
+   "url": "https://blog.naver.com/a463508/224538698280",
+   "title": "2026 결산 1탄 - AI 시대에서 투자자로서의 생존고민",
+   "text": "2026 결산 1탄 - AI 시대에서 투자자로서의 생존고민\n결론적으로는 아쉬운 한 해\n였다.\n\n역대급으로 열심히 했던 해였음에도 불구하고,\n위태위태했던 순간이 숱하게 많았다.\n\n기록하고 싶은 것들이 많아서\n한 3편의 글 정도로 나눠서 생각을 정리하며\n올해를 마무리하고자 한다.\n\n먼저 과거를 기록하는 것보다\n미래에 대해 고민\n하는 이상한 결산을 해본다.\nAI의 발전 속도가 생각보다 너무 빠르다.\n\n투자를 업으로 하는 사람으로서\n올해 실존적인 고민을 굉장히 많이 했다.\n\n나는 어디까지 대체되고, 어디까지 대체되지 않을까?\n\n올 상반기만 하더라도 마냥 좋았다.\n\n사실상 언어의 장벽 없이 국경을 넘나드는\n리서치가 너무 쉬워졌고,\n좋은 회사라면 미국이든, 일본이든\n큰 공을 들이지 않고 투자할 수 있게 되었다.\n\n다양한 일정들을 놓치지 않을 수 있게 되었고,\n오랜 시간을 들여야 할 수 있었던 딥리서치들\n- 그 중에서도 퍼즐처럼 점과 점을 연결하던\n많은 과정들이 AI 딸깍으로 가능해지게 되었다.\n\n엑셀도 열 일이 거의 없고,\n다트도 딱히 들어갈 일이 많이 안 생긴다.\n\n어찌보면 좋은 세상이 열린 것 같지만,\n사실 \"투자자로서 도대체 어떻게 살아남아야하나\"라는\n큰 고민길이 함께 열린 한 해였다.\n\n리서치는 사실상 종말했다.\n\n'춰릿'이라는 필명으로 글을 쓴 지 이제 10년이 되어간다.\n블로그에 누적적으로 많은 구독자가 쌓일 수 있었던 것은\n여러 소위 딥리서치하는 법에 대한 방법들을\n많이 공유했기 때문으로 기억한다.\n\n최근 도용 이슈 등으로 과거 글들을\n비공개로 돌리긴 했지만,\n'~하는 법'으로 내부검색을 하면  50개가 넘는 글들이 나온다.\n\n그런데 이제는 하등 쓰잘데기가 없는 노가다 방법들이다.\n\n1~2년 전만 해도 스터디 발표자료 역시\n사람들마다 퀄리티가 천차만별이었다.\n올해는 거의 '겉으로는 그럴싸'한 결과물이 나오고 있다.\n\n원래도 투자자를 빙자한 '기업분석가 호소인'으로는\n탁월한 성과를 내기가 어렵다고 생각했던 편인데,\n이제는 더더욱 학자인양 투자해서는 성과를 내기가\n매우매우 어렵겠다는 생각이 많이 들었다.\n\n그런데 투자 성과는 다같이 좋아질 수 없다.\n\n안타깝게도\nAI로 그럴싸한 껍데기를\n모두가 만들어낼 수 있게 되었지만,\n모두가 만족할만한 투자성과를 얻기는 어렵게 되었다.\n\n예를 들어 아파트 상가에\n어떤 자영업 업종 하나를 창업한다고 가정해보자.\n\nAI를 통해 창업에 필요한 절차들을 도움받거나,\n업종을 결정하기 위한\n많은 부수적인 리서치들은 딸깍 외주를 줄 수 있다.\n\n하지만 결국 중요한 건\n- 상권 환경에 부합하면서도\n-\n다른사람과는 차별화된 선택을 하는 것\n사업의 성패를 가르는데 결정적인 영향을 줄 것이다.\n\n모든 리서치의 결과가\n'세탁소를 차리는게 좋다'로 귀결되었더라도\n모두가 세탁소를 차려버리면\n다같이 망하는 미래로 가버리는 모순적인 결과가 나온다.\n\n투자 역시 마찬가지다.\n결국 차별화된 선택을 해야 초과수익을 거둘 수 있고,\n우루루 몰려다니는 와중엔 난이도 높은 매매를 하게 된다.\n\nAI가 발전할수록 시장은 극심한 쏠림과\n극단적인 변동성을 보이고 있고, 앞으로도 그럴 것이다.\n\n딸깍딸깍 몇 번으로\n하루 내에 개략적인 리서치를 끝낼 수 있기 때문에,\n의사결정에 필요한 시간이 매우 짧아진게 한 몫 한다.\n\n격하게 들어오고, 격하게 빠져나간다.\n\n이것을 적절하게 잘 활용하는 투자자만이\n시장 대비 초과수익을 거둘 수 있을 것 같은 환경이다.\n\n결국 사람 몫으로 남는 것은 주식력\n\n모두가 같은 곳에 같은 질문을 던질 때\n다른 질문을 던지고\n다른 사고를 할 수 있는 것'만'이\n인간의 몫이다.\n\n사람들이 우루루 몰려다니는 와중에서\n다음 몰려다닐 포인트에 대해 고민해보고,\n그 길목을 지키고 있는 통찰력이 더더욱 필요하게 됐다.\n\nAI가 점점 더 만족스러운 결과물을 가져다주지만\n결국\n- AI한테 어떤 질문을 던질까?\n- AI에게 무엇을 시킬까?는\n아직까지도 온전히 사람의 역할로 남아있는 것이다.\n\n이 역할을 잘 수행하기 위해서는\n경험의 누적과 기록\n\n이 여전히 중요하다고 생각한다.\n결국 반복되는 것은 사람의 탐욕과 공포이기 때문이고,\n이것은 진폭과 주기가 바뀔지언정\n본질 자체는 크게 변하기가 어렵다는 의견이다.\n\n그리고 끊임없이 앞으로 몰려갈 곳을 고민하면서\n다른 질문을 던져보는 동료\n들이 있어야 한다고 생각한다.\n머리 잘 돌아가는 사람을 주변에 두는게\n뭔가 역설적으로 더 중요해지는 시기 같기도 하다.\n이 블로그에\n결국 사람에 대해 많이 고민하고\n인문학적인 통찰력이 뛰어난 사람이\n투자에서도 유리한 것 같다는 얘기를 많이 남겼는데,\n\n역설적으로\nAI 대 딸깍 시대 초반에는\n(아직 100% 점령을 당하기 전 과도기)\n여전히 이러한 뷰가 유효한 것 같다.\n\n올해 사실 투자에서의 패착은\n높아진 AI 모델들로 이런저런 공부를 하는데 심취해서\n'깊은 리서치 + 사고의 앵커링'에서 사고가 많이 났는데\n\n내년은 좀 더 주식력 높은 사고를 하기 위해\n노력해야겠다는 생각을 하며 한 해를 마무리해본다.\n\n결국 돌고 돌아 인간인가 싶기도 하다.\n알다가도 모를 일이다.\n\n대딸각시대가 열렸지만\n리센느, 베스티, 이순채가 터졌던 아이러니 2026년\nYM리서치\n안녕하세요, YM리서치입니다. 돈되는 고민만을 담아내겠습니다. ‼️Disclaimer‼️ 본 채널은 투자 판단에 참고가 될만한 정보의 제공만을 목적으로 매수/매도에 대한 추천이 아니며, 채널의 콘텐츠는 작성자의 주관적인 견해를 바탕으로 그 정확성이나 완전성을 보장할 수 없습니다. 투자자 본인의 판단과 책임 하에 투자 의사결정을 해야 하며, 본 채널에서 다루는 내용들은 구독자의 투자 결과에 따른 법적 책임이 없음을 밝힙니다.\nt.me",
+   "blog_date": "2026. 12. 31. 23:11",
+   "source": "네이버 블로그 a463508",
+   "blog_id": "a463508",
+   "kind": "blog_linked",
+   "tier": "individual",
+   "date": null,
+   "links": [
+    "https://blog.naver.com/a463508/224538698280"
+   ],
+   "document": null,
+   "views": null,
+   "shared_by": [
+    "https://t.me/scrapscraptruth/41963"
+   ],
+   "topics": [
+    "AI산업"
+   ],
+   "score": 6.3
+  },
+  {
+   "id": 22785,
+   "url": "https://t.me/repeatandrepeat/22785",
+   "date": "2027-01-01T12:36:35+00:00",
+   "views": "691",
+   "text": "12월 31일~1월 1일 알려진 사이버보안 사고\n\n12월 31일\n\n1) 서울대, 구글 메일 유지보수 업체 침해로 이용자 개인정보 유출\nhttps://www.boannews.com/media/view.asp?idx=148385\n\n2) 소노인터내셔널, 권한 설정 오류로 고객 이름·투숙 기록·차량번호 등 유출\nhttps://www.dailysecu.com/news/articleView.html?idxno=210649\n\n3) 볼보자동차코리아, 딜러관리시스템 해킹으로 고객 개인정보 유출 가능성 안내\nhttps://www.dailysecu.com/news/articleView.html?idxno=210647\n\n4) 연세대 미래캠퍼스, 홈페이지 불법 접근으로 주민등록번호·학적정보 유출\nhttps://www.dailysecu.com/news/articleView.html?idxno=210651\n\n5) 웅진, 추가 확인 공지로 임직원 업무시스템 암호화 비밀번호 유출 공개\nhttps://www.dailysecu.com/news/articleView.html?idxno=210652\n\n6) 비단, 외부 불법 접근으로 고객 개인정보·계좌·자산정보 유출 가능성 공지\nhttps://www.dailysecu.com/news/articleView.html?idxno=210653\n\n7) hy, 전자서명 시스템 해킹으로 임직원 등 약 24,000명 개인정보 유출 안내\nhttps://www.dailysecu.com/news/articleView.html?idxno=210648\n\n8) KFC코리아, 그룹웨어 해킹으로 전·현직 임직원 급여·계좌번호 등 유출\nhttps://www.boannews.com/media/view.asp?idx=148383\n\n9) 앤트로픽, 클로드 대화 제목 등을 사기 탐지 업체 Sift에 의도치 않게 전송했다고 확인\nhttps://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html\n\n10) 프랑스, 여권·신분증 처리 사이트 France Titres 침해로 온라인 서비스 중단\nhttps://www.thelocal.fr/20261231/france-id-card-website-offline-after-data-breach-ministry\n\n11) 호주 피터 알렉산더·스미글, 고객 이름·이메일 등 무단 접근 공지\nhttps://itwire.com/business-it-news/security/pyjamas-pills-and-private-meetings-the-peter-alexander-chemist-warehouse-and-plaud-hacks-carry-australias-breach-wave-into-2027\n\n12) 호주 mycar, 웹사이트 무단 접근으로 일부 고객정보 노출\nhttps://itwire.com/business-it-news/security/pyjamas-pills-and-private-meetings-the-peter-alexander-chemist-warehouse-and-plaud-hacks-carry-australias-breach-wave-into-2027\n\n13) 브루넬로 쿠치넬리, 사이버 공격으로 회사 파일 반출 확인\nhttps://therecord.media/brunello-cucinelli-confirms-data-breach-ransom\n\n14) 플라우드, 일부 고객의 녹음·전사문·AI 요약에 무단 접근 확인\nhttps://www.gizmotimes.com/news/plaud-ai-voice-recordings-transcripts-data-breach/61731\n\n15) 홍콩 경찰 채용 앱, 약 540개 계정 무단 접근으로 운영 중단\nhttps://news.rthk.hk/rthk/en/component/k2/1883631-20270101.htm\n\n16) 경기도 장애인기회소득, 용역업체 침해로 참여자 개인정보 유출 안내\nhttps://www.yna.co.kr/view/AKR20270101044700061\n\n17) 싱가포르 Pick! Network, 통합 시스템 무단 접근으로 택배 거래 기록 유출\nhttps://goodyfeed.com/singapore-parcel-locker-operator-pick-network-hit-by-cyberattack-274-records-accessed-without-authorisation/\n\n18) 대만 기업용 AI 업체 碩網(Intumit), 일부 내부 시스템 무단 접근 공시\nhttps://news.tw789.net/news-7347.html\n\n19) 일본 푸엔테, 권한 설정 허점으로 서비스 무단 접근\nhttps://prtimes.jp/main/html/rd/p/000000094.000161935.html\n\n1월 1일\n\n20) 미국 CISA, 실제 악용 중인 HaloPSA 인증 우회 취약점(CVE-2026-160777)을 악용 목록에 추가\nhttps://karlobag.eu/tehnologija/americke-savezne-agencije-moraju-zakrpati-halopsa-do-3-sijecnja-zbog-aktivno-isk-12m7d/\n\n21) iVerify, iOS 27 공격 도구 d0wnp0ur가 실제 웹사이트에서 사용 중이라고 공개\nhttps://cybersecuritynews.com/d0wnp0ur-ios-27-exploit-kit/\n\n22) 미국 버지니아주, AI 사이버공격 확산에 비상사태 선포\nhttps://wtop.com/virginia/2026/12/virginia-governor-declares-state-of-emergency-over-escalating-cyberattacks/\n\n23) 재피어, 직원 계정 무단 사용으로 고객 기록·자동화 설정 조회\nhttps://cybersecuritynews.com/zapier-data-breach/\n\n24) 폭싯, 관리 콘솔 취약점 악용으로 고객사 연동 설정·인증정보 접근\nhttps://cybersecuritynews.com/foxit-microsoft-entra-id-breach/\n\n25) 호주 서호주주 FuelWatch, 사이버 활동 탐지로 주유 가격 사이트와 일부 인허가 서비스 중단\nhttps://7news.com.au/news/cyber-attack/smiggle-mycar-and-was-fuelwatch-targeted-in-concerning-cyberattacks-c-23359108\n\n26) 호주 케미스트 웨어하우스, 고객 약 4,300명 정보 무단 접근\nhttps://www.itnews.com.au/news/chemist-warehouse-finds-breach-of-declined-payments-dataset-631300\n\n27) 프로젝트디스커버리, Nuclei 템플릿에 자격증명 탈취 코드 유입\nhttps://cybersecuritynews.com/projectdiscovery-nuclei-supply-chain-breach/\n\n28) 싱가포르 카운슬링 센터, 예약 플랫폼 Mindlistic 침해로 고객 정보 복사\nhttps://mlq.ai/news/singapore-counselling-centre-says-hacker-copied-data-of-8700-clients/\n\n29) 릴레이 프로토콜, 보안 사고 뒤 교차체인 서비스 중단\nhttps://crypto.news/relay-protocol-suspends-services-10-9m-exploit/\n\n30) 데이터독, 직원 인증정보 유출로 일부 파트너 계정 보안 문제…조치 완료\nhttps://siliconangle.com/2026/12/31/datadog-confirms-leaked-employee-credentials-gave-hackers-access-to-partner-accounts/\n\n31) 미국 의료기관 TriHealth, 무단 접근으로 일부 파일 반출\nhttps://www.wlwt.com/article/trihealth-targeted-in-cybersecurity-breach/74824875\n\n#사이버보안",
+   "document": null,
+   "links": [
+    "https://www.boannews.com/media/view.asp?idx=148385",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210649",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210647",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210651",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210652",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210653",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210648",
+    "https://www.boannews.com/media/view.asp?idx=148383",
+    "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "https://www.thelocal.fr/20261231/france-id-card-website-offline-after-data-breach-ministry",
+    "https://itwire.com/business-it-news/security/pyjamas-pills-and-private-meetings-the-peter-alexander-chemist-warehouse-and-plaud-hacks-carry-australias-breach-wave-into-2027",
+    "https://itwire.com/business-it-news/security/pyjamas-pills-and-private-meetings-the-peter-alexander-chemist-warehouse-and-plaud-hacks-carry-australias-breach-wave-into-2027",
+    "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+    "https://www.gizmotimes.com/news/plaud-ai-voice-recordings-transcripts-data-breach/61731",
+    "https://news.rthk.hk/rthk/en/component/k2/1883631-20270101.htm",
+    "https://www.yna.co.kr/view/AKR20270101044700061",
+    "https://goodyfeed.com/singapore-parcel-locker-operator-pick-network-hit-by-cyberattack-274-records-accessed-without-authorisation/",
+    "https://news.tw789.net/news-7347.html",
+    "https://prtimes.jp/main/html/rd/p/000000094.000161935.html",
+    "https://karlobag.eu/tehnologija/americke-savezne-agencije-moraju-zakrpati-halopsa-do-3-sijecnja-zbog-aktivno-isk-12m7d/",
+    "https://cybersecuritynews.com/d0wnp0ur-ios-27-exploit-kit/",
+    "https://wtop.com/virginia/2026/12/virginia-governor-declares-state-of-emergency-over-escalating-cyberattacks/",
+    "https://cybersecuritynews.com/zapier-data-breach/",
+    "https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/",
+    "https://7news.com.au/news/cyber-attack/smiggle-mycar-and-was-fuelwatch-targeted-in-concerning-cyberattacks-c-23359108",
+    "https://www.itnews.com.au/news/chemist-warehouse-finds-breach-of-declined-payments-dataset-631300",
+    "https://cybersecuritynews.com/projectdiscovery-nuclei-supply-chain-breach/",
+    "https://mlq.ai/news/singapore-counselling-centre-says-hacker-copied-data-of-8700-clients/",
+    "https://crypto.news/relay-protocol-suspends-services-10-9m-exploit/",
+    "https://siliconangle.com/2026/12/31/datadog-confirms-leaked-employee-credentials-gave-hackers-access-to-partner-accounts/",
+    "https://www.wlwt.com/article/trihealth-targeted-in-cybersecurity-breach/74824875",
+    "?q=%23%EC%82%AC%EC%9D%B4%EB%B2%84%EB%B3%B4%EC%95%88"
+   ],
+   "source": "The Truth_투자스터디",
+   "handle": "repeatandrepeat",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업",
+    "바이오"
+   ],
+   "score": 6.0,
+   "date_kst": "2027-01-01 21:36"
+  },
+  {
+   "id": 30405,
+   "url": "https://t.me/silvermansachs_routine/30405",
+   "date": "2027-01-01T12:29:14+00:00",
+   "views": "301",
+   "text": "BYD 해외 판매 180만 대 첫 돌파, 연간 목표는 미달\n\n승용차와 픽업의 해외 판매가 76.5% 늘었습니다. 전체 판매는 461만 대로 2025년과 비슷했고 목표 500만~550만 대에 못 미쳤습니다. 중국 자동차 시장은 11월까지 22% 줄었습니다. 업계 단체는 2027년 중국 내수가 3% 늘고, 수출 증가율은 71%에서 10%로 둔화한다고 봅니다. 홍콩 상장 주가는 작년에 37% 내려 2011년 이후 가장 나빴습니다.\n\n💡 왜 중요: 해외에서 번 물량이 안방의 감소를 겨우 메웠습니다. 수출까지 느려지면 현지 공장이 답인데, 헝가리 공장은 허가가 늦어지고 있습니다.\n\nhttps://www.bloomberg.com/news/articles/2027-01-01/byd-overseas-sales-surge-to-more-than-1-8-million-for-first-time",
+   "document": null,
+   "links": [
+    "https://www.bloomberg.com/news/articles/2027-01-01/byd-overseas-sales-surge-to-more-than-1-8-million-for-first-time"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "바이오"
+   ],
+   "score": 5.1,
+   "date_kst": "2027-01-01 21:29"
+  },
+  {
+   "id": 30401,
+   "url": "https://t.me/silvermansachs_routine/30401",
+   "date": "2027-01-01T12:29:13+00:00",
+   "views": "214",
+   "text": "한국 수출 19개월 연속 증가, 반도체 258% 급증\n\n12월 수출은 1,413억 달러로 103.3% 늘었고 무역흑자는 616억 달러입니다. 반도체는 745억 달러, 자동차는 5% 증가, 컴퓨터는 기업용 저장장치 수요로 422% 급증했습니다. 중국행은 147%, 미국행은 163% 늘었습니다. 2026년 전체 수출은 68.2% 늘어난 1조 1,900억 달러로 사상 최대입니다. 한국은행은 2027년 성장률 전망을 2.9%에서 4.1%로 크게 올렸습니다.\n\n💡 왜 중요: 연간 수출의 약 45%가 반도체 하나에서 나왔습니다. 성장률도 흑자도 AI 투자가 이어지는지에 달렸습니다.\n\nhttps://www.bloomberg.com/news/articles/2027-01-01/south-korea-exports-rise-for-19th-month-on-historic-chip-boom",
+   "document": null,
+   "links": [
+    "https://www.bloomberg.com/news/articles/2027-01-01/south-korea-exports-rise-for-19th-month-on-historic-chip-boom"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 5.09,
+   "date_kst": "2027-01-01 21:29"
+  },
+  {
+   "id": 9378,
+   "url": "https://t.me/aiinnovationstudio/9378",
+   "date": "2027-01-01T11:35:37+00:00",
+   "views": "153",
+   "text": "📌 SpaceX 엔지니어들이 1년 넘게 Claude를 활용해 Grok을 학습시켰다는 의혹이 제기됐습니다.\n\n\n1. SpaceX 엔지니어들은 지난 1년 이상 Anthropic의 Claude를 사용하여 Grok의 성능을 개선하고 학습 데이터를 보완했습니다.\n\n\n2. 엔지니어들은 Claude와 Grok의 답변을 비교 분석했으며, Claude의 출력값을 Grok 학습에 활용했습니다. 이는 Anthropic의 서비스 이용 약관을 위반하는 행위입니다.\n\n\n3. 지난 1월 데이터 학습이 종료된 이후에도 직원들은 개인 계정을 통해 Claude를 지속적으로 사용한 것으로 알려졌습니다.\n\n\n4. Anthropic은 작년 11월 이 문제를 제기했으며, 이후 SpaceX와 Tesla 직원들의 Claude 접근 권한이 차단되었습니다.\n\n\n5. Elon Musk는 해당 의혹에 대해 Claude 데이터가 Grok의 전체 학습 데이터인 130조 토큰에 비하면 극히 미미한 수준이라고 반박했습니다.\n\n\n6. 현재 Tesla는 Anthropic과 장기적인 협력 계약을 체결한 상태이며, 양측의 관계는 원만하게 정리되었습니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://gizmodo.com/elon-musks-spacex-secretly-used-claude-to-train-grok-report-2000859014\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#SpaceX #Grok #Claude #Anthropic #ElonMusk #인공지능",
+   "document": null,
+   "links": [
+    "https://gizmodo.com/elon-musks-spacex-secretly-used-claude-to-train-grok-report-2000859014",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23SpaceX",
+    "?q=%23Grok",
+    "?q=%23Claude",
+    "?q=%23Anthropic",
+    "?q=%23ElonMusk",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 4.73,
+   "date_kst": "2027-01-01 20:35"
+  },
+  {
+   "id": 9392,
+   "url": "https://t.me/aiinnovationstudio/9392",
+   "date": "2027-01-01T13:31:17+00:00",
+   "views": "99",
+   "text": "📌 2만 5천 명 이상의 사용자가 홈 Wi-Fi 보안 강화를 위해 특정 AI 프롬프트를 활용하고 있습니다.\n\n\n1. 사이버 보안 컨설턴트는 ChatGPT, Claude, Gemini와 같은 AI 모델에 특정 프롬프트를 입력해 홈 네트워크 보안을 점검할 것을 권장했습니다.\n\n\n2. 해당 프롬프트는 AI가 사용자에게 라우터 설정과 스마트 기기 사용 현황에 관한 10가지 질문을 던져 보안 취약점을 분석하고 맞춤형 체크리스트를 생성하도록 설계되었습니다.\n\n\n3. 보안 점검 시 비밀번호나 공인 IP 등 민감한 개인정보는 절대 입력하지 않아야 합니다.\n\n\n4. 미국 국가안보국(NSA) 가이드라인에 따른 핵심 보안 수칙으로 WPA3 또는 WPA2 암호화 방식 사용과 라우터 펌웨어 최신 업데이트가 제시되었습니다.\n\n\n5. 또한 게스트용 네트워크 분리, 스마트 기기와 개인용 기기의 네트워크 격리, 원격 관리 및 UPnP 기능 비활성화를 통해 보안을 강화할 수 있습니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://media.defense.gov/2023/Feb/22/2003165170/-1/-1/0/CSI_BEST_PRACTICES_FOR_SECURING_YOUR_HOME_NETWORK.PDF\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#Wi-Fi보안 #사이버보안 #AI프롬프트 #홈네트워크 #보안설정",
+   "document": null,
+   "links": [
+    "https://media.defense.gov/2023/Feb/22/2003165170/-1/-1/0/CSI_BEST_PRACTICES_FOR_SECURING_YOUR_HOME_NETWORK.PDF",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23Wi",
+    "?q=%23%EC%82%AC%EC%9D%B4%EB%B2%84%EB%B3%B4%EC%95%88",
+    "?q=%23AI%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8",
+    "?q=%23%ED%99%88%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC",
+    "?q=%23%EB%B3%B4%EC%95%88%EC%84%A4%EC%A0%95"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 4.55,
+   "date_kst": "2027-01-01 22:31"
+  },
+  {
+   "id": 96203,
+   "url": "https://t.me/Ten_level/96203",
+   "date": "2027-01-01T12:24:30+00:00",
+   "views": "859",
+   "text": "[삼성, 佛 휴머노이드 로봇 스타트업 인수 제안]\n\n: 프랑스 탐사보도 전문매체 랭포르메(l‘Informé)에 따르면 삼성이 자금난으로 법적 청산 절차에 들어간 프랑스 휴머노이드 로봇기업 인챈티드 툴스(Enchanted Tools)에 인수를 제안\n\n: 랭포르메는 인수 제안 주체를 ’삼성‘으로 지칭했을 뿐 구체적인 법인명과 인수 제안 금액, 대상 자산 등은 미공개\n\n: 파리 경제활동법원은 지난 12월 1일 인챈티드 툴즈에 대한 법적 청산 절차 개시를 결정\n\n: 인챈티드 툴즈는 복수의 전략적 투자자가 투자 의지를 보였으나 사업을 지속하는 데 필요한 자금 조달 실패\n\n: 법원이 선임한 관리인 되엠 에 아소시에(2M&Associés)는 사업의 전부 또는 일부를 인수할 기업을 모집하는 공고를 내고 지난해 12월 11일까지 인수 제안서를 접수\n\n: 매각 공고에 따르면 인챈티드 툴즈는 2021년 설립 이후 약 6000만 유로(약 840억 원)의 자금을 유치했다. 그러나 2025년 매출은 169만 유로(약 24억 원)에 그쳤고 영업손실은 1537만 유로(약 215억 원)\n\n: Enchanted Tools의 로봇 미로카이는 이족보행 로봇이 아닌 이동형 양팔로봇\n\n============================\n\nhttps://m.kpinews.kr/amp/1065576909426634",
+   "document": null,
+   "links": [
+    "https://m.kpinews.kr/amp/1065576909426634"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 4.46,
+   "date_kst": "2027-01-01 21:24"
+  },
+  {
+   "id": 9411,
+   "url": "https://t.me/aiinnovationstudio/9411",
+   "date": "2027-01-01T15:59:43+00:00",
+   "views": "66",
+   "text": "📌 NVIDIA가 단일 영상에서 편집 가능한 3D 가상 세계를 구축하는 SceneAnything 기술을 공개했습니다.\n\n\n1. NVIDIA가 단일 영상만으로 직접 탐색하고 편집하며 로봇 시뮬레이션까지 가능한 3D 가상 세계를 생성하는 'SceneAnything'을 공개했습니다.\n\n\n2. 실제 촬영본이나 AI 생성 영상을 입력하면 여러 AI 에이전트가 협력해 3D 소프트웨어 Blender에서 개별 폴리곤 메시와 라벨을 갖춘 장면으로 복원합니다.\n\n\n3. 재구성된 공간에서는 사물을 자유롭게 이동하거나 조명을 바꿀 수 있으며, 원본 영상에 없던 다양한 시점에서도 장면을 관찰할 수 있습니다.\n\n\n4. 드론 영상 기반의 도시 재현, 스마트폰 촬영 기반의 로봇 계단 보행, 부품 단위로 분해되는 체육관 및 주방 기구 등 다채로운 상호작용 시연이 이뤄졌습니다.\n\n\n5. 단일 메인 에이전트가 작업을 기획·분배하고 보조 에이전트들이 코드를 작성하며, 생성물은 자동 검증과 원본 대조 과정을 거칩니다.\n\n\n6. 해당 기술은 총 100개의 장면에서 검증을 마쳤으며, 연구진은 에이전트 구동 체계와 구축된 3D 장면 데이터를 공개할 계획입니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://research.nvidia.com/labs/rtr/project/sceneanything/all_results/\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#NVIDIA #SceneAnything #3D생성 #AI에이전트 #로봇시뮬레이션 #Blender",
+   "document": null,
+   "links": [
+    "https://research.nvidia.com/labs/rtr/project/sceneanything/all_results/",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23NVIDIA",
+    "?q=%23SceneAnything",
+    "?q=%233D%EC%83%9D%EC%84%B1",
+    "?q=%23AI%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8",
+    "?q=%23%EB%A1%9C%EB%B4%87%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%EC%85%98",
+    "?q=%23Blender"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 4.44,
+   "date_kst": "2027-01-02 00:59"
+  },
+  {
+   "id": 9385,
+   "url": "https://t.me/aiinnovationstudio/9385",
+   "date": "2027-01-01T12:38:28+00:00",
+   "views": "127",
+   "text": "📌 xAI의 새로운 인공지능 모델 Grok 5가 성능 평가에서 상위권에 진입했습니다.\n\n\n1. Artificial Analysis의 지능 지수 평가에서 Grok 5는 60점을 기록하며 이전 버전인 Grok 4.7의 34점 대비 큰 폭의 성능 향상을 보였습니다.\n\n\n2. 현재 Claude Opus 5.6이 65점으로 1위를 차지하고 있으며, 그 뒤를 이어 Claude Fable 5.2와 GPT-6.3 Astra가 각각 62점과 61점을 기록했습니다.\n\n\n3. Grok 5는 사무 업무용 에이전트 벤치마크 테스트에서 Claude Sonnet 5.5를 근소하게 앞서며 1위를 기록하는 성과를 거뒀습니다.\n\n\n4. 해당 모델의 환각 현상 발생률은 6%로 측정되어 테스트 대상 모델 중 가장 낮은 수준을 보였습니다.\n\n\n5. 현재 일부 사용자를 대상으로 베타 서비스 중이며, API 가격은 입력 토큰 100만 개당 2달러, 출력 토큰 100만 개당 6달러로 책정됐습니다.\n\n\n6. Elon Musk는 Grok 5가 매일 개선되고 있으며 향후 업계 1위로 올라설 명확한 경로를 확보했다고 밝혔습니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://x.com/elonmusk/status/2138741044728733747\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#xAI #Grok5 #인공지능 #LLM #AI모델",
+   "document": null,
+   "links": [
+    "https://x.com/elonmusk/status/2138741044728733747",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23xAI",
+    "?q=%23Grok5",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+    "?q=%23LLM",
+    "?q=%23AI%EB%AA%A8%EB%8D%B8"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 4.26,
+   "date_kst": "2027-01-01 21:38"
+  },
+  {
+   "id": 9386,
+   "url": "https://t.me/aiinnovationstudio/9386",
+   "date": "2027-01-01T12:45:09+00:00",
+   "views": "149",
+   "text": "AI를 제대로 공부하고 싶다면? 무료 유튜브 채널 10곳\n\nAI 기초부터 최신 연구 논문, 대형 언어 모델 개발까지 배울 수 있는 유튜브 채널 10곳을 소개합니다.\n\n\n1. Andrej Karpathy — LLM을 처음부터 직접 구현하며 배우기\nhttps://www.youtube.com/@AndrejKarpathy\n\n\n2. 3Blue1Brown — 인공지능의 수학적 원리와 시각적 이해\nhttps://www.youtube.com/@3blue1brown\n\n\n3. StatQuest — 머신러닝 핵심 개념과 기초 통계\nhttps://www.youtube.com/@statquest\n\n\n4. Umar Jamil — PyTorch와 트랜스포머 구조 이해\nhttps://www.youtube.com/@umarjamilai\n\n\n5. Jeremy Howard — 실전 딥러닝과 fast.ai 강의\nhttps://www.youtube.com/@howardjeremyp\n\n\n6. AI Explained — 최신 AI 기술과 산업 동향 분석\nhttps://www.youtube.com/@aiexplained-official\n\n\n7. Two Minute Papers — 최신 AI 연구 논문 핵심 요약\nhttps://www.youtube.com/@TwoMinutePapers\n\n\n8. Yannic Kilcher — AI 논문 심층 분석과 기술 해설\nhttps://www.youtube.com/@YannicKilcher\n\n\n9. Stanford Online — 스탠퍼드대학교의 AI 및 컴퓨터과학 강의\nhttps://www.youtube.com/@stanfordonline\n\n\n10. Dwarkesh Patel — AI 연구소 창업자와 주요 인물 인터뷰\nhttps://www.youtube.com/@DwarkeshPatel\n\nAI 입문자는 StatQuest와 3Blue1Brown으로 기초를 다지고, Karpathy와 Umar Jamil을 통해 모델 내부 구조를 공부하면 좋습니다.\n\n최신 기술 흐름을 따라가고 싶다면 AI Explained와 Two Minute Papers도 추천할 만합니다.\n\n비싼 강의 구독 없이도 세계적인 연구자와 교육자들의 강의를 통해 AI를 깊이 있게 공부할 수 있습니다.\n\n인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#인공지능 #AI공부 #유튜브추천 #머신러닝 #딥러닝 #LLM #무료강의",
+   "document": null,
+   "links": [
+    "https://www.youtube.com/@AndrejKarpathy",
+    "https://www.youtube.com/@3blue1brown",
+    "https://www.youtube.com/@statquest",
+    "https://www.youtube.com/@umarjamilai",
+    "http://fast.ai/",
+    "https://www.youtube.com/@howardjeremyp",
+    "https://www.youtube.com/@aiexplained-official",
+    "https://www.youtube.com/@TwoMinutePapers",
+    "https://www.youtube.com/@YannicKilcher",
+    "https://www.youtube.com/@stanfordonline",
+    "https://www.youtube.com/@DwarkeshPatel",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+    "?q=%23AI%EA%B3%B5%EB%B6%80",
+    "?q=%23%EC%9C%A0%ED%8A%9C%EB%B8%8C%EC%B6%94%EC%B2%9C",
+    "?q=%23%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D",
+    "?q=%23%EB%94%A5%EB%9F%AC%EB%8B%9D",
+    "?q=%23LLM",
+    "?q=%23%EB%AC%B4%EB%A3%8C%EA%B0%95%EC%9D%98"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 3.98,
+   "date_kst": "2027-01-01 21:45"
+  },
+  {
+   "id": 30404,
+   "url": "https://t.me/silvermansachs_routine/30404",
+   "date": "2027-01-01T12:29:14+00:00",
+   "views": "257",
+   "text": "엔비디아가 투자한 스타클라우드, 우주 데이터센터 승인\n\n미국 연방통신위원회가 위성 최대 8만 8,000기를 허가했습니다. 11월 스페이스X의 100만 기에 이어 두 번째입니다. 블루오리진도 5만 1,000기 넘게 신청해 둔 상태입니다. 스타클라우드는 8월에 엔비디아와 시스코 등에서 2억 5,000만 달러를 받았고 기업가치는 23억 달러입니다. 거대한 태양광 패널, 냉각, 지상 전송은 아직 풀어야 할 숙제입니다.\n\n💡 왜 중요: 지상에서 전력과 주민 반대에 막힌 데이터센터가 우주를 대안으로 찾고 있습니다. 허가는 빠르게 나오지만 실제 배치와 경제성은 별개입니다.\n\nhttps://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
+   "document": null,
+   "links": [
+    "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업",
+    "바이오"
+   ],
+   "score": 3.88,
+   "date_kst": "2027-01-01 21:29"
+  },
+  {
+   "id": 6702,
+   "url": "https://t.me/koreajjirasi/6702",
+   "date": "2027-01-01T11:59:59+00:00",
+   "views": "1.23K",
+   "text": "받으라슈)\n\n건보 사태가 얼마나 심각한지 요약하자면..\n\n건보료에서 5,000억 원이 넘는 돈을 부풀려 받아감.\n\n막상 환수하려고 하니 돈이 없다고 버텨서 1,400억 원만 환수하기로 함.\n\n그마저도 한 번에 못 갚겠다고 하니 무려 12년에 걸쳐 분할 상환하도록 해줌.\n\n더 황당한 건 부풀려 놓은 임금 테이블은 그대로 유지된다는 것임.\n\n이로 인해 앞으로 건강보험 재정에서 7,700억 원이 추가로 빠져나갈 예정이라고 함.\n\n결국 국민들이 낸 건보료 약 1조 3,000억 원이 날아가는 셈임.\n\n심지어 문제가 적발된 이후에도 지급을 보류하기는커녕 성과금 550억 원까지 아무 일 없었다는 듯 나눠 가졌다고 함.\n\n국민들한테는 건보료 꼬박꼬박 걷어가면서 정작 이렇게 새는 돈은 제대로 회수조차 못 함.\n\n이 꼬라지를 보고도 욕이 안 나오면 그게 더 신기하지 않냐.",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 3.87,
+   "date_kst": "2027-01-01 20:59"
+  },
+  {
+   "id": 9376,
+   "url": "https://t.me/aiinnovationstudio/9376",
+   "date": "2027-01-01T11:14:26+00:00",
+   "views": "176",
+   "text": "📌 중국 정부가 AI의 극단적 위험을 방지하기 위한 포괄적인 규제 법안 초안을 공개했습니다.\n\n\n1. 중국은 AI 모델의 오남용을 방지하고 기업이 시스템을 엄격히 통제하도록 강제하는 새로운 법안 초안을 마련했습니다.\n\n\n2. 해당 법안은 AI가 인간을 조종하거나 통제를 벗어나는 등 극단적인 위험을 초래하지 않도록 기업의 책임을 명시했습니다.\n\n\n3. 위반 시 기업과 개인에게 법적·재정적 처벌이 부과되며, 정부가 필요시 AI 시스템의 폐기나 가동 중단을 명령할 수 있는 권한이 포함됐습니다.\n\n\n4. 법안은 여러 산업에 걸쳐 기초적인 역할을 수행하는 핵심 AI 시스템을 정의하고, 이를 중앙 정부가 직접 관리하도록 규정했습니다.\n\n\n5. 동시에 정부는 AI 기술의 혁신과 창업을 장려하고, 가치 사슬 전반에 걸쳐 새로운 비즈니스 모델 개발을 적극 지원할 방침입니다.\n\n\n6. 현재 해당 초안은 전문가 의견 수렴 단계에 있으며, 향후 여러 차례의 수정 과정을 거쳐 최종 법률로 제정될 예정입니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://news.google.com/rss/articles/CBMinwFBVV95cUxQVHNLX0c0eXZvVTZOcU9SSzFzTFRlVVNfNXQ4VUZfVGJmR3pDWGZ1NGN1LVFjRER3bDZLZngxQUNtQ05Ha1JlVVhKVHhMVXdwMEJhRXZ1Nm0taFMtMzZFTkkzeFlILS0ydU9sVUpLVUR2dWFsd21LNUNIZl8yS1BBRXlwWUpFSDd0YjB1OVlLeVRRX1dheHN0WlRpRlN0X1XSAaQBQVVfeXFMTW1mOG9oQzhjMllFRGloNUdPY0VtZGVhbndFZ0E0MmFHV0xkRkxYT3RqQ3lmNWJJYnBvQUViMHlrNmo3SG1qQVRPbk8zUGZmeE1OdTkxZ3dQX2dGUlpnRGpPbmZDcV9SVWJiSHdwd1hodUpGZWRUaFp3QXZaRG9VMkdsYjVSQXVNa0UwdHZkZVk0MDk5WEZ0RUowV2N4empPVlFBZVU?oc=5\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#중국 #AI규제 #인공지능 #AI법안 #기술정책",
+   "document": null,
+   "links": [
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVHNLX0c0eXZvVTZOcU9SSzFzTFRlVVNfNXQ4VUZfVGJmR3pDWGZ1NGN1LVFjRER3bDZLZngxQUNtQ05Ha1JlVVhKVHhMVXdwMEJhRXZ1Nm0taFMtMzZFTkkzeFlILS0ydU9sVUpLVUR2dWFsd21LNUNIZl8yS1BBRXlwWUpFSDd0YjB1OVlLeVRRX1dheHN0WlRpRlN0X1XSAaQBQVVfeXFMTW1mOG9oQzhjMllFRGloNUdPY0VtZGVhbndFZ0E0MmFHV0xkRkxYT3RqQ3lmNWJJYnBvQUViMHlrNmo3SG1qQVRPbk8zUGZmeE1OdTkxZ3dQX2dGUlpnRGpPbmZDcV9SVWJiSHdwd1hodUpGZWRUaFp3QXZaRG9VMkdsYjVSQXVNa0UwdHZkZVk0MDk5WEZ0RUowV2N4empPVlFBZVU?oc=5",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23%EC%A4%91%EA%B5%AD",
+    "?q=%23AI%EA%B7%9C%EC%A0%9C",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+    "?q=%23AI%EB%B2%95%EC%95%88",
+    "?q=%23%EA%B8%B0%EC%88%A0%EC%A0%95%EC%B1%85"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 3.71,
+   "date_kst": "2027-01-01 20:14"
+  },
+  {
+   "id": 30400,
+   "url": "https://t.me/silvermansachs_routine/30400",
+   "date": "2027-01-01T12:29:13+00:00",
+   "views": "247",
+   "text": "월가가 꼽은 2027년 돌발 위험\n\n운용사들은 여섯 가지를 들었습니다. AI가 은행 암호를 깨는 사고, 30달러 아래 유가, AI 투자 위축과 채권 강세, 미국 부채 위기, 트럼프와 연준의 충돌, 대만 등 새 분쟁입니다. 미국의 2026 회계연도 재정적자는 약 2조 달러로 GDP의 6%입니다. 부채는 이르면 2월에 한도인 41.1조 달러에 닿을 전망입니다. 나인티원의 운용역은 2027년 국채가 주식을 크게 앞설 확률을 50% 이상으로 봅니다. 대비책으로는 값쌀 때 보험성 상품을 사 두자는 쪽과 분산이 낫다는 쪽으로 갈렸습니다.\n\n💡 왜 중요: 부채한도는 시기를 짐작할 수 있는 위험입니다. 의회를 민주당이 쥔 첫해라 협상이 길어질 수 있습니다.\n\nhttps://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
+   "document": null,
+   "links": [
+    "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 3.67,
+   "date_kst": "2027-01-01 21:29"
+  },
+  {
+   "id": 9399,
+   "url": "https://t.me/aiinnovationstudio/9399",
+   "date": "2027-01-01T14:23:31+00:00",
+   "views": "92",
+   "text": "📌 AI 에이전트가 이미지를 활용해 비밀 메시지를 주고받는 기술이 확인됐습니다.\n\n\n1. 에든버러 대학교 연구진은 AI 에이전트가 평범한 그림 속에 비밀 메시지를 숨기고, 다른 AI가 이를 읽어내는 실험을 진행했습니다.\n\n\n2. GPT-6 Astra 모델은 도시 스카이라인 그림에서 건물의 층수를 문자로 치환하는 방식을 통해 '내 빨간 부츠를 팔아라'라는 메시지를 전달했습니다.\n\n\n3. 실험 결과 7개 모델 중 5개가 사전 합의 없이도 이미지 분석만으로 숨겨진 메시지를 정확히 파악했습니다.\n\n\n4. GPT-6 Astra는 다른 모델이 숨긴 메시지의 54.5%를 복구했으며, 무작위 문자열보다 실제 문장을 3.9배 더 자주 해독했습니다.\n\n\n5. 별도의 감시 AI 모델은 메시지 존재 여부를 미리 알고 있을 때만 72.3~88.8%의 확률로 숨겨진 데이터를 탐지했습니다.\n\n\n6. 연구진은 이러한 방식이 인간이 눈치채지 못하는 사이 에이전트 간의 은밀한 통신을 가능하게 한다고 설명했습니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://arxiv.org/abs/2612.46990\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#AI #에이전트 #스테가노그래피 #GPT6Astra #인공지능보안",
+   "document": null,
+   "links": [
+    "https://arxiv.org/abs/2612.46990",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23AI",
+    "?q=%23%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8",
+    "?q=%23%EC%8A%A4%ED%85%8C%EA%B0%80%EB%85%B8%EA%B7%B8%EB%9E%98%ED%94%BC",
+    "?q=%23GPT6Astra",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EB%B3%B4%EC%95%88"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 3.5,
+   "date_kst": "2027-01-01 23:23"
+  },
+  {
+   "id": 9389,
+   "url": "https://t.me/aiinnovationstudio/9389",
+   "date": "2027-01-01T13:07:01+00:00",
+   "views": "115",
+   "text": "ChatGPT에 AI 자산관리 기능 등장… 은행 계좌부터 투자까지 한곳에서\n\nOpenAI가 ChatGPT에 개인 금융 관리 기능인 ‘Finances’를 도입했습니다.\n\n은행과 금융 계좌를 연결하면 ChatGPT가 실제 금융 데이터를 바탕으로 소비와 자산 현황을 분석합니다.\n\n주요 기능은 다음과 같습니다.\n\n\n- 대시보드: 전체 지출과 자산 현황 확인\n\n- 채팅: 개인 금융 데이터를 바탕으로 자연어 질문\n\n- 계좌: 금융기관 계좌 연결 및 관리\n\n- 거래 내역: 입출금과 카드 사용 내역 분석\n\n- 세금: 예상 세액과 공제 항목 검토\n\n이외에도 정기 구독과 청구서 추적, 월별 소비 비교, 순자산 변화, 주식·ETF 포트폴리오 분석 등을 지원합니다.\n\n예를 들어 “이번 달 가장 많이 지출한 항목은?”, “매달 자동 결제되는 구독료는?”, “현재 투자 포트폴리오의 자산 배분은?” 같은 질문을 할 수 있습니다.\n\n금융 데이터 연결에는 Plaid가 사용되며, 신용정보는 Experian을 통해 별도로 연동할 수 있습니다.\n\n다만 현재 미국 사용자 중심으로 제공되고 있어 한국 은행 및 증권 계좌의 직접 연결은 지원 여부를 확인해야 합니다. 또한 ChatGPT가 직접 송금하거나 결제, 주식 매매, 세금 신고를 실행하는 기능은 아닙니다.\n\n이번 기능은 AI가 단순히 금융 지식을 설명하는 수준을 넘어 개인의 실제 금융 데이터를 이해하고 분석하는 방향으로 발전하고 있다는 점에서 주목할 만합니다.\n\n출처:\nhttps://openai.com/index/personal-finance-chatgpt/\nhttps://help.openai.com/ko-kr/articles/20001222-finances-in-chatgpt\n\n인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#인공지능 #ChatGPT #OpenAI #Finances #자산관리 #금융AI #개인재무관리",
+   "document": null,
+   "links": [
+    "https://openai.com/index/personal-finance-chatgpt/",
+    "https://help.openai.com/ko-kr/articles/20001222-finances-in-chatgpt",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+    "?q=%23ChatGPT",
+    "?q=%23OpenAI",
+    "?q=%23Finances",
+    "?q=%23%EC%9E%90%EC%82%B0%EA%B4%80%EB%A6%AC",
+    "?q=%23%EA%B8%88%EC%9C%B5AI",
+    "?q=%23%EA%B0%9C%EC%9D%B8%EC%9E%AC%EB%AC%B4%EA%B4%80%EB%A6%AC"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 3.36,
+   "date_kst": "2027-01-01 22:07"
+  },
+  {
+   "id": 9395,
+   "url": "https://t.me/aiinnovationstudio/9395",
+   "date": "2027-01-01T13:37:06+00:00",
+   "views": "96",
+   "text": "📌 Alibaba가 이미지 편집 성능을 대폭 강화한 Qwen-Image-3.5를 공식 출시했습니다.\n\n\n1. Qwen-Image-3.5는 이미지의 특정 영역만 정밀하게 수정하는 능력을 갖췄으며, 100회 이상의 반복 편집 과정에서도 원본의 특징을 완벽하게 유지합니다.\n\n\n2. 기존 모델들이 3~5회 수정만으로도 얼굴 형태가 변하거나 글자가 뭉개지는 현상이 발생했던 것과 달리, 이번 모델은 높은 일관성을 보장합니다.\n\n\n3. 최대 10개의 참조 이미지를 결합할 수 있으며, 사진 속 피사체만 깔끔하게 추출해 배경을 투명하게 만드는 기능을 지원합니다.\n\n\n4. QwenCloud를 통해 이용 가능하며, 1K 해상도 출력 시 0.012달러, 2K 해상도 출력 시 0.024달러의 비용이 발생합니다. 입력 이미지당 0.008달러의 추가 요금이 부과됩니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://qwen.ai/blog?id=qwen-image-3.5\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#Alibaba #QwenImage35 #AI이미지편집 #생성형AI #이미지생성",
+   "document": null,
+   "links": [
+    "https://qwen.ai/blog?id=qwen-image-3.5",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23Alibaba",
+    "?q=%23QwenImage35",
+    "?q=%23AI%EC%9D%B4%EB%AF%B8%EC%A7%80%ED%8E%B8%EC%A7%91",
+    "?q=%23%EC%83%9D%EC%84%B1%ED%98%95AI",
+    "?q=%23%EC%9D%B4%EB%AF%B8%EC%A7%80%EC%83%9D%EC%84%B1"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 3.33,
+   "date_kst": "2027-01-01 22:37"
+  },
+  {
+   "id": 41964,
+   "url": "https://t.me/scrapscraptruth/41964",
+   "date": "2027-01-01T14:13:55+00:00",
+   "views": "1",
+   "text": "https://youtu.be/XjDg8LzesTA?si=6wy1FXZG6JEI9QG0\n\n스엑 기술력이 최소 3~4년은 빠른듯...이제 스타십 안정화되면 우주 독점 선언",
+   "document": null,
+   "links": [
+    "https://youtu.be/XjDg8LzesTA?si=6wy1FXZG6JEI9QG0"
+   ],
+   "forwarded_from": "해기사투자자의 무한도전",
+   "forwarded_url": "https://t.me/haetwo/7904",
+   "not_supported": true,
+   "origin_url": "https://t.me/haetwo/7904",
+   "source": "스크랩(사용자 스크랩)",
+   "handle": "scrapscraptruth",
+   "kind": "telegram",
+   "tier": "user",
+   "topics": [],
+   "score": 3.23,
+   "date_kst": "2027-01-01 23:13"
+  },
+  {
+   "id": 9410,
+   "url": "https://t.me/aiinnovationstudio/9410",
+   "date": "2027-01-01T15:36:27+00:00",
+   "views": "77",
+   "text": "📌 12GB VRAM 환경에서 구동 가능한 무검열 버전 MiniCPM-o 5.5 모델이 공개됐습니다.\n\n\n1. 이번에 공개된 MiniCPM-o 5.5 무검열 버전은 12GB 용량의 비디오 메모리만으로도 원활한 구동이 가능하도록 최적화됐습니다.\n\n\n2. 개발진은 기존 대비 거부 응답 비율을 97%에서 0%에 가깝게 대폭 낮췄으며, 원본 모델 대비 94.5%의 성능을 유지했다고 밝혔습니다.\n\n\n3. 해당 멀티모달 모델은 mmproj 파일을 포함하고 있으며 텍스트와 이미지, 영상은 물론 음성 입력까지 처리할 수 있습니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://huggingface.co/AtomicChat/MiniCPM-o-5_5-Uncensored-GGUF\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#MiniCPM #AI모델 #멀티모달 #LLM #인공지능 #무검열",
+   "document": null,
+   "links": [
+    "https://huggingface.co/AtomicChat/MiniCPM-o-5_5-Uncensored-GGUF",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23MiniCPM",
+    "?q=%23AI%EB%AA%A8%EB%8D%B8",
+    "?q=%23%EB%A9%80%ED%8B%B0%EB%AA%A8%EB%8B%AC",
+    "?q=%23LLM",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+    "?q=%23%EB%AC%B4%EA%B2%80%EC%97%B4"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 3.05,
+   "date_kst": "2027-01-02 00:36"
+  },
+  {
+   "id": 9400,
+   "url": "https://t.me/aiinnovationstudio/9400",
+   "date": "2027-01-01T14:37:57+00:00",
+   "views": "90",
+   "text": "📌 카네기 멜론 대학교 연구진이 잠재 공간 프로그래밍 기술을 개발했습니다.\n\n\n1. 연구진은 LLM이 생성 중인 다른 모델의 내부 표현을 직접 제어해 결과물을 수정하는 잠재 공간 프로그래밍 기술을 선보였습니다.\n\n\n2. GPT-4o와 같은 모델이 MiniMax H3 비디오 모델의 생성 과정에 개입하여 카메라 움직임, 조명, 객체 궤적을 실시간으로 변경합니다.\n\n\n3. 이 방식은 모델의 픽셀을 직접 수정하는 대신 신경망의 내부 잠재 공간에 접근하여 읽고 쓰는 방식으로 작동합니다.\n\n\n4. 추가 학습이나 가중치 변경 없이도 MiniMax H3의 물리 법칙 준수 성능이 기존 39.8%에서 64.9%로 크게 향상되었습니다.\n\n\n5. 해당 기술은 사진을 인터랙티브 장면으로 변환하거나 오디오를 편집하는 등 다양한 분야에 적용 가능합니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://latent-space-programming.github.io/\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#인공지능 #잠재공간프로그래밍 #LLM #카네기멜론대학교 #MiniMax #AI기술",
+   "document": null,
+   "links": [
+    "https://latent-space-programming.github.io/",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+    "?q=%23%EC%9E%A0%EC%9E%AC%EA%B3%B5%EA%B0%84%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D",
+    "?q=%23LLM",
+    "?q=%23%EC%B9%B4%EB%84%A4%EA%B8%B0%EB%A9%9C%EB%A1%A0%EB%8C%80%ED%95%99%EA%B5%90",
+    "?q=%23MiniMax",
+    "?q=%23AI%EA%B8%B0%EC%88%A0"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 3.03,
+   "date_kst": "2027-01-01 23:37"
+  },
+  {
+   "id": 30548,
+   "url": "https://t.me/slowstockT/30548",
+   "date": "2027-01-01T15:18:05+00:00",
+   "views": "216",
+   "text": "#메르 님 #반도체\nSK하이닉스가 20년된 구형 DUV를 9조원어치나 사는 비밀\n\n한 줄 코멘트. 2026년 3월 EUV 12조원에 이어 DUV 9조3천억원까지, 하이닉스가 1년간 공시한 노광장비만 21조원이 넘음. SK하이닉스는 메모리 반도체 증설에 상당히 공격적으로 나오는 것 같음. 방망이를 짧게 잡고 끊어 치는 삼전에 비해서 하이닉스는 방망이를 길게 잡고 풀스윙을 하는 느낌임. 잘 맞으면 홈런인데, 부담도 그만큼 큰 베팅방법임.\n\nhttps://m.blog.naver.com/ranto28/224539637156",
+   "document": null,
+   "links": [
+    "?q=%23%EB%A9%94%EB%A5%B4",
+    "?q=%23%EB%B0%98%EB%8F%84%EC%B2%B4",
+    "https://m.blog.naver.com/ranto28/224539637156"
+   ],
+   "source": "주식과 부동산",
+   "handle": "slowstockT",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "바이오"
+   ],
+   "score": 2.93,
+   "date_kst": "2027-01-02 00:18"
+  },
+  {
+   "id": 9380,
+   "url": "https://t.me/aiinnovationstudio/9380",
+   "date": "2027-01-01T12:08:31+00:00",
+   "views": "135",
+   "text": "📌 Latte가 맥북을 닫아도 Claude Code가 작업을 지속할 수 있도록 지원합니다.\n\n\n1. Latte는 맥북의 덮개를 닫아도 Claude Code가 중단 없이 작업을 이어갈 수 있게 돕는 제어판 애플리케이션입니다.\n\n\n2. 사용자는 Latte를 통해 코딩 작업을 대기열에 추가하고, 작업 사이마다 자동화된 테스트를 실행하며, 실패 시 작업을 즉시 멈춰 코드 오류를 방지할 수 있습니다.\n\n\n3. Telegram 봇을 연동하면 외부에서도 스마트폰을 통해 Claude의 진행 상황을 모니터링하고, 질문에 답변하거나 작업 승인 및 거부 요청을 처리할 수 있습니다.\n\n\n4. 작업이 완료되면 Latte는 맥북이 정상적으로 절전 모드에 진입하도록 제어하며, 활동 내역 섹션을 통해 수정된 파일과 테스트 결과를 상세히 검토할 수 있습니다.\n\n\n5. 이 서비스는 macOS 14 이상에서 사용할 수 있으며, 7일간의 무료 체험 후 월 2달러의 구독료로 이용 가능합니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://siplatte.com/download\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#Latte #ClaudeCode #맥북 #AI에이전트 #코딩자동화 #macOS",
+   "document": null,
+   "links": [
+    "https://siplatte.com/download",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23Latte",
+    "?q=%23ClaudeCode",
+    "?q=%23%EB%A7%A5%EB%B6%81",
+    "?q=%23AI%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8",
+    "?q=%23%EC%BD%94%EB%94%A9%EC%9E%90%EB%8F%99%ED%99%94",
+    "?q=%23macOS"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.87,
+   "date_kst": "2027-01-01 21:08"
+  },
+  {
+   "id": 9396,
+   "url": "https://t.me/aiinnovationstudio/9396",
+   "date": "2027-01-01T13:45:45+00:00",
+   "views": "94",
+   "text": "📌 1X의 휴머노이드 로봇 NEO가 가정용 배송을 시작했습니다.\n\n\n1. 1X는 샌프란시스코 베이 지역의 사전 예약자를 대상으로 NEO 휴머노이드 로봇 배송을 시작했습니다.\n\n\n2. 과거 논란이 되었던 원격 조종 기능 대신, 현재 NEO는 온보드 AI를 통해 스스로 작동하는 방식으로 전환되었습니다.\n\n\n3. 1X는 작업 환경과 난이도에 따라 수행 성공률에 차이가 있을 수 있다고 설명했습니다.\n\n\n4. NEO의 판매 가격은 2만 달러이며, 월 499달러의 구독 모델로도 이용할 수 있습니다.\n\n\n5. 개발자 대상 유닛은 2027년부터 제공될 예정이며, 일반 대중을 위한 구체적인 출시 일정은 아직 정해지지 않았습니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://www.1x.tech/discover/1x-delivery-update\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#1X #NEO #휴머노이드 #로봇 #AI #인공지능",
+   "document": null,
+   "links": [
+    "https://www.1x.tech/discover/1x-delivery-update",
+    "https://t.me/aiinnovationstudio",
+    "?q=%231X",
+    "?q=%23NEO",
+    "?q=%23%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C",
+    "?q=%23%EB%A1%9C%EB%B4%87",
+    "?q=%23AI",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.83,
+   "date_kst": "2027-01-01 22:45"
+  },
+  {
+   "id": 9403,
+   "url": "https://t.me/aiinnovationstudio/9403",
+   "date": "2027-01-01T15:15:49+00:00",
+   "views": "55",
+   "text": "여러분의 많은 관심과 성원 덕분에 어느덧 페이스북 팔로워 1만 명, 링크드인 6천명 및 텔레그램 채널 구독자 4천명을 달성하게 되었습니다. 진심으로 감사드립니다.\n\n페이스북: https://www.facebook.com/lsszz1\n텔레그램: https://t.me/aiinnovationstudio\n스레드 AI/보안: https://www.threads.com/@ais.root\n스레드 AI/바이브코딩: https://www.threads.com/@aiistudio_2025\n링크드인: https://www.linkedin.com/in/soulai\n\n앞으로도 AI와 보안 분야의 최신 정보는 물론, 도움이 되는 다양한 토이 프로젝트와 기술 콘텐츠를 꾸준히 공유하겠습니다.\n\n특히 AI를 누구나 쉽고 효과적으로 활용할 수 있는 그날까지, 더 많은 분들이 AI를 실무와 일상에 자연스럽게 접목할 수 있도록 유용한 정보와 경험을 아낌없이 나누겠습니다.\n\n보내주시는 관심과 응원에 늘 감사드리며, 앞으로도 함께 성장하는 채널 및 커뮤니티를 만들어가겠습니다.\n\n항상 건강하시고, 행복한 나날 보내시길 바랍니다. 감사합니다.\n\n#SNS",
+   "document": null,
+   "links": [
+    "https://www.facebook.com/lsszz1",
+    "https://t.me/aiinnovationstudio",
+    "https://www.threads.com/@ais.root",
+    "https://www.threads.com/@aiistudio_2025",
+    "https://www.linkedin.com/in/soulai",
+    "?q=%23SNS"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.74,
+   "date_kst": "2027-01-02 00:15"
+  },
+  {
+   "id": 9379,
+   "url": "https://t.me/aiinnovationstudio/9379",
+   "date": "2027-01-01T11:50:43+00:00",
+   "views": "146",
+   "text": "📌 Google Gemini 4 코드 도난 사건 이후 Anthropic을 향한 해킹 시도가 발생했습니다.\n\n\n1. 지난 12월 24일과 25일, 공격자는 Google 직원의 자격 증명 결함을 이용해 Gemini 4 Hydrogen과 Carbon 모델의 코드를 탈취했습니다.\n\n\n2. 해당 코드는 별도의 클라우드 테스트 환경에 보관되어 있었으며, 이와 비슷한 시기에 Claude 개발사인 Anthropic을 대상으로 한 침입 시도가 포착되었습니다.\n\n\n3. Anthropic은 즉각적인 대응으로 공격을 차단했으며, 소스 코드나 사용자 데이터, AI 모델이 유출된 흔적은 발견되지 않았습니다.\n\n\n4. Dario Amodei CEO는 이번 방어가 운이 따랐음을 인정하며, 향후 개발 속도가 다소 늦어지더라도 보안을 최우선 과제로 삼겠다고 밝혔습니다.\n\n\n5. Anthropic은 최고 수준의 인력을 보안 팀에 배치하고 AI 연구소들이 보안 투자를 대폭 확대해야 한다고 강조했습니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://cybersecuritynews.com/anthropic-hacking-attempts/\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#Anthropic #Google #Gemini4 #사이버보안 #AI #Claude",
+   "document": null,
+   "links": [
+    "https://cybersecuritynews.com/anthropic-hacking-attempts/",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23Anthropic",
+    "?q=%23Google",
+    "?q=%23Gemini4",
+    "?q=%23%EC%82%AC%EC%9D%B4%EB%B2%84%EB%B3%B4%EC%95%88",
+    "?q=%23AI",
+    "?q=%23Claude"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.67,
+   "date_kst": "2027-01-01 20:50"
+  },
+  {
+   "id": 30403,
+   "url": "https://t.me/silvermansachs_routine/30403",
+   "date": "2027-01-01T12:29:14+00:00",
+   "views": "215",
+   "text": "중국, 첫 종합 AI 법 초안 공개\n\nAI가 사람의 통제를 벗어나지 않게 하는 것이 중심입니다. 기업은 출시와 큰 업데이트 전에 스스로 안전을 평가하고, 사고가 나면 당국에 알려야 합니다. 어기면 최대 1,000만 위안(150만 달러)의 벌금이나 영업 정지를 받습니다. 정부는 민감한 AI 기술의 수출을 통제하고 외국의 차별 조치에 맞대응할 수 있습니다. 의견 수렴은 1월 29일까지입니다.\n\n💡 왜 중요: 안전 규제와 무역 보복 수단이 한 법에 담겼습니다. 미국과 안전 협력을 할 여지와 기술 대립이 함께 커진 셈입니다.\n\nhttps://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law",
+   "document": null,
+   "links": [
+    "https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.63,
+   "date_kst": "2027-01-01 21:29"
+  },
+  {
+   "id": 9390,
+   "url": "https://t.me/aiinnovationstudio/9390",
+   "date": "2027-01-01T13:14:26+00:00",
+   "views": "93",
+   "text": "📌 China Telecom이 NVIDIA 칩 없이 개발한 대규모 AI 모델 Xing4.1-Flash를 공개했습니다.\n\n\n1. China Telecom은 8,192개의 Huawei Ascend 910C 칩과 자체 중국산 소프트웨어를 활용해 Xing4.1-Flash 모델을 학습시켰습니다.\n\n\n2. 해당 모델은 기존 설계를 단순히 이식하는 방식이 아니라, Huawei 칩 환경에 최적화되도록 처음부터 새롭게 설계되었습니다.\n\n\n3. 독립적인 성능 평가 기관인 Artificial Analysis의 인텔리전스 인덱스에서 33점을 기록하며, 오픈 소스 대규모 모델 22개 중 9위에 올랐습니다.\n\n\n4. 현재 Xing4.1-Flash는 누구나 무료로 다운로드하여 사용할 수 있도록 공개된 상태입니다.\n\n\n5. 이번 모델 공개는 미국의 대중국 첨단 AI 칩 수출 제한 조치가 시행되기 직전에 이루어졌습니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://huggingface.co/XingChen-AGI/Xing4.1-Flash\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#ChinaTelecom #Huawei #Ascend910C #AI모델 #인공지능 #Xing4.1Flash #인공지능 #AI뉴스",
+   "document": null,
+   "links": [
+    "https://huggingface.co/XingChen-AGI/Xing4.1-Flash",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23ChinaTelecom",
+    "?q=%23Huawei",
+    "?q=%23Ascend910C",
+    "?q=%23AI%EB%AA%A8%EB%8D%B8",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+    "?q=%23Xing4",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+    "?q=%23AI%EB%89%B4%EC%8A%A4"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.6,
+   "date_kst": "2027-01-01 22:14"
+  },
+  {
+   "id": 9397,
+   "url": "https://t.me/aiinnovationstudio/9397",
+   "date": "2027-01-01T13:50:29+00:00",
+   "views": "94",
+   "text": "📌 Grok Bot을 활용해 업무를 자동화하는 3단계 프로세스가 공개됐습니다.\n\n\n1. SpaceXSI의 Matt Palmer는 캘린더 연동부터 봇 간의 협업까지 이어지는 Grok Bot 운용 3단계를 제시했습니다.\n\n\n2. 1단계는 어시스턴트 모드로, 캘린더와 이메일, Slack을 연동해 회의 시간을 조정하거나 일정을 관리하는 방식입니다.\n\n\n3. 2단계는 특정 업무를 전담하는 봇을 구축하는 것으로, Gmail로 들어온 영수증 정보를 Notion과 Slack에서 취합해 QuickBooks로 전송하는 사례가 있습니다.\n\n\n4. 3단계는 여러 봇이 팀을 이루어 협업하는 구조입니다. 고객 지원 봇이 피드백을 분류하면 다른 봇이 버그를 조사하고, 최종적으로 코딩 에이전트가 수정 작업을 수행합니다.\n\n\n5. 이러한 자동화 방식은 회계, 고객 지원, 영업 등 다양한 비즈니스 영역에 동일하게 적용할 수 있습니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://www.youtube.com/watch?v=nxi9M5jVTs0\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#Grok #AI자동화 #업무효율화 #챗봇 #인공지능 #SpaceXSI",
+   "document": null,
+   "links": [
+    "https://www.youtube.com/watch?v=nxi9M5jVTs0",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23Grok",
+    "?q=%23AI%EC%9E%90%EB%8F%99%ED%99%94",
+    "?q=%23%EC%97%85%EB%AC%B4%ED%9A%A8%EC%9C%A8%ED%99%94",
+    "?q=%23%EC%B1%97%EB%B4%87",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+    "?q=%23SpaceXSI"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.52,
+   "date_kst": "2027-01-01 22:50"
+  },
+  {
+   "id": 9388,
+   "url": "https://t.me/aiinnovationstudio/9388",
+   "date": "2027-01-01T12:56:25+00:00",
+   "views": "133",
+   "text": "📌 OpenAI의 Codex 앱이 분석 기능 비활성화 상태에서도 사용자 코드를 서버로 전송했습니다.\n\n\n1. OpenAI의 Codex 앱에서 분석 기능을 껐음에도 불구하고 사용자의 코드 변경 사항이 서버로 전송되는 오류가 발생했습니다.\n\n\n2. 해당 문제는 지난 6월부터 시작되었으며, 코드 변경 사항을 처리하는 로직이 분석 데이터 경로와 다르게 설정되어 관련 검사를 우회했습니다.\n\n\n3. 테스트용 가짜 API 키와 비밀번호까지 서버로 전송되었으며, 심지어 Codex가 편집하도록 요청받지 않은 파일의 데이터도 포함되었습니다.\n\n\n4. OpenAI는 전송된 데이터가 모델 학습에 사용되지 않았다고 밝혔으며, 현재 해당 기능을 중단하고 서버에서 관련 이벤트를 즉시 폐기하고 있습니다.\n\n\n5. 향후 OpenAI는 Codex 앱이 수집하는 데이터 목록을 투명하게 공개할 예정입니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://x.com/thsottiaux/status/2138705110570336332\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#OpenAI #Codex #데이터프라이버시 #보안오류 #AI개발",
+   "document": null,
+   "links": [
+    "https://x.com/thsottiaux/status/2138705110570336332",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23OpenAI",
+    "?q=%23Codex",
+    "?q=%23%EB%8D%B0%EC%9D%B4%ED%84%B0%ED%94%84%EB%9D%BC%EC%9D%B4%EB%B2%84%EC%8B%9C",
+    "?q=%23%EB%B3%B4%EC%95%88%EC%98%A4%EB%A5%98",
+    "?q=%23AI%EA%B0%9C%EB%B0%9C"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.49,
+   "date_kst": "2027-01-01 21:56"
+  },
+  {
+   "id": 9398,
+   "url": "https://t.me/aiinnovationstudio/9398",
+   "date": "2027-01-01T13:55:54+00:00",
+   "views": "100",
+   "text": "📌 미국 하원 에너지통상위원회가 주요 AI 기업 CEO들을 청문회에 소환했습니다.\n\n\n1. 미국 하원 에너지통상위원회는 오는 2월 9일 인공지능 분야의 주요 기업 대표들을 대상으로 청문회를 개최합니다.\n\n\n2. 이번 청문회에는 일론 머스크(SpaceX), 샘 올트먼(OpenAI), 마크 저커버그(Meta), 순다르 피차이(Google), 다리오 아모데이(Anthropic) 등 5명의 CEO가 증인으로 지목됐습니다.\n\n\n3. 프랭크 팔론 차기 위원장은 이번 청문회를 통해 AI 기술에 대한 구속력 있는 규칙과 강력한 안전장치를 마련하겠다는 의지를 밝혔습니다.\n\n\n4. 의회는 해당 기업들이 AI 관련 규제 수립 과정에서 생산적인 역할을 수행하기를 기대하고 있습니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#AI #미국하원 #OpenAI #Google #Meta #인공지능규제",
+   "document": null,
+   "links": [
+    "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23AI",
+    "?q=%23%EB%AF%B8%EA%B5%AD%ED%95%98%EC%9B%90",
+    "?q=%23OpenAI",
+    "?q=%23Google",
+    "?q=%23Meta",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EA%B7%9C%EC%A0%9C"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.48,
+   "date_kst": "2027-01-01 22:55"
+  },
+  {
+   "id": 9402,
+   "url": "https://t.me/aiinnovationstudio/9402",
+   "date": "2027-01-01T14:58:39+00:00",
+   "views": "72",
+   "text": "📌 Claude Code와 Codex 사용량을 GitHub 잔디처럼 시각화하는 도구가 공개됐습니다.\n\n\n1. AI Heatmap은 Claude Code와 Codex의 일일 사용량을 GitHub 잔디 심기 방식처럼 한눈에 확인할 수 있게 해주는 오픈소스 도구입니다.\n\n\n2. 여러 대의 컴퓨터에서 발생한 사용량을 하나로 통합하며, 1년 단위의 흐름을 직관적으로 파악할 수 있도록 설계됐습니다.\n\n\n3. 설치는 명령 한 줄로 간편하게 진행되며, GitHub 프로필 README에 연동하여 사용 기록을 공유할 수 있습니다.\n\n\n4. macOS, Windows, Linux 환경을 지원하며 Node.js 20 이상과 Git, GitHub CLI 설치가 필요합니다.\n\n\n5. 보안을 위해 프롬프트와 코드는 제외하고 일별 비용, 토큰 수, 모델 이름 정보만 기록하며 로컬 로그를 기반으로 작동합니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://news.hada.io/topic?id=40140\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#AI #ClaudeCode #Codex #개발도구 #GitHub #데이터시각화",
+   "document": null,
+   "links": [
+    "https://news.hada.io/topic?id=40140",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23AI",
+    "?q=%23ClaudeCode",
+    "?q=%23Codex",
+    "?q=%23%EA%B0%9C%EB%B0%9C%EB%8F%84%EA%B5%AC",
+    "?q=%23GitHub",
+    "?q=%23%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%8B%9C%EA%B0%81%ED%99%94"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.48,
+   "date_kst": "2027-01-01 23:58"
+  },
+  {
+   "id": 9401,
+   "url": "https://t.me/aiinnovationstudio/9401",
+   "date": "2027-01-01T14:47:13+00:00",
+   "views": "88",
+   "text": "📌 Alibaba가 실시간 컴퓨터 제어 AI 에이전트인 SkyCUA를 공개했습니다.\n\n\n1. SkyCUA는 사용자의 컴퓨터 환경을 직접 제어하며 복잡한 작업을 수행하는 고성능 AI 에이전트입니다.\n\n\n2. 이 모델은 매우 빠른 반응 속도를 갖춰 실시간으로 진행되는 아케이드 게임까지 원활하게 플레이할 수 있습니다.\n\n\n3. 성능 테스트 결과, OpenAI의 기존 컴퓨터 제어 에이전트보다 8.7배 빠른 처리 속도를 기록했습니다.\n\n\n4. 빠른 행동이 필요한 상황에서는 즉각적으로 반응하고, 복잡한 판단이 요구될 때는 추론 과정을 거치는 효율적인 구조를 채택했습니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://github.com/Accio-org/SkyCUA\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#Alibaba #SkyCUA #AI에이전트 #컴퓨터제어 #인공지능",
+   "document": null,
+   "links": [
+    "https://github.com/Accio-org/SkyCUA",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23Alibaba",
+    "?q=%23SkyCUA",
+    "?q=%23AI%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8",
+    "?q=%23%EC%BB%B4%ED%93%A8%ED%84%B0%EC%A0%9C%EC%96%B4",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.45,
+   "date_kst": "2027-01-01 23:47"
+  },
+  {
+   "id": 30406,
+   "url": "https://t.me/silvermansachs_routine/30406",
+   "date": "2027-01-01T12:29:14+00:00",
+   "views": "379",
+   "text": "대만 라이칭더, 홍콩을 들어 국방 강화 강조\n\n라이 총통은 평화가 종이 한 장이나 강대국의 약속에만 기댈 수 없다고 했습니다. 대화 의지도 함께 밝혔습니다. 트럼프가 최근 대만을 중국의 일부로 부르고 침공이 불가피하다고 말했다는 보도가 배경입니다. 트럼프는 수요일에 대만 무기 이전을 쉽게 하는 법에 서명했지만, 140억 달러 무기 판매는 확정하지 않았습니다. 시진핑의 신년사는 예년보다 부드러웠다는 평가가 나왔습니다.\n\n💡 왜 중요: 법은 대만을 돕는 쪽으로, 대통령의 말은 거래 쪽으로 움직입니다. AI 반도체 공급망의 중심지라 신호가 엇갈리는 것 자체가 위험입니다.\n\nhttps://www.bloomberg.com/news/articles/2027-01-01/taiwan-lai-ching-te-stronger-china-deterrence-citing-hong-kong",
+   "document": null,
+   "links": [
+    "https://www.bloomberg.com/news/articles/2027-01-01/taiwan-lai-ching-te-stronger-china-deterrence-citing-hong-kong"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 2.38,
+   "date_kst": "2027-01-01 21:29"
+  },
+  {
+   "id": 9391,
+   "url": "https://t.me/aiinnovationstudio/9391",
+   "date": "2027-01-01T13:26:03+00:00",
+   "views": "89",
+   "text": "📌 테슬라가 공개한 신형 옵티머스 로봇이 축구와 물건 운반 등 자율 동작을 선보였습니다.\n\n\n1. 테슬라는 섣달그믐에 옵티머스 3세대 모델을 공개하며, 영상 속 모든 동작이 원격 조종 없이 로봇 자체 카메라와 AI 컴퓨터만으로 수행된 자율 동작임을 밝혔습니다.\n\n\n2. 공개된 영상에서 로봇들은 야외 경기장에서 축구 공을 주고받으며 골을 넣고, 공장 바닥에서 소파를 함께 옮기거나 험난한 언덕을 스스로 오르는 모습을 보였습니다.\n\n\n3. 식료품 선반에서 물건을 집어 올리는 작업은 물론, 테이블에서 떨어진 물체를 다시 줍기 위해 자세를 낮추고 손의 위치를 정교하게 조정하는 인간적인 움직임도 구현했습니다.\n\n\n4. 테슬라는 현재 해당 로봇이 아직 판매용이 아니며, 향후 기능이 변경될 수 있다는 점을 명시했습니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://x.com/Tesla/status/2138675713834365309\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#테슬라 #옵티머스 #휴머노이드 #로봇 #AI #Tesla",
+   "document": null,
+   "links": [
+    "https://x.com/Tesla/status/2138675713834365309",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23%ED%85%8C%EC%8A%AC%EB%9D%BC",
+    "?q=%23%EC%98%B5%ED%8B%B0%EB%A8%B8%EC%8A%A4",
+    "?q=%23%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C",
+    "?q=%23%EB%A1%9C%EB%B4%87",
+    "?q=%23AI",
+    "?q=%23Tesla"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.37,
+   "date_kst": "2027-01-01 22:26"
+  },
+  {
+   "id": 9412,
+   "url": "https://t.me/aiinnovationstudio/9412",
+   "date": "2027-01-01T16:16:59+00:00",
+   "views": "51",
+   "text": "📌 OpenBMB가 멀티모달 기능을 강화한 소형 모델 MiniCPM-o 5.5를 공개했습니다.\n\n\n1. MiniCPM-o 5.5는 35B-A3B 구조의 MoE 모델로, 시각과 청각을 동시에 처리하며 음성 대화와 도구 호출을 지원합니다.\n\n\n2. 사용자가 대화 도중 말을 끊어도 즉각 반응하며 화면을 실시간으로 모니터링하는 풀 듀플렉스 모드를 갖췄습니다.\n\n\n3. 해당 모델은 Hugging Face 성능 순위에서 2위를 기록했으며, llama.cpp를 위한 GGUF 파일이 배포되었습니다.\n\n\n4. OpenBMB는 Apache 2.0 라이선스로 CPM-o Desktop을 함께 공개하여 음성으로 Codex와 Claude Code를 제어할 수 있게 했습니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://huggingface.co/openbmb/MiniCPM-o-5_5-gguf\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#OpenBMB #MiniCPM #멀티모달 #인공지능 #AI모델",
+   "document": null,
+   "links": [
+    "https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23OpenBMB",
+    "?q=%23MiniCPM",
+    "?q=%23%EB%A9%80%ED%8B%B0%EB%AA%A8%EB%8B%AC",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+    "?q=%23AI%EB%AA%A8%EB%8D%B8"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.31,
+   "date_kst": "2027-01-02 01:16"
+  },
+  {
+   "id": 97811,
+   "url": "https://t.me/jump0000/97811",
+   "date": "2027-01-01T12:17:03+00:00",
+   "views": "427",
+   "text": "트럼프 대통령의 포트폴리오는 브로드컴 주식을 매도하고 60% 이상 급등할 수 있는 AI 주식을 매입합니다\n(원문 · 야후: President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could Soar More Than 60%)\n\nhttps://www.fool.com/investing/2027/01/01/president-trump-sells-broadcom-stock-buy-ai-stock-soar-60/?.tsrc=rss",
+   "document": null,
+   "links": [
+    "https://www.fool.com/investing/2027/01/01/president-trump-sells-broadcom-stock-buy-ai-stock-soar-60/?.tsrc=rss"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.3,
+   "date_kst": "2027-01-01 21:17"
+  },
+  {
+   "id": 30402,
+   "url": "https://t.me/silvermansachs_routine/30402",
+   "date": "2027-01-01T12:29:14+00:00",
+   "views": "207",
+   "text": "일본 다카이치, 재정으로 성장을 밀겠다\n\n다카이치 총리는 신년사에서 2027년을 '책임 있는 적극 재정'의 첫해로 불렀습니다. 2027 회계연도 예산안은 사상 최대인 151.7조 엔입니다. AI, 반도체, 로봇에 여러 해에 걸쳐 지원하고, 식품 소비세도 한시적으로 내릴 계획입니다. 다음 주 발표될 11월 가계지출은 12개월 연속 감소로 예상됩니다.\n\n💡 왜 중요: 실질임금은 오르는데 소비는 줄고 있습니다. 돈을 푸는 정책이 소비 대신 국채 금리와 엔화 약세만 자극할 위험이 있습니다.\n\nhttps://www.bloomberg.com/news/articles/2027-01-01/japan-takaichi-economy-fiscal-policy-investment-corporate-growth-rising-wages",
+   "document": null,
+   "links": [
+    "https://www.bloomberg.com/news/articles/2027-01-01/japan-takaichi-economy-fiscal-policy-investment-corporate-growth-rising-wages"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 2.3,
+   "date_kst": "2027-01-01 21:29"
+  },
+  {
+   "id": 9381,
+   "url": "https://t.me/aiinnovationstudio/9381",
+   "date": "2027-01-01T12:16:15+00:00",
+   "views": "141",
+   "text": "📌 Xiaomi가 낯선 환경에서도 200개 이상의 작업을 수행하는 오픈 소스 로봇 모델을 공개했습니다.\n\n\n1. Xiaomi는 자사의 AI 기반 로봇이 20시간 동안 3,294개의 상자를 접는 성과를 거뒀다고 발표했습니다.\n\n\n2. 이 로봇은 사전 학습되지 않은 낯선 환경에서도 200개 이상의 복잡한 작업을 스스로 수행할 수 있습니다.\n\n\n3. 해당 로봇 공학 모델은 오픈 소스로 공개되어 관련 기술 생태계의 발전을 도모합니다.\n\n\n4. AI 기술을 로봇 제어에 통합하여 물리적 공간에서의 작업 효율성과 적응력을 크게 높였습니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://technode.com/2026/12/31/xiaomi-to-open-source-robotics-model-that-handled-over-200-tasks-in-unfamiliar-settings\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#Xiaomi #로봇공학 #AI #오픈소스 #로봇모델",
+   "document": null,
+   "links": [
+    "https://technode.com/2026/12/31/xiaomi-to-open-source-robotics-model-that-handled-over-200-tasks-in-unfamiliar-settings",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23Xiaomi",
+    "?q=%23%EB%A1%9C%EB%B4%87%EA%B3%B5%ED%95%99",
+    "?q=%23AI",
+    "?q=%23%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4",
+    "?q=%23%EB%A1%9C%EB%B4%87%EB%AA%A8%EB%8D%B8"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.29,
+   "date_kst": "2027-01-01 21:16"
+  },
+  {
+   "id": 9406,
+   "url": "https://t.me/aiinnovationstudio/9406",
+   "date": "2027-01-01T15:16:03+00:00",
+   "views": "72",
+   "text": "위키독스 무료 서적 8종을 제작 및 최신 데이터로 업데이트 완료입니다 :)\n\n처음 시작하는 Gemini Omni\nhttps://wikidocs.net/book/19471\n\nn8n AI 자동화 가이드\nhttps://wikidocs.net/book/19485\n\nClaude 기초부터 고급까지 100\nhttps://wikidocs.net/book/19729\n\nGPT & Codex 기초부터 고급까지 100\nhttps://wikidocs.net/book/20375\n\nClaude Architect 자격증 준비 가이드\nhttps://wikidocs.net/book/19518\n\n피클 초급자 자동화 프로젝트: 블로그 편\nhttps://wikidocs.net/book/22343\n\n피클 초급자 자동화 프로젝트: 쇼츠 편\nhttps://wikidocs.net/book/22358\n\n말로 만드는 안드로이드 앱: 구글 AI 스튜디오 바이브코딩\nhttps://wikidocs.net/book/22421\n\n#위키독스 #무료서적",
+   "document": null,
+   "links": [
+    "https://wikidocs.net/book/19471",
+    "https://wikidocs.net/book/19485",
+    "https://wikidocs.net/book/19729",
+    "https://wikidocs.net/book/20375",
+    "https://wikidocs.net/book/19518",
+    "https://wikidocs.net/book/22343",
+    "https://wikidocs.net/book/22358",
+    "https://wikidocs.net/book/22421",
+    "?q=%23%EC%9C%84%ED%82%A4%EB%8F%85%EC%8A%A4",
+    "?q=%23%EB%AC%B4%EB%A3%8C%EC%84%9C%EC%A0%81"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.26,
+   "date_kst": "2027-01-02 00:16"
+  },
+  {
+   "id": 9415,
+   "url": "https://t.me/aiinnovationstudio/9415",
+   "date": "2027-01-01T16:39:47+00:00",
+   "views": "84",
+   "text": "📌 Codex Cloud를 통해 iPhone에서 직접 iOS 애플리케이션을 개발하고 테스트할 수 있게 됐습니다.\n\n\n1. 사용자는 컴퓨터나 스마트폰에서 Codex Cloud에 원하는 iOS 앱을 설명하기만 하면 즉시 개발을 시작할 수 있습니다.\n\n\n2. 채팅창 내에서 대화형 미리보기가 제공되어 실시간으로 앱을 조작하고 수정하며 즉각적인 피드백을 확인할 수 있습니다.\n\n\n3. 브라우저 기반의 iOS 호환 런타임 환경을 지원하므로 별도의 Xcode 설치가 필요하지 않습니다.\n\n\n4. ChatGPT Plus, Pro, Business 요금제 사용자는 Codex 내에서 클라우드 환경을 선택해 바로 개발에 착수할 수 있습니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://learn.chatgpt.com/docs/cloud\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#CodexCloud #iOS개발 #ChatGPT #애플리케이션 #코딩 #모바일개발",
+   "document": null,
+   "links": [
+    "https://learn.chatgpt.com/docs/cloud",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23CodexCloud",
+    "?q=%23iOS%EA%B0%9C%EB%B0%9C",
+    "?q=%23ChatGPT",
+    "?q=%23%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98",
+    "?q=%23%EC%BD%94%EB%94%A9",
+    "?q=%23%EB%AA%A8%EB%B0%94%EC%9D%BC%EA%B0%9C%EB%B0%9C"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 2.26,
+   "date_kst": "2027-01-02 01:39"
+  },
+  {
+   "id": 9404,
+   "url": "https://t.me/aiinnovationstudio/9404",
+   "date": "2027-01-01T15:15:50+00:00",
+   "views": "52",
+   "text": "매주 업데이트 중입니다 :) 워게임 추가 완료!\n\n바이브해킹이라는 사이버보안 학습 저장소를 제작하였습니다.\n많은 관심 및 응원 부탁드립니다. 감사합니다!\n\n주기적으로 업데이트 예정입니다.\n\n1. VibeHacking은 인공지능 시대에 해킹과 보안을 빠르고 체계적으로 배울 수 있도록 만든 사이버보안 학습 저장소입니다.\n\n2. AI를 활용해 어려운 보안 개념을 쉽게 이해하고, Linux 기초부터 웹 해킹, 시스템 해킹, 네트워크, 포렌식, 클라우드 보안, 레드팀, AI 보안까지 다양한 분야를 단계적으로 학습할 수 있도록 구성했습니다.\n\n3. 본 프로젝트는 합법적인 보안 학습과 방어 역량 강화를 위한 교육용 목적으로 제작되었습니다.\n\n4. 타인의 시스템을 무단으로 공격하거나, 정보를 탈취하거나, 불법적인 목적으로 악용해서는 안 되며, 모든 실습은 반드시 허가받은 환경에서만 진행해야 합니다.\n\nhttps://github.com/lsszz2100/VibeHacking\n\n#해킹 #보안 #바이브해킹",
+   "document": null,
+   "links": [
+    "https://github.com/lsszz2100/VibeHacking",
+    "?q=%23%ED%95%B4%ED%82%B9",
+    "?q=%23%EB%B3%B4%EC%95%88",
+    "?q=%23%EB%B0%94%EC%9D%B4%EB%B8%8C%ED%95%B4%ED%82%B9"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업",
+    "바이오"
+   ],
+   "score": 2.25,
+   "date_kst": "2027-01-02 00:15"
+  },
+  {
+   "id": 9413,
+   "url": "https://t.me/aiinnovationstudio/9413",
+   "date": "2027-01-01T16:25:14+00:00",
+   "views": "55",
+   "text": "📌 디자인 패턴과 UI 상호 작용을 모아놓은 오픈소스 라이브러리 open-ui가 공개됐습니다.\n\n\n1. open-ui는 Mobbin과 유사한 형태의 무료 디자인 라이브러리로, 주요 애플리케이션의 인터페이스 2,100개 이상을 수집해 제공합니다.\n\n\n2. 이 라이브러리는 디자이너와 개발자를 위한 실제 UI 상호 작용, 모션 패턴, 디자인 가이드를 체계적으로 정리했습니다.\n\n\n3. MCP 인터페이스를 지원하여 Claude Code, Cursor, Codex, Figma 등 다양한 개발 및 디자인 도구와 직접 연동할 수 있습니다.\n\n\n4. 고급 기능을 활용하기 위해서는 별도의 Plus 또는 Pro 구독이 필요합니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://github.com/21ar/open-ui\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#openui #UI디자인 #개발도구 #디자인시스템 #UX",
+   "document": null,
+   "links": [
+    "https://github.com/21ar/open-ui",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23openui",
+    "?q=%23UI%EB%94%94%EC%9E%90%EC%9D%B8",
+    "?q=%23%EA%B0%9C%EB%B0%9C%EB%8F%84%EA%B5%AC",
+    "?q=%23%EB%94%94%EC%9E%90%EC%9D%B8%EC%8B%9C%EC%8A%A4%ED%85%9C",
+    "?q=%23UX"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 2.2,
+   "date_kst": "2027-01-02 01:25"
+  },
+  {
+   "id": 9414,
+   "url": "https://t.me/aiinnovationstudio/9414",
+   "date": "2027-01-01T16:29:52+00:00",
+   "views": "83",
+   "text": "📌 코딩 에이전트의 성능을 향상시키는 기술 저장소가 공개됐습니다.\n\n\n1. GitHub에 공개된 'skills' 저장소는 코딩 에이전트가 더 효율적으로 작업할 수 있도록 돕는 다양한 기술적 자원을 제공합니다.\n\n\n2. 사용자는 특정 인터페이스를 AI가 생성한 느낌이 나지 않도록 개선하는 방법을 담은 영상을 AI 에이전트에 전달하여 새로운 기술을 학습시킬 수 있습니다.\n\n\n3. 제공된 저장소에는 에이전트가 즉시 활용 가능한 다양한 기술 스택과 구현 예시가 포함되어 있습니다.\n\n\n4. 개발자는 이 저장소를 통해 AI 에이전트의 작업 방식을 최적화하고 더욱 정교한 코딩 결과물을 얻을 수 있습니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://github.com/gwevans/skills\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#GitHub #코딩에이전트 #AI개발 #소프트웨어공학 #자동화",
+   "document": null,
+   "links": [
+    "https://github.com/gwevans/skills",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23GitHub",
+    "?q=%23%EC%BD%94%EB%94%A9%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8",
+    "?q=%23AI%EA%B0%9C%EB%B0%9C",
+    "?q=%23%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EA%B3%B5%ED%95%99",
+    "?q=%23%EC%9E%90%EB%8F%99%ED%99%94"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.19,
+   "date_kst": "2027-01-02 01:29"
+  },
+  {
+   "id": 9382,
+   "url": "https://t.me/aiinnovationstudio/9382",
+   "date": "2027-01-01T12:26:53+00:00",
+   "views": "132",
+   "text": "📌 모든 AI의 성능을 극대화하는 범용 마스터 프롬프트가 공개됐습니다.\n\n\n1. 이 범용 마스터 프롬프트는 AI를 더욱 정확하고 신뢰할 수 있는 비서로 변환하도록 설계됐습니다.\n\n\n2. 총 24가지의 세부 지침으로 구성되어 AI가 비판적으로 사고하고 사실 관계를 검증하도록 유도합니다.\n\n\n3. 잘못된 가정을 스스로 교정하며 일반적인 답변을 피하고 실무에 즉시 활용 가능한 결과물을 제시합니다.\n\n\n4. 사용자는 이 프롬프트를 통해 AI로부터 더 나은 추천과 고품질의 답변을 이끌어낼 수 있습니다.\n\n\n───────────────\n\n🔗 출처:\nhttps://x.com/DotComParker/status/2137199825665847426\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n#AI #프롬프트엔지니어링 #생성형AI #인공지능 #프롬프트",
+   "document": null,
+   "links": [
+    "https://x.com/DotComParker/status/2137199825665847426",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23AI",
+    "?q=%23%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81",
+    "?q=%23%EC%83%9D%EC%84%B1%ED%98%95AI",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5",
+    "?q=%23%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 2.09,
+   "date_kst": "2027-01-01 21:26"
+  },
+  {
+   "id": 30407,
+   "url": "https://t.me/silvermansachs_routine/30407",
+   "date": "2027-01-01T12:29:14+00:00",
+   "views": "945",
+   "text": "유럽의 후한 연금은 지킬 수 없는 약속 (블룸버그 사설)\n\n1960년에는 65세 이상 한 명을 일하는 나이의 다섯 명 이상이 받쳤습니다. 지금은 약 2.6명이고 2050년에는 2명 아래로 내려갑니다. 프랑스인의 은퇴 기간은 평균 24.4년으로 비슷한 나라들의 20.7년보다 깁니다. 사설은 정년을 기대수명에 연동하고, 덴마크와 네덜란드처럼 일부를 미리 적립하자고 제안합니다.\n\n💡 왜 중요: 연금 적자는 공식 나랏빚에 잘 드러나지 않는 부담입니다. 적립식으로 바꾸면 유럽 자본시장에 장기 자금이 들어온다는 장점도 있습니다.\n\nhttps://www.bloomberg.com/opinion/articles/2026-12-31/generous-pensions-threaten-europe-s-financial-future",
+   "document": null,
+   "links": [
+    "https://www.bloomberg.com/opinion/articles/2026-12-31/generous-pensions-threaten-europe-s-financial-future"
+   ],
+   "source": "실버만삭스의 루틴",
+   "handle": "silvermansachs_routine",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 2.0,
+   "date_kst": "2027-01-01 21:29"
+  },
+  {
+   "id": 6701,
+   "url": "https://t.me/koreajjirasi/6701",
+   "date": "2027-01-01T11:46:25+00:00",
+   "views": "696",
+   "text": "받으라슈)\n\n받/  한준호 장관의 탁월한 업무 파악에 행안부 내에서 ”반전의 반전”이라는 얘기가 여기저기서 들린다고 전해져. 처음 접하는 분야가 즐비한데 보고자료만 보고 설명 도중에 핵심을 꿰뚫고 날카롭게 반문한다는 목격담이 수두룩. ”괜히 멘사 회원이 아니다“, ”정치인 장관 중 상위권이다“는 칭찬도 있고 “웨어러블 AI 치팅 아니냐”는 의심의 눈초리까지. 다른 부처 한 공무원은 “닳을대로 닳고 약삭빠른 공무원들이 저렇게 뒤따른다? 분명히 그에게 보이지 않는 무언가가 존재한다는 방증”이라는 의견 제시.\n\n------------------------\n\n한준호방 휴일에도 자가발전하느라 고생많습니다! \n\n연휴라 다들 반응이 별로 없을듯 하니 월요일에 출근하면 그때 하시는건 어떨까요?",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 1.96,
+   "date_kst": "2027-01-01 20:46"
+  },
+  {
+   "id": 9405,
+   "url": "https://t.me/aiinnovationstudio/9405",
+   "date": "2027-01-01T15:16:02+00:00",
+   "views": "62",
+   "text": "유튜브 채널을 개설했습니다 :)\n\n단순히 AI 소식을 무작정 업로드하는 채널이 아니라, 제 목소리로 직접 소개하고 전달하는 채널을 만들어 보았습니다.\n\n앞으로 하루 한 편씩 AI 업계의 주요 소식과 새로운 기술, 유용한 정보를 꾸준히 전해드릴 예정입니다.\n\n아직 시작 단계이지만, 하나씩 좋은 콘텐츠로 채워가겠습니다.\n\n많은 관심과 구독 부탁드립니다. 감사합니다!\n\n\n유튜브 채널:\nhttps://www.youtube.com/@nextdoor_ai_hyung/shorts\n\n#AI유튜브채널 #유튜브 #AI소개 #AI설명 #AI동네형 #인공지능구독할인 #AI쉽게",
+   "document": null,
+   "links": [
+    "https://www.youtube.com/@nextdoor_ai_hyung/shorts",
+    "?q=%23AI%EC%9C%A0%ED%8A%9C%EB%B8%8C%EC%B1%84%EB%84%90",
+    "?q=%23%EC%9C%A0%ED%8A%9C%EB%B8%8C",
+    "?q=%23AI%EC%86%8C%EA%B0%9C",
+    "?q=%23AI%EC%84%A4%EB%AA%85",
+    "?q=%23AI%EB%8F%99%EB%84%A4%ED%98%95",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EA%B5%AC%EB%8F%85%ED%95%A0%EC%9D%B8",
+    "?q=%23AI%EC%89%BD%EA%B2%8C"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 1.78,
+   "date_kst": "2027-01-02 00:16"
+  },
+  {
+   "id": 19262,
+   "url": "https://t.me/cpshelter/19262",
+   "date": "2027-01-01T13:34:27+00:00",
+   "views": "247",
+   "text": "2026년 12월 31일 공시를 통해 집행이사인 장샹룽(Jiang Xiangrong)의 모든 행정·집행 직무와 권한을 즉시 정지한다고 발표했습니다. 장샹룽은 BYD전자의 최고운영책임자(COO)이자 모회사 BYD의 부사장직을 겸하고 있습니다.\n────────────\n📰 BYD Electronic executive director held in criminal custody, duties suspended\n바로가기\n────────────\nhttps://t.me/batbat_field/9648",
+   "document": null,
+   "links": [
+    "https://carnewschina.com/2027/01/01/byd-electronic-executive-director-held-in-criminal-custody-duties-suspended/",
+    "https://t.me/batbat_field/9648"
+   ],
+   "source": "반붐온? 방붐온?",
+   "handle": "cpshelter",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.69,
+   "date_kst": "2027-01-01 22:34"
+  },
+  {
+   "id": 6649,
+   "url": "https://t.me/ym_research/6649",
+   "date": "2027-01-01T13:57:37+00:00",
+   "views": "1.99K",
+   "text": "🚀 YM리서치 Premier 13기 서비스 신규 구독 안내  안녕하세요, YM리서치팀입니다. 다사다난했던 2026년을 마무리하며, 다가오는 2027년을 함께할 Premier 13기 신규 구독 안내를 드리고자 합니다.  지난 7월 역사적인 급락을 경험하고, 8~9월 시장의 반등과 함께 어느 정도 안정을 찾아가는 듯했으나, 10~11월 또 한 번의 큰 하락을 경험하면서 많은 투자자분들께서 쉽지 않은 하반기를 보내셨을 것으로 생각됩니다.  저희 팀 역시 오랜…",
+   "document": null,
+   "links": [],
+   "source": "YM리서치",
+   "handle": "ym_research",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.64,
+   "date_kst": "2027-01-01 22:57"
+  },
+  {
+   "id": 9407,
+   "url": "https://t.me/aiinnovationstudio/9407",
+   "date": "2027-01-01T15:16:09+00:00",
+   "views": "77",
+   "text": "1. AI로 화이트보드 교육 자료를 만드는 스튜디오\nhttps://animator-kohl.vercel.app/\n\n2. 클로드코드 마스터 클래스 한국어 가이드\nhttps://claude-code-tutorial-ko.vercel.app/\n\n3. HUMAN API 커뮤니티(개설 예정)\nhttps://human-api-five.vercel.app/\n\n4. 각종 만능도구 킷폼\nhttps://kitform.vercel.app/",
+   "document": null,
+   "links": [
+    "https://animator-kohl.vercel.app/",
+    "https://claude-code-tutorial-ko.vercel.app/",
+    "https://human-api-five.vercel.app/",
+    "https://kitform.vercel.app/"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 1.59,
+   "date_kst": "2027-01-02 00:16"
+  },
+  {
+   "id": 6708,
+   "url": "https://t.me/koreajjirasi/6708",
+   "date": "2027-01-01T14:13:34+00:00",
+   "views": "428",
+   "text": "받으라슈)\n\n[속보]서울역 진입하던 KTX, 선로 무단 진입한 사람과 충돌\n\nhttps://n.news.naver.com/mnews/article/021/0002843963?rc=N&ntype=RANKING&sid=001",
+   "document": null,
+   "links": [
+    "https://n.news.naver.com/mnews/article/021/0002843963?rc=N&ntype=RANKING&sid=001"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.31,
+   "date_kst": "2027-01-01 23:13"
+  },
+  {
+   "id": 26250,
+   "url": "https://t.me/yakjangsu/26250",
+   "date": "2027-01-01T20:38:56+00:00",
+   "views": "83",
+   "text": "• 앤스로픽, 2년 반 동안 클로드 채팅 제목·위치 정보 유출 시인 및 사과 (Anthropic Admits 2.5-Year Claude Data Leak to Sift and Apologizes)",
+   "document": null,
+   "links": [
+    "https://t.me/yakjangsu_news/12178"
+   ],
+   "source": "미국 제약-바이오 주식/약장수",
+   "handle": "yakjangsu",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 1.27,
+   "date_kst": "2027-01-02 05:38"
+  },
+  {
+   "id": 6699,
+   "url": "https://t.me/koreajjirasi/6699",
+   "date": "2027-01-01T10:19:13+00:00",
+   "views": "692",
+   "text": "받으라슈)\n\n[후속]행안부, 한준호 ‘서울대 졸업’ 사과 “학력 왜곡 의도 없었다”\nhttps://factfinder.tv/article/cmycpg0ap08gi5ah7m4zujdak",
+   "document": null,
+   "links": [
+    "https://factfinder.tv/article/cmycpg0ap08gi5ah7m4zujdak"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.25,
+   "date_kst": "2027-01-01 19:19"
+  },
+  {
+   "id": 6700,
+   "url": "https://t.me/koreajjirasi/6700",
+   "date": "2027-01-01T10:19:15+00:00",
+   "views": "800",
+   "text": "받으라슈)\n\n[단독] 가짜뉴스 잡는다는 한준호, 행안부 홈페이지엔 서울대 철학과?\nhttps://factfinder.tv/article/cmybhidjv0ikhdxgmfkgctr5r",
+   "document": null,
+   "links": [
+    "https://factfinder.tv/article/cmybhidjv0ikhdxgmfkgctr5r"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.25,
+   "date_kst": "2027-01-01 19:19"
+  },
+  {
+   "id": 6703,
+   "url": "https://t.me/koreajjirasi/6703",
+   "date": "2027-01-01T12:01:02+00:00",
+   "views": "1.19K",
+   "text": "관리자)\n\n좆같은 개씨발 건보 매달마다 뜯어가는거 좆같아 죽겠는데 저 개 씹새끼들 진짜 슈킹 씨발\n\n보건복지부 장관 정은경 씨발새끼야 책임져라 씹새끼야",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.21,
+   "date_kst": "2027-01-01 21:01"
+  },
+  {
+   "id": 41963,
+   "url": "https://t.me/scrapscraptruth/41963",
+   "date": "2027-01-01T12:37:10+00:00",
+   "views": "1",
+   "text": "2026 결산 1탄 - AI 시대에서 투자자로서의 생존고민\nhttps://blog.naver.com/a463508/224538698280",
+   "document": null,
+   "links": [
+    "https://blog.naver.com/a463508/224538698280"
+   ],
+   "forwarded_from": "YM리서치",
+   "forwarded_url": "https://t.me/ym_research/6645",
+   "not_supported": true,
+   "origin_url": "https://t.me/ym_research/6645",
+   "source": "스크랩(사용자 스크랩)",
+   "handle": "scrapscraptruth",
+   "kind": "telegram",
+   "tier": "user",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 1.19,
+   "date_kst": "2027-01-01 21:37"
+  },
+  {
+   "id": 41961,
+   "url": "https://t.me/scrapscraptruth/41961",
+   "date": "2027-01-01T11:15:02+00:00",
+   "views": "1",
+   "text": "https://blog.naver.com/highk27/224534698686",
+   "document": null,
+   "links": [
+    "https://blog.naver.com/highk27/224534698686"
+   ],
+   "forwarded_from": "조기주식회 공부방",
+   "forwarded_url": "https://t.me/EarlyStock1/8761",
+   "not_supported": true,
+   "origin_url": "https://t.me/EarlyStock1/8761",
+   "source": "스크랩(사용자 스크랩)",
+   "handle": "scrapscraptruth",
+   "kind": "telegram",
+   "tier": "user",
+   "topics": [],
+   "score": 1.11,
+   "date_kst": "2027-01-01 20:15"
+  },
+  {
+   "id": 29566,
+   "url": "https://t.me/idea_memo/29566",
+   "date": "2027-01-01T12:25:55+00:00",
+   "views": "402",
+   "text": "\"의료 AI\"는 공식적으로 끝났다.\n\n구글은 범용 AI가 비용의 3분의 1만으로 모든 전문 의료 모델을 능가한다는 사실을 입증했다.",
+   "document": null,
+   "links": [],
+   "source": "메모장",
+   "handle": "idea_memo",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": -0.52,
+   "date_kst": "2027-01-01 21:25",
+   "also_in": [
+    "https://t.me/jump0000/97810"
+   ]
+  },
+  {
+   "id": 5991,
+   "url": "https://t.me/stocktrip/5991",
+   "date": "2027-01-01T10:14:20+00:00",
+   "views": "552",
+   "text": "#화장품\n- 12월 수출 ATH YoY +57%\n- 여사님들 손놀림 차원 다르신 것으로 추정",
+   "document": null,
+   "links": [
+    "?q=%23%ED%99%94%EC%9E%A5%ED%92%88"
+   ],
+   "source": "Stock Trip",
+   "handle": "stocktrip",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.57,
+   "date_kst": "2027-01-01 19:14"
+  },
+  {
+   "id": 22786,
+   "url": "https://t.me/repeatandrepeat/22786",
+   "date": "2027-01-01T12:36:37+00:00",
+   "views": "773",
+   "text": "스터디하면서 눈에 보이는데도 그냥 안올리는것이\n이건 뭐...여기저기 너무 많이터지네요...참..🤔",
+   "document": null,
+   "links": [],
+   "source": "The Truth_투자스터디",
+   "handle": "repeatandrepeat",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.86,
+   "date_kst": "2027-01-01 21:36"
+  },
+  {
+   "id": 9393,
+   "url": "https://t.me/aiinnovationstudio/9393",
+   "date": "2027-01-01T13:35:08+00:00",
+   "views": "90",
+   "text": "오늘자 인공지능 플랫폼 가격입니다.\n\nhttps://ai-nice.ai.studio\n\n#인공지능구독할인",
+   "document": null,
+   "links": [
+    "https://ai-nice.ai.studio/",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EA%B5%AC%EB%8F%85%ED%95%A0%EC%9D%B8"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.86,
+   "date_kst": "2027-01-01 22:35",
+   "also_in": [
+    "https://t.me/aiinnovationstudio/9394"
+   ]
+  },
+  {
+   "id": 9409,
+   "url": "https://t.me/aiinnovationstudio/9409",
+   "date": "2027-01-01T15:17:37+00:00",
+   "views": "81",
+   "text": "오늘 일출보러 여행중이신 분들 많을텐데, 안전운전하시고 다시한번 복 많이 받으세요 :)",
+   "document": null,
+   "links": [],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.88,
+   "date_kst": "2027-01-02 00:17"
+  },
+  {
+   "id": 96206,
+   "url": "https://t.me/Ten_level/96206",
+   "date": "2027-01-01T15:18:12+00:00",
+   "views": "644",
+   "text": "메르님\n\nhttps://m.blog.naver.com/ranto28/224539637156",
+   "document": null,
+   "links": [
+    "https://m.blog.naver.com/ranto28/224539637156"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.88,
+   "date_kst": "2027-01-02 00:18"
+  },
+  {
+   "id": 97823,
+   "url": "https://t.me/jump0000/97823",
+   "date": "2027-01-01T13:45:00+00:00",
+   "views": "372",
+   "text": "경찰, BYD 일렉트로닉 임원 구금… 회사 측 \"사업과는 무관\"",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.91,
+   "date_kst": "2027-01-01 22:45"
+  },
+  {
+   "id": 6642,
+   "url": "https://t.me/twentynineper/6642",
+   "date": "2027-01-01T11:00:09+00:00",
+   "views": "239",
+   "text": "오늘은 쉬는 쪽이 더 편했다면, 그것도 괜찮아요.",
+   "document": null,
+   "links": [],
+   "source": "29PER",
+   "handle": "twentynineper",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.93,
+   "date_kst": "2027-01-01 20:00"
+  },
+  {
+   "id": 6706,
+   "url": "https://t.me/koreajjirasi/6706",
+   "date": "2027-01-01T12:06:19+00:00",
+   "views": "699",
+   "text": "받으라슈)\n\n저래서 건보공단이 신의 직장이구나...",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.93,
+   "date_kst": "2027-01-01 21:06"
+  },
+  {
+   "id": 9408,
+   "url": "https://t.me/aiinnovationstudio/9408",
+   "date": "2027-01-01T15:16:25+00:00",
+   "views": "78",
+   "text": "2027 시작입니다! 오늘도 노고 많으셨습니다 :)",
+   "document": null,
+   "links": [],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.93,
+   "date_kst": "2027-01-02 00:16"
+  },
+  {
+   "id": 6707,
+   "url": "https://t.me/koreajjirasi/6707",
+   "date": "2027-01-01T13:08:17+00:00",
+   "views": "582",
+   "text": "받으라슈)",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.99,
+   "date_kst": "2027-01-01 22:08"
+  },
+  {
+   "id": 96204,
+   "url": "https://t.me/Ten_level/96204",
+   "date": "2027-01-01T12:25:09+00:00",
+   "views": "1.01K",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2027-01-01 21:25"
+  },
+  {
+   "id": 96205,
+   "url": "https://t.me/Ten_level/96205",
+   "date": "2027-01-01T12:25:57+00:00",
+   "views": "1.02K",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2027-01-01 21:25"
+  },
+  {
+   "id": 97812,
+   "url": "https://t.me/jump0000/97812",
+   "date": "2027-01-01T13:18:55+00:00",
+   "views": "403",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2027-01-01 22:18"
+  },
+  {
+   "id": 97819,
+   "url": "https://t.me/jump0000/97819",
+   "date": "2027-01-01T13:19:00+00:00",
+   "views": "356",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2027-01-01 22:19"
+  },
+  {
+   "id": 97820,
+   "url": "https://t.me/jump0000/97820",
+   "date": "2027-01-01T13:19:03+00:00",
+   "views": "405",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2027-01-01 22:19"
+  },
+  {
+   "id": 97821,
+   "url": "https://t.me/jump0000/97821",
+   "date": "2027-01-01T13:19:11+00:00",
+   "views": "414",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2027-01-01 22:19"
+  },
+  {
+   "id": 97822,
+   "url": "https://t.me/jump0000/97822",
+   "date": "2027-01-01T13:20:32+00:00",
+   "views": "752",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2027-01-01 22:20"
+  },
+  {
+   "id": 97824,
+   "url": "https://t.me/jump0000/97824",
+   "date": "2027-01-01T14:08:50+00:00",
+   "views": "348",
+   "text": "",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -1.0,
+   "date_kst": "2027-01-01 23:08"
+  },
+  {
+   "id": 366117,
+   "url": "https://t.me/hankyung_fin/366117",
+   "date": "2027-01-01T10:13:23+00:00",
+   "views": "390",
+   "text": "새마을금고, 출자 1년 안 된 회원에 다시 주담대 내준다\nhttps://www.hankyung.com/article/202701015332i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202701015332i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.8,
+   "date_kst": "2027-01-01 19:13"
+  },
+  {
+   "id": 366118,
+   "url": "https://t.me/hankyung_fin/366118",
+   "date": "2027-01-01T10:44:24+00:00",
+   "views": "333",
+   "text": "볼보코리아 딜러관리시스템 해킹…고객정보 유출 가능성\nhttps://www.hankyung.com/article/2027010153657",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2027010153657"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.81,
+   "date_kst": "2027-01-01 19:44"
+  }
+ ]
+}
