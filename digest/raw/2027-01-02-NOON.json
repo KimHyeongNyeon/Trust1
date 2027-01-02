@@ -1,0 +1,980 @@
+{
+ "generated_at": "2027-01-02T11:50:39.751641+09:00",
+ "window_hours": 6.0,
+ "n_posts": 50,
+ "errors": [
+  {
+   "source": "scrapscraptruth",
+   "error": "웹 미리보기 꺼짐 → 글별 위젯으로 대체 수집",
+   "fallback": {
+    "scanned_from": 41964,
+    "hidden": 0,
+    "resolved": 0,
+    "unresolved": 0,
+    "unresolved_from": {},
+    "last_id": 41964,
+    "last_url": "https://t.me/scrapscraptruth/41964"
+   }
+  }
+ ],
+ "naver_blog_links": {
+  "ranto28/224540073969": [
+   "https://t.me/slowstockT/30551"
+  ]
+ },
+ "posts": [
+  {
+   "url": "https://blog.naver.com/ranto28/224540073969",
+   "title": "2026년 마지막날 미국 국채가 발작한 이유",
+   "text": "2026년 마지막날 미국 국채가 발작한 이유\n2026년의 마지막 날, 미국 채권시장에서 일이 생겼는데, 연초 주식시장과도 관계가 있는 이야기라서 정리해 봅니다.\n\n\n\n\n\n\n1. 2026년 12월 29일, 미국 재무부는 7년 만기 국채 440억 달러어치를 경매에 부침.\n\n\n2. 미국채 7년물이 연 4.985%에 낙찰되었고, 국채를 낙찰받은 사람은 12월 31일에 돈을 내고 국채를 받게 되어 있었음.\n\n\n3. 이틀 사이에 일이 생김.\n\n\n4. 12월 31일 미국채 7년물 시장금리가 5.12%까지 올라가 버렸음.\n\n\n5. 이틀만 참았으면 5.12% 수준의 금리를 받을 수 있었는데, 4.985%에 덜컥 사버린 셈이 된것임.\n\n\n6. 채권은 금리가 올라가면 가격이 떨어지다 보니, 국채를 받아 들기도 전에 평가손실이 생기게 됨.\n\n\n\n\n7. 7년물만 이런 일이 생긴 게 아니었음.\n\n\n8. 2년물도 12월 30일 4.83%에서 31일 4.98%로 하루에 15bp가 올라갔고, 10년물도 5.06%에서 5.21%로 15bp가 올라감.\n\n\n9. 미국채 10년물이 5%를 넘긴 상태에서 한 해를 마감한 것은 2001년 이후 25년 만임.\n\n\n10. 금융회사에 근무해 본 사람들은 12월 31일이 어떤 날인지 아실 것임.\n\n\n11. 연간 실적이 거의 결정되었고, 남은 휴가를 소진하느라 자리를 비운 사람들이 많은 날임.\n\n\n12. 오전에 종무식을 하고, 사람들과 덕담을 나누고는 일찍 퇴근하는 날이 12월 말일인데 미국 채권시장이 일을 벌인 것임.\n\n\n\n\n13. 마지막 날에 무슨 일이 있었는지를 이해하려면 하루 전인 12월 30일로 돌아가야 함.\n\n\n14. 이날 미국 연준은 12월 8~9일에 진행했던 FOMC 회의록을 공개함.\n\n\n\n\n15. 회의록에서 눈에 들어오는 단어가 하나 있었음.\n\n\n16.\nStalled\n임.\n\n\"Most participants assessed that progress on lowering inflation toward the Committee's 2 percent goal had\nstalled\"\n\n\n17. Stalled는 자동차를 운전하다가 시동이 꺼질 때 사용하는 단어임.\n\n\n\n\n18. 연준은 물가 이야기를 하면서 이 단어를 사용함.\n\n\n19. 물가상승률이 연준의 목표인 2%를 향해서 내려가다가 멈춰버렸다는 것임.\n\n\n20. 대부분의 참석자가 이렇게 판단하고 있었고, 두 명은 이번에 금리를 0.5%p 올리는 방안에도 일리가 있다고 생각함.\n\n\n21. 거의 모든 참석자가 앞으로 금리를 더 올려야 할 것으로 보고 있었음.\n\n\n22. 주유소에 유증기가 가득 차 있어도 불꽃이 튀지 않으면 폭발하지 않음.\n\n© CoolPubilcDomains, 출처 OGQ\n\n\n\n23. 다음 날 불꽃이 튐.\n\n\n24. 12월 31일, 트럼프가 이란에 대한 대규모 군사공격 재개를 검토하고 있다는 보도가 나오며 국제유가가 튀기 시작함.\n\n\n\n\n25. 서부텍사스산 원유(WTI)가 하루에 5.9%, 브렌트유는 7.1%가 올라간 것임.\n\n\n26. 기름값이 올라가면 주유소에서 기름을 넣을 때만 돈이 더 들어가는 게 아님.\n\n\n\n\n27. 비행기를 띄우는 비용이 올라가고, 트럭으로 물건을 실어 나르는 비용이 올라가고, 각종 화학제품을 만드는 비용도 올라감.\n\n\n28. 물가상승률이 내려가다가 멈췄다고 걱정하는 회의록이 공개된 다음 날, 기름값이 7%나 올라가 버린 것임.\n\n\n29. 채권을 사고파는 사람들 입장에서는 연준이 생각보다 금리를 많이 올릴 수도 있겠다는 생각이 들었을 것임.\n\n\n30. 이런 생각의 근거가 되는 숫자가 하나 있음.\n\n\n31. 미국채 2년물 금리임.\n\n\n32. 20년이나 30년물등 미국 장기국채를 사는 사람들은 미국의 재정적자나 국가부채가 걱정될 수 있음.\n\n\n33. 2년물 국채를 사는 사람은 미국의 국가부채보다 당장 다음 달에 연준이 금리를 올릴지가 더 중요할 것임.\n\n\n34. 미국채 2년물이 연준의 기준금리 전망에 민감하게 움직이는 이유임.\n\n\n35. 12월 30일 미국채 10년물과 2년물의 금리 차이는 0.23%p였음.\n\n\n36. 다음 날 10년물 금리가 15bp나 급등했는데, 두 금리의 차이는 0.23%p로 그대로임.\n\n\n37. 2년물 금리가 10년물과 보폭을 맞춰서 올라간 것임.\n\n\n38. 미국의 재정적자와 국채 발행물량에 대한 부담에 연준의 추가 금리 인상 가능성까지 가세한 것으로 보이는 상황임.\n\n\n39. 미국채 10년물 금리 5.21%가 우리와 무슨 관계가 있는지를 생각해 봄.\n\n\n40. 어느 날 미국의 한 기업이 찾아와서 데이터센터를 짓겠다고 10년간 돈을 빌려달라고 함.\n\n\n\n\n41. 연 5%의 이자를 주겠다고 하면 돈을 빌려줄 사람이 거의 없을 것임.\n\n\n42. 미국 국채를 사도 5.21%를 받을 수 있는데, 굳이 기업이 망할 위험까지 부담하면서 5%에 돈을 빌려줄 이유가 없는 것임.\n\n\n43. 국채금리가 올라가면 돈을 빌리는 비용도 올라가지만, 주식을 사는 사람의 계산기도 달라짐.\n\n\n44. 10년 뒤에 100억원을 벌어들일 회사가 있다고 가정해 봄.\n\n\n45. 10년 뒤에 받는 100억원을 현재가치로 환산하면 할인율이 4%일 때는 67.6억원이 나오는데, 6%가 되면 55.8억원이 나옴.\n\n\n46. 10년 뒤에 회사가 벌어들일 돈은 100억원으로 똑같은데, 현재가치는 17% 이상 줄어드는 것임.\n\n\n47. 이 회사가 장사를 잘해서 10년 뒤에 100억원 대신 120억원을 벌게 되었다고 가정해 봄.\n\n\n48. 할인율 6%로 계산하면 120억원의 현재가치는 67억원임.\n\n\n49. 회사가 당초 예상보다 돈을 20%나 더 벌게 되었는데, 그 돈의 현재가치는 오히려 떨어지는 것임.\n\n\n50. 성장기업이 좋은 실적을 발표하고도 주가가 빠지는 일이 생기는 이유 중 하나임.\n\n\n\n\n\n\n\n\n\n\n© ccomzi, 출처 OGQ\n\n한줄 코멘트. 연초에는 미국채 2년물 금리를 지켜볼 생각임.  2년물 금리가 4.83% 아래로 내려온다면 연말 일시적 발작이 진정되었다고 볼 수 있음. 트럼프가 이란을 공격하지 않겠다고 하고, 국제유가도 제자리로 돌아왔는데 미국채 2년물 금리가 5%를 넘어가서 자리를 잡는 경우가 문제임. 불꽃은 사라졌지만, 유증기가 여전히 가득 차 있다는 이야기가 되는 것임.",
+   "blog_date": "네이버 메이트・4시간 전",
+   "source": "네이버 블로그 ranto28",
+   "blog_id": "ranto28",
+   "kind": "blog_linked",
+   "tier": "individual",
+   "date": null,
+   "links": [
+    "https://blog.naver.com/ranto28/224540073969"
+   ],
+   "document": null,
+   "views": null,
+   "shared_by": [
+    "https://t.me/slowstockT/30551"
+   ],
+   "topics": [
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 9.0
+  },
+  {
+   "id": 26251,
+   "url": "https://t.me/yakjangsu/26251",
+   "date": "2027-01-01T22:57:31+00:00",
+   "views": "348",
+   "text": "주간 2026-12-28 ~ 2026-12-31\n\n이번 주 미국 증시는 매파적인 연준($Fed) 의사록 공개와 국채 금리 급등, 미·중 반도체 수출 통제 법안 시행 및 지정학적 리스크에 따른 국제유가·구리 가격 폭등이 복합적으로 작용하며 4대 지수 모두 4거래일 연속 하락세로 연말 장을 마감했다.\n\n◈ 4대 지수 주간 변동 흐름 및 변동 요인\n이번 주 미국 증시는 연말 얇은 거래량 속에서 매파적 통화정책 기조와 국채 금리 급등, AI 기술주 조정 압력이 중첩되며 4대 지수 모두 4거래일 연속 하락으로 주간을 마감했다. 주간 기준으로 S&P 500 지수는 -2.22% 하락한 7,265.61을 기록하며 9월부터 12월까지 4개월 연속 월간 하락세를 이어갔고, 나스닥 지수는 대형 기술주와 반도체 업종의 약세로 -2.76% 급락했다. 다우존스 지수는 -2.02% 하락해 상대적으로 낙폭이 작았으나, 고금리 장기화 우려에 민감한 중소형주 중심의 러셀 2000 지수는 -2.96% 떨어지며 4대 지수 중 가장 큰 낙폭을 기록했다. 시장을 주도하던 매그니피센트 7(Mag 7) 전 종목이 하락 마감한 가운데, 필라델피아 반도체 지수 역시 주 후반 연속 하락세를 나타냈다. 주 초반에는 미·중 첨단 AI 칩 수출 규제 법안 발효를 앞둔 경계감과 쿠바 공습 등 지정학적 불안 속에 매물이 출회되었다. 수요일 장 중 공개된 12월 FOMC 의사록에서 연준 위원들의 2027년 추가 금리 인상 의지가 확인되면서 투자심리가 크게 냉각되었다. 목요일에는 정제 구리 관세 발표와 이란 공격 검토 보도로 원자재 가격이 폭등하자 국채 금리가 급등했고, 당일 만기 풋옵션 매도가 쏠리며 지수 하락 폭이 확대되었다. 이에 따라 VIX 공포지수는 주간 +19.37% 상승하며 위험 회피 심리가 극에 달했다.\n\n◈ 매크로 요인\n이번 주 매크로 환경은 끈적한 인플레이션 우려와 연준($Fed) 인사들의 매파적 긴축 신호, 그리고 원자재 가격 폭등에 따른 국채 금리 급등이 복합적으로 작용했다. 12월 30일 공개된 12월 FOMC 의사록에서는 대다수 위원이 2027년 추가 금리 인상이 적절하다고 판단했으며, 일부 위원은 인플레이션 둔화 정체 시 50bp 인상 가능성까지 언급해 시장의 1월 금리 인상 반영 확률이 85% 수준까지 치솟았다. 주요 경제 지표로는 주간 신규 실업수당 청구 건수가 18만 8,000건을 기록하며 시장 예상치인 19만 건을 소폭 하회해 역설적으로 연준의 고금리 유지 및 추가 긴축 명분을 강화시켰다. 12월 시카고 PMI는 53.9로 확장 국면을 유지했으나 전월 대비 둔화되었고, 11월 상품무역적자는 AI 관련 수입 급증으로 사상 최대치를 기록했다. 채권 시장에서는 2년물과 5년물, 7년물 국채 입찰이 잇달아 부진한 수요를 보인 가운데, 구리 관세 부과와 이란 군사 공격 검토 소식이 가세하며 미 국채 10년물 금리가 14bp 이상 급등해 2001년 이후 최고 수준인 5.20%를 돌파 마감했다. 지정학적 측면에서는 백악관의 이란 공습 검토 보도로 WTI 유가가 배럴당 $80.87까지 5.9% 급등했고 브렌트유도 $90.33를 기록했다. 또한 2027년 1월 1일부터 정제 구리 수입품에 15% 관세를 부과하는 조치로 뉴욕상품거래소 구리 가격이 장중 최대 19% 폭등하며 산업 전반의 물가 상승 압력을 가중시켰다.\n\n◈ 업종별 요인\n이번 주 S&P 500 11개 섹터는 고금리와 지정학적 불안 속에 방어주와 원자재 수혜주를 제외한 10개 섹터가 하락하는 뚜렷한 리스크 오프 양상을 나타냈다. 가장 뛰어난 성과를 거둔 에너지($XLE) 섹터는 주간 +1.06% 상승해 11개 섹터 중 유일하게 강보합으로 마감했으며, 중동 지정학적 긴장에 따른 유가 급등과 인플레이션 헤지 수요의 수혜를 입었다. 경기 방어적 성격이 부각된 헬스케어($XLV) 섹터는 -1.01%, 필수소비재($XLP) 섹터는 -1.27%를 기록하며 하락 폭을 최소화했고, 정제 구리 관세 발표로 광산주가 급등한 소재($XLB) 섹터도 -1.63%로 상대적으로 선방했다. 반면 10년물 국채 금리가 5.20%로 급등함에 따라 차입 비용에 민감한 부동산($XLRE) 섹터가 -3.25% 급락했고, 메타플랫폼($META)과 알파벳($GOOGL)의 약세가 집중된 커뮤니케이션 서비스($XLC) 섹터는 -3.48% 하락해 최악의 성과를 기록했다. 미·중 AI 칩 수출 규제 법안과 AI 수익화 불확실성이 가중된 정보기술($XLK) 섹터도 -2.73% 폭락했다. 경기민감 업종인 산업재($XLI) 섹터는 -2.52%, 유틸리티($XLU) 섹터는 -2.45%, 금융($XLF) 섹터는 -2.10%, 임의소비재($XLY) 섹터는 -1.83% 하락했다. 한편 구글($GOOGL)의 제미나이 AI 모델 코드 탈취 공시와 기업들의 보안 지출 확대 기대감으로 옥타($OKTA), 크라우드스트라이크($CRWD), 팔로알토 네트웍스($PANW) 등 사이버 보안 업종은 차별화된 강세를 나타냈다.\n\n◈ 주목할 만한 개별 기업\n개별 종목군에서는 AI 밸류체인 내 경쟁 심화와 공급망 불안, 정책 수혜 여부에 따라 주가 향방이 크게 갈렸다. AI 반도체 대장주인 엔비디아($NVDA)는 구글($GOOGL)의 2027년 자체 AI 칩(TPU) 생산 확대 소식과 메타플랫폼($META)의 TPU 대규모 임대 보도로 독점력 약화 우려가 부각되고 미·중 수출 통제 법안이 겹치며 주간 -4.92% 하락했다. 메타플랫폼($META) 역시 AI 설비투자 대비 수익성 논란 속에 -4.58% 하락했고, 알파벳($GOOGL)은 제미나이 4 모델 코드 탈취 악재로 -3.98% 밀려났다. 애플($AAPL)은 삼성전자의 모바일 DRAM 30% 가격 인상 요구 수용 보도에 따른 수익성 악화 우려로 -2.41% 하락했으며, 마이크로소프트($MSFT)는 -2.00%, 아마존($AMZN)은 -1.53% 하락했다. 반면 테슬라($TSLA)는 전자식 도어 핸들 안전 조사 확대에도 불구하고 일론 머스크의 앤트로픽($ANT) 분쟁 해결 발표와 옵티머스 3세대 영상 공개에 힘입어 -0.90% 하락에 그쳐 매그니피센트 7 중 가장 선방했다. 반도체 섹터에서는 마이크론($MU)이 트렌드포스의 내년 1분기 DRAM 가격 상승 둔화 및 NAND 하락 전망으로 주간 -4.54% 하락했고, 오라클($ORCL)은 브로드컴($AVGO)을 통해 $15.7B을 조달해 OpenAI 맞춤형 칩을 구매한다는 보도 후 현금흐름 부담으로 하락했다. 스페이스X($SPCX)는 직원들의 앤트로픽($ANT) 모델 무단 활용 논란과 $120.5B 규모 컴퓨팅 계약 불확실성으로 하락했으며, 앤트로픽($ANT) 역시 12월 31일 -5.65% 급락했다. 뉴스 기반 호재 종목으로는 정제 구리 15% 관세 부과 소식에 프리포트 맥모란($FCX)이 하루 만에 +12.53% 급등했고, 옥타($OKTA)는 보안 수요 증가로 주간 +10.74% 상승한 반면, 유가 급등에 직격탄을 맞은 젯블루($JBLU)는 -13.13% 폭락했다.\n\n\n◈ 지수 \n◦ S&P500  -2.22%\n◦ Dow Jones  -2.02%\n◦ Nasdaq  -2.76%\n◦ Russell2000  -2.96%\n \n◈ 섹터 \n◦ 정보기술 ($XLK)  -2.73%\n◦ 커뮤니케이션서비스 ($XLC)  -3.48%\n◦ 임의소비재 ($XLY)  -1.83%\n◦ 에너지 ($XLE)  1.06%\n◦ 금융 ($XLF)  -2.10%\n◦ 산업 ($XLI)  -2.52%\n◦ 소재 ($XLB)  -1.63%\n◦ 헬스케어 ($XLV)  -1.01%\n◦ 필수소비재 ($XLP)  -1.27%\n◦ 유틸리티 ($XLU)  -2.45%\n◦ 부동산 ($XLRE)  -3.25%\n \n◈ 매7 \n◦ $AAPL  -2.41%\n◦ $MSFT  -2.00%\n◦ $GOOG  -3.98%\n◦ $AMZN  -1.53%\n◦ $TSLA  -0.90%\n◦ $META  -4.58%\n◦ $NVDA  -4.92%",
+   "document": null,
+   "links": [],
+   "source": "미국 제약-바이오 주식/약장수",
+   "handle": "yakjangsu",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 9.0,
+   "date_kst": "2027-01-02 07:57"
+  },
+  {
+   "id": 26253,
+   "url": "https://t.me/yakjangsu/26253",
+   "date": "2027-01-02T01:45:38+00:00",
+   "views": "214",
+   "text": "• 리오토, 12월 인도량 감소에도 2026년 연간 실적 소폭 증가 (Li Auto Posts Slight Full-Year Growth Despite December Delivery Dip)\n• 샤오펑, 3개월 연속 월간 최다 인도로 2026년 사상 최대 실적 달성 (XPeng Hits Record Full-Year Deliveries on Third Straight Monthly High)\n• 니오, 4분기 인도량 가이던스 상단 돌파하며 연간 24.1% 성장 (NIO Full-Year Deliveries Climb 24.1% as Q4 Exceeds Guidance Upper End)\n• BYD, 해외 판매 180만 대 첫 돌파에도 6년 만의 최저 성장률 기록 (BYD Posts Weakest Growth in Six Years Despite Record 1.8M Overseas Sales)\n• 지리자동차, 2026년 해외 판매 157% 급증하며 2027년 목표 350만 대 제시 (Geely Auto Sets 3.5M Sales Target for 2027 After 157% Export Surge)\n• 뉴욕주 AI 안전법 발효로 빅테크 72시간 내 사고 보고 의무화 (New York's RAISE Act Enforces 72-Hour Safety Reporting on Major AI Developers)\n• 하킴 제프리스 차기 미 하원의장, 안전 확보 전 첨단 AI 개발 일시 중단 촉구 (Incoming U.S. House Speaker Jeffries Calls for Pause in Advanced AI Development)\n• 바이낸스 월렛, 보안 사고 발생으로 릴레이 프로토콜 연동 서비스 중단 (Binance Wallet Halts Relay Protocol Integration Following Security Incident)\n• 골드만삭스, 미국 구리 15% 관세 부과 최대 수혜주로 프리포트맥모란 선정 (Goldman Sachs Picks Freeport-McMoRan as Top Winner from U.S. 15% Copper Tariff)\n• 짐 비앙코, 1981년 이후 데이터로 본 새해 첫 거래일 증시 변동성 경고 (Jim Bianco Warns of New Year Volatility Based on S&P 500 Data Since 1981)\n• 중국, 미국의 커넥티드 차량 보안법 서명에 맞대응 조치 예고 (China Threatens Retaliation Over U.S. Connected Vehicle Security Act)\n• 미국 대중국 반도체 수출 통제법 발효 임박, 희토류 보복 등 무역 갈등 재점화 우려 (U.S. China Chip Curbs Law Nears Enactment Amid Rare Earth Retaliation Risks)\n• 이란 공습 직전 긴장 고조와 외교 접촉, 중동 원유 수송 차질 현황 (Pre-Strike Iran Tensions, Diplomatic Efforts, and Middle East Oil Flow Disruptions)\n• 미국·이스라엘의 대규모 대이란 합동 공습 재개와 최고지도자 암살 시도, 유가 급등 (U.S.-Israel Major Strikes Against Iran Resume with Khamenei Assassination Attempt and Oil Surge)\n• 이란 공습 직후 민주당의 전쟁 중단 입법 예고와 백악관 반발 (Democrats Poised to Take Congress Vow Legislation to Halt Iran Strikes Amid White House Pushback)\n• 미 정보당국, 쿠바의 중국·러시아 의존 드론 역량 경고 및 2차 공습 대비 정황 (U.S. Intelligence Flags Cuba's China- and Russia-Backed Drone Build-Up Amid Possible Second Strike)\n• 쿠바, 피격 군산복합단지 공개하며 방어용 드론 및 민수품 생산 주장 (Cuba Opens Bombed Granma Complex, Says Drones Were Defensive Alongside Civilian Output)\n• 미 공습 후 쿠바 망명자들 몰수 재산 반환 기대, 인도적 위기는 심화 (U.S. Strikes Revive Cuban Exiles' Property Restitution Hopes Amid Deepening Humanitarian Crisis)\n• 미 법무부, 남부 플로리다 중심 반공·유출자 수사 착수 (DOJ Launches South Florida-Centered Anti-Communist and Leaker Probe Following Cuba Strikes)\n• 트럼프 측근 위원회, 민주당 의회 장악 직전 워싱턴 재편 3대 사업 기습 승인 (Trump-Allied Panel Rushes Approval of Three Washington Redesign Projects Before Democrats Take Congress)\n• 미국 새 의회 개원 앞두고 여성·소수자 정치인 약진과 권력 지형 재편 (Historic Gains by Women and Minorities Reshape U.S. Political Leadership as New Congress Convenes)\n• 뉴섬 캘리포니아 주지사, 사형수 167명 감형 발표했으나 전면 감형은 무산 (California Governor Newsom Commutes 167 Death Sentences, Falling Short of Full Clemency Goal)",
+   "document": null,
+   "links": [
+    "https://t.me/yakjangsu_news/12179",
+    "https://t.me/yakjangsu_news/12180",
+    "https://t.me/yakjangsu_news/12181",
+    "https://t.me/yakjangsu_news/12182",
+    "https://t.me/yakjangsu_news/12183",
+    "https://t.me/yakjangsu_news/12184",
+    "https://t.me/yakjangsu_news/12185",
+    "https://t.me/yakjangsu_news/12186",
+    "https://t.me/yakjangsu_news/12187",
+    "https://t.me/yakjangsu_news/12188",
+    "https://t.me/yakjangsu_news/12189",
+    "https://t.me/yakjangsu_news/12190",
+    "https://t.me/yakjangsu_news/12191",
+    "https://t.me/yakjangsu_news/12192",
+    "https://t.me/yakjangsu_news/12193",
+    "https://t.me/yakjangsu_news/12194",
+    "https://t.me/yakjangsu_news/12195",
+    "https://t.me/yakjangsu_news/12196",
+    "https://t.me/yakjangsu_news/12197",
+    "https://t.me/yakjangsu_news/12198",
+    "https://t.me/yakjangsu_news/12199",
+    "https://t.me/yakjangsu_news/12200"
+   ],
+   "source": "미국 제약-바이오 주식/약장수",
+   "handle": "yakjangsu",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 8.4,
+   "date_kst": "2027-01-02 10:45"
+  },
+  {
+   "id": 9417,
+   "url": "https://t.me/aiinnovationstudio/9417",
+   "date": "2027-01-02T01:41:47+00:00",
+   "views": "89",
+   "text": "아르시 AI, 4260억 파라미터 Neo-Flash-Base 공개… 중간 24개 층을 세 번 반복하는 루프 트랜스포머\n\n1. 아르시 AI가 1월 1일 Neo-Flash-Base와 Neo-Lite-Base를 오픈웨이트로 공개했습니다. Neo-Flash-Base는 전체 4260억 파라미터 가운데 한 번 계산할 때 70억4000만 개가 활성화되고, 루프를 포함하면 131억9000만 개가 동원됩니다. Neo-Lite-Base는 2060억 파라미터에 40억7000만 개 활성, 51만2000 토큰 문맥을 지원합니다.\n\n2. 두 모델 모두 트랜스포머 중간의 24개 층을 세 번 반복해 48층을 96층처럼 쓰는 구조입니다. Neo-Flash-Base는 18조 토큰으로 학습했고, 마지막 7500억 토큰 구간에서 루프를 켰으며, 학습에는 약 19일이 걸렸다고 밝혔습니다.\n\n3. 허깅페이스에는 베이스 모델만 올라와 있고 라이선스는 OpenMDW-1.1입니다. 후학습 버전과 기술 보고서는 곧 공개한다는 설명만 있어 대화용 성능은 아직 확인할 수 없습니다.\n\n출처: https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base\n\n인공지능 정보: https://t.me/aiinnovationstudio\n\n#ArceeAI #NeoFlash #오픈웨이트 #MoE #AI모델",
+   "document": null,
+   "links": [
+    "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+    "https://t.me/aiinnovationstudio",
+    "?q=%23ArceeAI",
+    "?q=%23NeoFlash",
+    "?q=%23%EC%98%A4%ED%94%88%EC%9B%A8%EC%9D%B4%ED%8A%B8",
+    "?q=%23MoE",
+    "?q=%23AI%EB%AA%A8%EB%8D%B8"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 5.71,
+   "date_kst": "2027-01-02 10:41"
+  },
+  {
+   "id": 117651,
+   "url": "https://t.me/companyreport/117651",
+   "date": "2027-01-01T22:00:10+00:00",
+   "views": "118",
+   "text": "미국 주식 요약 2027-01-02\n\n[2026년 마지막 거래일 지정학·금리 우려로 4거래일 연속 하락, 연간 한 자릿수 상승 마감]\n\n1. 지수 동반 하락: 12월 31일(목) 마감 기준 S&P 500은 7,265.61(-0.90%), 다우는 49,520.78(-0.88%), 나스닥은 24,493.17(-0.96%)로 마감했다. 세 지수 모두 4거래일 연속 하락했으며, 1월 1일 신년 휴장으로 이번 주 거래는 이날이 마지막이었다.\n\n2. 주간 및 연간 성적: 주간 기준 S&P 500은 2.22%, 다우는 2.02%, 나스닥은 2.76% 하락했다. 연간으로는 S&P 500 6.14%, 나스닥 5.38%, 다우 3.03% 상승해 2022년 이후 가장 약한 성과를 기록했다.\n\n3. 지정학 및 에너지: 트럼프 대통령의 이란 추가 군사 타격 검토 보도로 유가가 급등했으며, 브렌트유는 7.1% 오른 90.33달러를 기록했다. 이에 따라 국채 금리도 동반 상승했다.\n\n4. 금리 및 연준: 12월 FOMC 의사록이 매파적으로 해석되면서 2027년 추가 금리 인상 우려가 부각됐다. 10년물 국채 금리는 5%를 웃도는 수준까지 올라 주식시장 부담으로 작용했다.\n\n5. 섹터 및 수급: AI 투자 성과에 대한 의구심으로 반도체와 고밸류에이션 성장주가 약세를 보였다. S&P 500 구성종목의 약 88%가 하락 마감했고, 뉴욕증권거래소 하락 종목은 상승 종목의 약 2.5배였다.\n\n[출처] https://stockinfo7.com/info/comment/market/us/list?page=0&search=2027-01-02",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/info/comment/market/us/list?page=0&search=2027-01-02"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "반도체",
+    "AI산업",
+    "전략·시황"
+   ],
+   "score": 4.99,
+   "date_kst": "2027-01-02 07:00"
+  },
+  {
+   "id": 22787,
+   "url": "https://t.me/repeatandrepeat/22787",
+   "date": "2027-01-02T01:15:12+00:00",
+   "views": "542",
+   "text": "미국·이스라엘, 이란 대규모 공습 재개, 이란 보복 공격 개시 , 민주당 전쟁 중단 추진 뉴스 종합 정리\n\n1. 공습 전 주요 움직임\n\n▪️트럼프 대통령, 가디 아이젠코트 이스라엘 총리와 이란 문제 논의.\n\n▪️미국의 대규모 군사작전 재개 검토에 이스라엘 경계 태세 강화.\n\n▪️영국, 이란 주재 외교 인력 일시 철수 및 고위 각료 긴급회의 개최.\n\n▪️트럼프, 카타르 국왕과의 통화에서 이란은 반드시 처벌받아야 한다고 강조한 것으로 알려짐. (Axios 소식통)\n\n▪️트럼프, 국가안보팀 회의 개최 후 대규모 공습 재개.\n\n\n2. 미국·이스라엘 합동 공습\n\n▪️이란 마슈하드 주거지역 피격 및 건물 3채 화재 보도.\n\n▪️이스라엘, 이란 최고지도자 모즈타바 하메네이 암살 시도. 현재 생사 미확인.\n\n▪️미국 고위 당국자, 미·이스라엘 합동 공습 재개 공식 확인. 이란 영공 폐쇄 보도.\n\n▪️트럼프, 미사일·항공기·드론을 동원한 대규모 공격 공식 발표.\n\n▪️이스라엘군, 첫 공격에서 이란 중부·서부의 군 지휘관, 미사일 발사장, 방공 시스템을 집중 타격했다고 발표.\n\n▪️이스라엘이 이란 고위 지도부를 대상으로 공격을 진행했다고 로이터 보도.\n\n▪️이번 군사작전은 이란 여러 도시를 대상으로 수일간 지속될 가능성. (Reuters 소식통)\n\n\n3. 트럼프, 에너지 인프라 초토화 경고\n\n “이란이 어떠한 방식으로든 역내 에너지 시설을 공격한다면 이란의 에너지 시설과 기타 인프라 및 경제 기반을 동시에 완전히 초토화할 것이다.”\n\n▪️이란은 절대로 핵무기를 보유할 수 없다고 재차 강조.\n\n▪️최근 기밀 해제한 이란 관련 정보를 미국 의회와 국제사회가 검토할 것을 촉구.\n\n▪️이란 국영방송 IRIB는 사난다지 석유화학 공장이 공격받았다는 보도를 부인.\n\n\n4. 이란, 보복 공격 개시\n\n▪️이스라엘군, 이란에서 발사된 미사일 포착.\n\n▪️이란 합동군사령부, 미국과 이스라엘의 공격에 맞서 강력하고 결정적인 대응을 개시했다고 발표.\n\n▪️현재까지 이스라엘을 향한 이란의 세 차례 미사일 발사 확인.\n\n\n5. 미국 민주당, 전쟁 중단 추진\n\n▪️차기 하원의장 하킴 제프리스, 다음 주 초 이란 전쟁을 종식시키기 위한 법적 구속력 있는 법안 추진 예고.\n\n▪️척 슈머 상원의원, 루비오 국무장관에게 즉각적인 전쟁 종식 요구.\n\n▪️미국 의회 정보 지도부 8인은 공습 전 사전 통보를 받은 것으로 알려짐.\n\n▪️백악관 스티븐 밀러, 트럼프가 이란의 미국 공직자 암살 시도 관련 정보를 기밀 해제했다고 발표.\n\nhttps://x.com/DrNHJ/status/2139154575965991175?Ow=Hmw8D8ZcFRc45p118ng&s=19",
+   "document": null,
+   "links": [
+    "https://x.com/DrNHJ/status/2139154575965991175?Ow=Hmw8D8ZcFRc45p118ng&s=19"
+   ],
+   "source": "The Truth_투자스터디",
+   "handle": "repeatandrepeat",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 4.28,
+   "date_kst": "2027-01-02 10:15"
+  },
+  {
+   "id": 9416,
+   "url": "https://t.me/aiinnovationstudio/9416",
+   "date": "2027-01-02T01:06:57+00:00",
+   "views": "108",
+   "text": "AI 뉴스 (27/01/02)\n\n■ 아르시 AI, 4260억·2060억 파라미터 규모의 오픈웨이트 모델 Neo-Flash와 Neo-Lite 공개.\n\n■ 차이나텔레콤, 100만 토큰 컨텍스트를 지원하는 Xing4.1-Flash 모델 공개.\n\n■ 앤스로픽, 클로드 대화 및 프로젝트 제목이 외부 보안업체에 잘못 전달된 사실 공개.\n\n■ 구글, Gemini 3.8 Flash API 프로모션 종료 및 유료 사용 단가 2배 인상.\n\n■ 마이크로소프트, Copilot 크레딧 패키지 가격 200달러에서 250달러로 인상.\n\n■ 미국 차기 하원의장, 안전성 확보를 위한 고성능 AI 모델 개발 일시 중단 촉구.\n\n■ 미국 뉴욕주와 일리노이주, 새로운 AI 안전 규제 시행.\n\n■ 중국, AI 통제 및 개발사 안전관리 책임을 강화하는 포괄적 AI 법률 초안 공개.\n\n■ 중국, 미국의 첨단 AI 반도체 수출 규제 강화에 대응 조치 예고.\n\n■ 미국, 2027년 신규 AI 데이터센터 40GW 구축 계획에 자금 조달 우려 확대.\n\n\n🤖 인공지능 정보:\nhttps://t.me/aiinnovationstudio\n\n\n\n#인공지능정보 #인공지능뉴스 #AI뉴스 #AI정보",
+   "document": null,
+   "links": [
+    "https://t.me/aiinnovationstudio",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%A0%95%EB%B3%B4",
+    "?q=%23%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EB%89%B4%EC%8A%A4",
+    "?q=%23AI%EB%89%B4%EC%8A%A4",
+    "?q=%23AI%EC%A0%95%EB%B3%B4"
+   ],
+   "source": "AI_Innovation_Studio",
+   "handle": "aiinnovationstudio",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "AI산업"
+   ],
+   "score": 4.27,
+   "date_kst": "2027-01-02 10:06"
+  },
+  {
+   "id": 24980,
+   "url": "https://t.me/bbong_tta/24980",
+   "date": "2027-01-02T02:46:02+00:00",
+   "views": "187",
+   "text": ">>트럼프, 이란 최고지도자 및 혁명수비대 수장 사망 여부 아직 확인 불가\n\n•트럼프 대통령은 현지시간 1월 1일 밤, 이란 최고지도자와 이란 이슬람혁명수비대 수장이 참석한 것으로 추정되는 회의를 미군이 공습했다고 밝혔음. 두 사람 모두 사망했을 가능성에 대해 50%, 최대 70%라고 주장했으며, 24~48시간 내에 결과를 확인할 수 있을 것으로 예상한다고 밝혔음\n\n>当地时间1月1日晚，美国总统特朗普称，美军袭击了一场据信有伊朗最高领袖和伊朗伊斯兰革命卫队负责人参加的会议。特朗普声称，两人均已死亡的可能性为50%，甚至可能达到70%。特朗普称，预计将在24至48小时内获知结果。（央视新闻）",
+   "document": null,
+   "links": [],
+   "source": "돼지바",
+   "handle": "bbong_tta",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 3.0,
+   "date_kst": "2027-01-02 11:46"
+  },
+  {
+   "id": 97826,
+   "url": "https://t.me/jump0000/97826",
+   "date": "2027-01-02T01:37:57+00:00",
+   "views": "251",
+   "text": "〈마운자로 1.2조원 시대, 식품회사는 무엇을 팔아야 할까?〉\n\n지난해 1~3분기 마운자로의 국내 누적 유통액이 1조2천억원에 달했다고 합니다 허허 ㅋㅋㅋ\n\n올해는 마운자로와 위고비에 이어 한미약품까지 가세하면서 국내 비만치료제 시장의 경쟁이 본격화될 전망인데요.\n\n저는 제약산업 못지않게 식품산업에 미칠 영향이 궁금합니다!\n\n며칠 전 말씀드렸던 김밥 반 줄, 소용량 간편식, 고단백 음료, 프로피 등이 하나의 흐름으로 연결되기 때문입니다.\n\n지금까지 식품회사의 고민이 어떻게 하면 더 많이 먹게 할까였다면, 앞으로는 적게 먹는 소비자에게 무엇을 팔 것인가가 중요해질 수도 있겠습니다.\n\n양과 가격에서 영양밀도와 맛으로,,,\n\n2027년에는 비만치료제 시장과 식품기업들의 상품 개발 전략을 함께 지켜보면 재미있겠습니다.\n\nhttps://www.yna.co.kr/view/AKR20261225028300017",
+   "document": null,
+   "links": [
+    "https://www.yna.co.kr/view/AKR20261225028300017"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "바이오",
+    "전략·시황"
+   ],
+   "score": 2.73,
+   "date_kst": "2027-01-02 10:37"
+  },
+  {
+   "id": 97829,
+   "url": "https://t.me/jump0000/97829",
+   "date": "2027-01-02T01:41:48+00:00",
+   "views": "282",
+   "text": "중국에서 DDR4 RAM 가격이 급락하고 있으며, 일부 중고 모듈은 이전보다 70% 이상 저렴해졌다.\n\n선전에서는 10월에 약 800위안이던 중고 삼성 16GB DDR4 모듈이 현재 200위안 조금 넘는 가격에 판매되고 있다.\n\n그 밖의 가격 하락 내역은 다음과 같다.\n\n> 중고 DDR4 RAM: 30–40% 하락.\n> 새 Kingston 16GB DDR4: 단 2주 만에 30% 하락.\n> 중고 16GB DDR4: 보통 500–600위안 수준.\n> 16GB DDR5: 1,000위안 조금 넘는 수준.",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 2.6,
+   "date_kst": "2027-01-02 10:41"
+  },
+  {
+   "id": 26254,
+   "url": "https://t.me/yakjangsu/26254",
+   "date": "2027-01-02T01:45:39+00:00",
+   "views": "219",
+   "text": "• 민주당, 제프리스 의장 보호 및 예측시장 참여 금지 담은 69쪽 규칙안 추진 (House Democrats Push 69-Page Rules Package to Shield Jeffries and Ban Prediction Market Trading)\n• 역대급 엘니뇨, 2027년 해운·식량 물가 자극하고 업종 희비 가른다 (Record El Niño Set to Drive 2027 Shipping, Food Costs, and Sector Divergence)\n• 엘니뇨가 부른 캘리포니아 겨울 폭풍, 토네이도·정전 속 로즈 퍼레이드 사상 첫 연기 (El Niño-Fueled California Storm Triggers Tornadoes, Outages, and Historic Rose Parade Delay)\n• 맨해튼 이스트빌리지서 박스 트럭 폭발… 8명 부상, 가스통 사고 추정 (Manhattan East Village Box Truck Explosion Injures 8 in Apparent Propane Accident)",
+   "document": null,
+   "links": [
+    "https://t.me/yakjangsu_news/12201",
+    "https://t.me/yakjangsu_news/12202",
+    "https://t.me/yakjangsu_news/12203",
+    "https://t.me/yakjangsu_news/12204"
+   ],
+   "source": "미국 제약-바이오 주식/약장수",
+   "handle": "yakjangsu",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 2.33,
+   "date_kst": "2027-01-02 10:45"
+  },
+  {
+   "id": 30551,
+   "url": "https://t.me/slowstockT/30551",
+   "date": "2027-01-01T23:56:59+00:00",
+   "views": "217",
+   "text": "#메르 님\n2026년 마지막날 미국 국채가 발작한 이유\n\n한줄 코멘트. 연초에는 미국채 2년물 금리를 지켜볼 생각임. 2년물 금리가 4.83% 아래로 내려온다면 연말 일시적 발작이 진정되었다고 볼 수 있음. 트럼프가 이란을 공격하지 않겠다고 하고, 국제유가도 제자리로 돌아왔는데 미국채 2년물 금리가 5%를 넘어가서 자리를 잡는 경우가 문제임. 불꽃은 사라졌지만, 유증기가 여전히 가득 차 있다는 이야기가 되는 것임.\n\nhttps://m.blog.naver.com/ranto28/224540073969",
+   "document": null,
+   "links": [
+    "?q=%23%EB%A9%94%EB%A5%B4",
+    "https://m.blog.naver.com/ranto28/224540073969"
+   ],
+   "source": "주식과 부동산",
+   "handle": "slowstockT",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 2.3,
+   "date_kst": "2027-01-02 08:56"
+  },
+  {
+   "id": 96207,
+   "url": "https://t.me/Ten_level/96207",
+   "date": "2027-01-01T23:04:59+00:00",
+   "views": "978",
+   "text": "🚨 [속보] 미국과 이스라엘, 이란 대규모 공습 개시\n\n미국 악시오스는 양국 정부 관계자를 인용해 미국과 이스라엘이 이란 내 다수의 목표물에 대한 대규모 공습을 단행했다고 보도했습니다.\n\n수개월간의 경제적 압박과 외교적 노력이 종전에 이르지 못하면서 대규모 군사작전이 재개됐습니다.\n\n🇺🇸 트럼프, 12월 31일 저녁 군사작전 재개 결정\n미국 정부 관계자에 따르면 트럼프 대통령은 지난해 12월 31일 저녁 전투 재개를 결정했습니다.\n\n🇮🇷 이란, 전례 없는 보복 경고\n이란 최고국가안보회의 모흐센 레자이 사무총장은 공습에 앞서 추가 공격이 있을 경우 지금까지 경험하지 못한 수준의 군사적 대응과 전례 없는 글로벌 경제위기를 경고했습니다.\n\n🔎 체크포인트\n이란의 보복 수위와 호르무즈 해협의 통항 상황, 국제유가 움직임이 핵심 변수로 떠올랐습니다.\n\n텔레그램 공개 채널: @defence_24\n\nhttps://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+   "document": null,
+   "links": [
+    "https://t.me/defence_24",
+    "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 2.26,
+   "date_kst": "2027-01-02 08:04"
+  },
+  {
+   "id": 30549,
+   "url": "https://t.me/slowstockT/30549",
+   "date": "2027-01-01T23:53:28+00:00",
+   "views": "200",
+   "text": "* 트럼프 \"현대전 사상 유례 찾기 힘든 규모로 이란 타격\" \n\n- 도널드 트럼프 미국 대통령이 1일(현지시간) 대이란 군사공격 재개를 공식 확인했다. 트럼프 대통령은 이날 소셜미디어 트루스소셜에 올린 성명에서 \"오늘 저녁 미국은 현대 군사 역사상 유례를 찾기 힘든 규모의 미사일•공중•드론 공격으로 이란을 타격했다\"고 밝혔다. 또 \"이란이 어떤 방식으로든 역내 에너지 시설을 공격한다면 그들의 에너지 시설과 기타 기반 시설 및 경제 부문이 동시에 초토화될 것\"이라고 경고했다.\n\n트럼프 대통령은 이란 이슬람혁명수비대(IRGC)를 \"전 세계 이슬람 테러의 근원\"이라고 비난하고 반드시 제거해야 할 \"암 덩어리\"라고 규정했다.\n\n트럼프 대통령은 이란에 외교적 해결의 기회를 여러 차례 줬으나 이란 지도부가 이를 허비하고 많은 약속을 어겼다면서 이란은 절대 핵무기를 보유해선 안 된다고 강조했다.\n\nhttps://www.yna.co.kr/view/AKR20270102018400071?input=1195m",
+   "document": null,
+   "links": [
+    "https://www.yna.co.kr/view/AKR20270102018400071?input=1195m"
+   ],
+   "source": "주식과 부동산",
+   "handle": "slowstockT",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 2.26,
+   "date_kst": "2027-01-02 08:53"
+  },
+  {
+   "id": 12479,
+   "url": "https://t.me/pharmbiohana/12479",
+   "date": "2027-01-02T01:25:00+00:00",
+   "views": "1.52K",
+   "text": "📝. 미 하원의원, 트럼프 대통령 탄핵소추안 발의 예고\nDisclaimer: 면책고지, 모든 메세지는 벡터 기반 분산 표상형으로 작성 등의 사유로 착오가 발생할 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨. (증권사 채널 등 100개 추가하기)\n\nUS REPRESENTATIVE KHANNAI’M WORKING WITH REPRESENTATIVE ANGELA GONZALES-TORRES O WILL INTRODUCE ARTICLES OF IMPEACHMENT AGAINST TRUMP ON JAN 3\n\n코멘트:\n탄핵소추는 정치적 상징성에도 불구하고 상원 통과 가능성이 낮아 실질적 파급력은 제한적이다. 다만 2026년 중간선거를 앞두고 여야 대립이 격화되며 행정부의 정책 추진 동력이 약화될 수 있다.\n\n#미국정치 #탄핵소추 #트럼프 #하원 #중간선거\n\nGemini 기반 추가 조사🔍\n\n(Insight: @hyperspect | Source: @marketfeed)",
+   "document": null,
+   "links": [
+    "https://t.me/addlist/f_sOeST6QOYxYjQ1",
+    "?q=%23%EB%AF%B8%EA%B5%AD%EC%A0%95%EC%B9%98",
+    "?q=%23%ED%83%84%ED%95%B5%EC%86%8C%EC%B6%94",
+    "?q=%23%ED%8A%B8%EB%9F%BC%ED%94%84",
+    "?q=%23%ED%95%98%EC%9B%90",
+    "?q=%23%EC%A4%91%EA%B0%84%EC%84%A0%EA%B1%B0",
+    "https://www.google.com/search?q=%20%22%EB%AF%B8%20%ED%95%98%EC%9B%90%EC%9D%98%EC%9B%90%2C%20%ED%8A%B8%EB%9F%BC%ED%94%84%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%ED%83%84%ED%95%B5%EC%86%8C%EC%B6%94%EC%95%88%20%EB%B0%9C%EC%9D%98%20%EC%98%88%EA%B3%A0%22%20%0A%0A%0ASearch%20and%20retrieve%20the%20latest%20news%20about%20within%20the%20last%203%20days%20from%20today%20%282027-01-02%2C%20GMT%2B9%29.%F0%9F%9A%A8%20Data%20Filtering%20Criteria%3A-%20Source%3A%20ONLY%20use%20mainstream%20global%20financial%20media%20%28e.g.%2C%20Bloomberg%2C%20Reuters%2C%20WSJ%2C%20CNBC%2C%20FT%29%20or%20official%20government%20press%20releases%20and%20websites.-%20Exclusion%3A%20Completely%20exclude%20AI-generated%20spam%20sites%2C%20automated%20crawlers%2C%20personal%20finance%20blogs%2C%20and%20low-credibility%20scrapers.%20Do%20not%20use%20them%20as%20sources.%F0%9F%9A%A8%20Output%20Format%20%26%20Language%20Requirements%3A%201.%20References%20First%3A%20You%20MUST%20list%20all%20the%20found%20articles%20%28including%20Title%2C%20Source%2C%20and%20Date%29%20at%20the%20VERY%20TOP%20of%20your%20response%20before%20presenting%20the%20rest%20of%20the%20search%20results.%202.%20Language%3A%20ALL%20of%20your%20response%2C%20including%20the%20article%20list%20and%20details%2C%20MUST%20be%20written%20entirely%20in%20Korean%20%28%ED%95%9C%EA%B5%AD%EC%96%B4%29.%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20&amp;udm=50",
+    "https://t.me/hyperspect",
+    "https://t.me/marketfeed/1103593"
+   ],
+   "source": "제약/바이오/미용 원리버",
+   "handle": "pharmbiohana",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 2.23,
+   "date_kst": "2027-01-02 10:25",
+   "also_in": [
+    "https://t.me/free_life59/54986"
+   ]
+  },
+  {
+   "id": 97828,
+   "url": "https://t.me/jump0000/97828",
+   "date": "2027-01-02T01:41:25+00:00",
+   "views": "257",
+   "text": "» 되돌리기 힘들어지니 끝을 보려는 듯한 스탠스\n\n트럼프, 새해 첫날 이란 대규모 공격…최고지도자 참수 시도\n- 쿠바 공습 나흘만…이란 위협 부각하며 \"현대전서 보기 힘든 규모로 공격\"\n- 최고지도자 암살 시도로 대이란 압박 최고조로…이란군도 반격 나서\n- 트럼프 패권적 군사 공세로 정초부터 중동 긴장 격화·세계정세 파장\n\n수도 테헤란을 비롯해 주요 도시를 동시에 표적으로 삼았으며 최고지도자에 대한 참수작전도 시도했다. 나흘 전 쿠바를 공습한 트럼프 대통령이 정초부터 중동으로 패권적 군사 공세를 확대하며 전 세계적으로 긴장을 급격히 끌어올리는 모양새다.\n\n모즈타바 하메네이 최고지도자를 겨냥한 공격이 성공했는지는 불분명하지만 최고지도자 참수 작전까지 동원한 대대적 공격을 통해 이란 정권에 대한 압박을 최고조로 끌어올리려 한 것으로 관측된다.\n\n\nhttps://n.news.naver.com/article/001/0016532066?sid=104",
+   "document": null,
+   "links": [
+    "https://n.news.naver.com/article/001/0016532066?sid=104"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 2.19,
+   "date_kst": "2027-01-02 10:41"
+  },
+  {
+   "id": 97832,
+   "url": "https://t.me/jump0000/97832",
+   "date": "2027-01-02T02:24:24+00:00",
+   "views": "215",
+   "text": "미국-이스라엘 공습으로 이란 전 핵 협상가 사망\n\n=======================\n\nIRAN’S FORMER NUCLEAR NEGOTIATOR REPORTEDLY KILLED IN US-ISRAELI STRIKE\n\nIranian state broadcaster Press TV reports that Saeed Jalili and his family were killed in a joint US-Israeli attack.\n\nJalili served as a senior adviser to Iran’s Supreme Leader and was a former nuclear negotiator\n\nhttps://x.com/DeItaone/status/2139180931986358298?s=20",
+   "document": null,
+   "links": [
+    "https://x.com/DeItaone/status/2139180931986358298?s=20"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.99,
+   "date_kst": "2027-01-02 11:24"
+  },
+  {
+   "id": 30550,
+   "url": "https://t.me/slowstockT/30550",
+   "date": "2027-01-01T23:53:28+00:00",
+   "views": "205",
+   "text": "* [속보] 민주당 원내대표, “이란 전쟁 종식 위한 ‘구속력 있는 법안’ 낼 것” \n\n- 미국 민주당 원내대표 하킴 제프리스 의원은 소셜 미디어 게시물을 통해 “이란에서 벌어지고 있는 무모하고 비용이 많이 드는 전쟁을 끝내기 위한 구속력 있는 법안을 민주당이 발의할 것”이라고 밝혔다. \n\nhttps://www.blockmedia.co.kr/archives/1186073?utm_source=telegram&utm_medium=social",
+   "document": null,
+   "links": [
+    "https://www.blockmedia.co.kr/archives/1186073?utm_source=telegram&utm_medium=social"
+   ],
+   "source": "주식과 부동산",
+   "handle": "slowstockT",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.61,
+   "date_kst": "2027-01-02 08:53"
+  },
+  {
+   "id": 26252,
+   "url": "https://t.me/yakjangsu/26252",
+   "date": "2027-01-02T00:11:07+00:00",
+   "views": "248",
+   "text": "주간 주요 실적 발표 일정\n$PENG $APLD $EPAC $MSM $STZ $RPM $ANGO $FC $AYI $AZZ $CAG $JEF $SNX $WS $RELL $RGP $SAR $SMPL $TLRY $UNF $KRUS $LNN $LW $GBX $HELE $CMC $APOG $VRSA $AIR\n================\nhttps://t.me/yakjangsu \nhttps://t.me/yakjangsu_news",
+   "document": null,
+   "links": [
+    "https://t.me/yakjangsu",
+    "https://t.me/yakjangsu_news"
+   ],
+   "source": "미국 제약-바이오 주식/약장수",
+   "handle": "yakjangsu",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.59,
+   "date_kst": "2027-01-02 09:11"
+  },
+  {
+   "id": 22788,
+   "url": "https://t.me/repeatandrepeat/22788",
+   "date": "2027-01-02T02:06:29+00:00",
+   "views": "345",
+   "text": "민주당 의회 장악 전 마지막 공격 감행한 것으로 보입니다. 민주당은 개원 직후 전쟁권한 결의안을 통과시킬 예정이고, 추가 국방 예산에 대해 전쟁 제한을 조건으로 걸고 있습니다. 물론 예산 승인은 3월이라 그전까지는 지금같은 전쟁이 가능하긴 합니다만 그래도 끝이 보이는 공습입니다.\n\n걱정이 있다면 이제 의회와 트럼프의 갈등이 더욱 격화될 것이라는 점입니다.",
+   "document": null,
+   "links": [],
+   "source": "The Truth_투자스터디",
+   "handle": "repeatandrepeat",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.5,
+   "date_kst": "2027-01-02 11:06"
+  },
+  {
+   "id": 97830,
+   "url": "https://t.me/jump0000/97830",
+   "date": "2027-01-02T01:42:37+00:00",
+   "views": "315",
+   "text": "트럼프, 새해 첫날 이란 공습 재개…\"역사상 유례없는 대규모 타격\"\n민주당 새 의회 출범 이틀 앞두고 ‘승부수’?\n\n진짜 욕나오는 군요!\n\n유가 레벨에 따라서 금리도 따라 움직일 수밖에 없는 상황이라는 점을 감안하면, 새해 첫날부터 만만치 않겠네요; \n\nhttps://naver.me/5kPnaQML",
+   "document": null,
+   "links": [
+    "https://naver.me/5kPnaQML"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "전략·시황"
+   ],
+   "score": 1.42,
+   "date_kst": "2027-01-02 10:42"
+  },
+  {
+   "id": 6710,
+   "url": "https://t.me/koreajjirasi/6710",
+   "date": "2027-01-02T02:04:37+00:00",
+   "views": "256",
+   "text": "받으라슈)\n\nhttps://www.chosun.com/international/international_general/2027/01/02/ZL4KY2L5RRENTLCBLGTPJZVXAU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "document": null,
+   "links": [
+    "https://www.chosun.com/international/international_general/2027/01/02/ZL4KY2L5RRENTLCBLGTPJZVXAU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.41,
+   "date_kst": "2027-01-02 11:04"
+  },
+  {
+   "id": 97825,
+   "url": "https://t.me/jump0000/97825",
+   "date": "2027-01-02T01:37:45+00:00",
+   "views": "248",
+   "text": "🟦 시황맨\n\n🖼 미국, 이란 공격 이 후 금융 시장 변화. 시황맨 \n\nS&P500 7,265 → 7,180\nSK하이닉스ADR 115.1 → 113.5\n유가 (WTI) 80.6 → 86.9\n\n(하이퍼리퀴드 기준)\n\n[출처] https://t.me/shmstory",
+   "document": null,
+   "links": [
+    "https://t.me/shmstory"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [
+    "반도체",
+    "전략·시황"
+   ],
+   "score": 1.36,
+   "date_kst": "2027-01-02 10:37"
+  },
+  {
+   "id": 54985,
+   "url": "https://t.me/free_life59/54985",
+   "date": "2027-01-01T23:22:14+00:00",
+   "views": "861",
+   "text": "💡💡💡\n뉴욕포스트에 따르면 트럼프 대통령이 이란에 대한 추가 공습을 명령하면서 10개월간 이어진 전쟁이 더욱 격화.\n\n미국은 금요일 늦은 시간 이란을 상대로 새로운 대규모 공습을 개시.",
+   "document": null,
+   "links": [],
+   "source": "프리라이프",
+   "handle": "free_life59",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.26,
+   "date_kst": "2027-01-02 08:22"
+  },
+  {
+   "id": 19269,
+   "url": "https://t.me/cpshelter/19269",
+   "date": "2027-01-02T00:49:26+00:00",
+   "views": "346",
+   "text": "이란의 지원을 받는 민병대가 오늘 아침 바그다드에 있는 미국 대사관을 공격한 것으로 보고됨.\n\n그린 존(Green Zone)에서 연기가 피어오르는 것이 목격됨.",
+   "document": null,
+   "links": [],
+   "source": "반붐온? 방붐온?",
+   "handle": "cpshelter",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.22,
+   "date_kst": "2027-01-02 09:49"
+  },
+  {
+   "id": 6709,
+   "url": "https://t.me/koreajjirasi/6709",
+   "date": "2027-01-02T02:03:43+00:00",
+   "views": "259",
+   "text": "받으라슈)\n\n이새끼 알면서도 무시하는거였음\n\nhttps://youtube.com/shorts/YY_suPe5xUc?si=M7huv0VjJOVLO2qX",
+   "document": null,
+   "links": [
+    "https://youtube.com/shorts/YY_suPe5xUc?si=M7huv0VjJOVLO2qX"
+   ],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": 1.21,
+   "date_kst": "2027-01-02 11:03"
+  },
+  {
+   "id": 366122,
+   "url": "https://t.me/hankyung_fin/366122",
+   "date": "2027-01-02T01:05:22+00:00",
+   "views": "216",
+   "text": "여의도 5배 우주 데이터센터…8.8만개로 쪼갠 이유 [손주형의 무주에서 우주로]\nhttps://www.hankyung.com/article/202701015419i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202701015419i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 0.83,
+   "date_kst": "2027-01-02 10:05"
+  },
+  {
+   "id": 366119,
+   "url": "https://t.me/hankyung_fin/366119",
+   "date": "2027-01-01T22:01:22+00:00",
+   "views": "430",
+   "text": "美 부통령까지 투자했는데…AI 주식 열풍에 대한 경고 [황정수의 월가 오디세이]\nhttps://www.hankyung.com/article/202701025449i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202701025449i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "AI산업"
+   ],
+   "score": 0.23,
+   "date_kst": "2027-01-02 07:01"
+  },
+  {
+   "id": 366120,
+   "url": "https://t.me/hankyung_fin/366120",
+   "date": "2027-01-01T22:01:25+00:00",
+   "views": "429",
+   "text": "“인류가 지능을 남길 리 없다”…반도체 고점론에 반기 든 사장님 [이광식의 칩코노미]\nhttps://www.hankyung.com/article/202701015354i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202701015354i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "반도체"
+   ],
+   "score": 0.23,
+   "date_kst": "2027-01-02 07:01"
+  },
+  {
+   "id": 366123,
+   "url": "https://t.me/hankyung_fin/366123",
+   "date": "2027-01-02T02:44:23+00:00",
+   "views": "39",
+   "text": "복권 팔아 미래 유니콘 키운다…中의 달라진 인재 투자법 [차이나 워치]\nhttps://www.hankyung.com/article/202701025852i",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/202701025852i"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.21,
+   "date_kst": "2027-01-02 11:44"
+  },
+  {
+   "id": 117653,
+   "url": "https://t.me/companyreport/117653",
+   "date": "2027-01-01T23:00:01+00:00",
+   "views": "128",
+   "text": "[속보] 2027-01-02 속보 뉴스 정리(전일부터 오전 8시까지)\n\nhttps://stockinfo7.com/article/speed/2081",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/article/speed/2081"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.2,
+   "date_kst": "2027-01-02 08:00"
+  },
+  {
+   "id": 117654,
+   "url": "https://t.me/companyreport/117654",
+   "date": "2027-01-01T23:00:09+00:00",
+   "views": "128",
+   "text": "[단독] 2027-01-02 단독 뉴스 정리(전일부터 오전 8시까지)\n\nhttps://stockinfo7.com/article/only/2054",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/article/only/2054"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": 0.2,
+   "date_kst": "2027-01-02 08:00"
+  },
+  {
+   "id": 366121,
+   "url": "https://t.me/hankyung_fin/366121",
+   "date": "2027-01-02T00:36:22+00:00",
+   "views": "300",
+   "text": "\"다시 긴장의 끈 조일 때\"…SK하이닉스 곽노정의 새해 주문\nhttps://www.hankyung.com/article/2027010256967",
+   "document": null,
+   "links": [
+    "https://www.hankyung.com/article/2027010256967"
+   ],
+   "source": "한국경제",
+   "handle": "hankyung_fin",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [
+    "반도체"
+   ],
+   "score": 0.2,
+   "date_kst": "2027-01-02 09:36"
+  },
+  {
+   "id": 117652,
+   "url": "https://t.me/companyreport/117652",
+   "date": "2027-01-01T22:10:03+00:00",
+   "views": "122",
+   "text": "[주식뉴스!] 2027-01-02 오전 리포트\nhttps://stockinfo7.com/etc/report/today/view/5275",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/etc/report/today/view/5275"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -0.31,
+   "date_kst": "2027-01-02 07:10"
+  },
+  {
+   "id": 19265,
+   "url": "https://t.me/cpshelter/19265",
+   "date": "2027-01-01T23:04:40+00:00",
+   "views": "410",
+   "text": "Axios 기자, 이란 마슈하드 공격은 이스라엘이 이란 고위 지도자를 암살하려 시도한 것이라고 X(구 트위터)를 통해 밝힘",
+   "document": null,
+   "links": [],
+   "source": "반붐온? 방붐온?",
+   "handle": "cpshelter",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.83,
+   "date_kst": "2027-01-02 08:04"
+  },
+  {
+   "id": 97827,
+   "url": "https://t.me/jump0000/97827",
+   "date": "2027-01-02T01:38:15+00:00",
+   "views": "232",
+   "text": "https://n.news.naver.com/article/021/0002843979?sid=104",
+   "document": null,
+   "links": [
+    "https://n.news.naver.com/article/021/0002843979?sid=104"
+   ],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.86,
+   "date_kst": "2027-01-02 10:38"
+  },
+  {
+   "id": 6713,
+   "url": "https://t.me/koreajjirasi/6713",
+   "date": "2027-01-02T02:09:23+00:00",
+   "views": "293",
+   "text": "받으라슈)\n\n2027년 올해의 퓰리쳐상 확정\n\n정보)허겁지겁 티비 자막 자르고 다시올린 찢재명ㅋㅋ",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.86,
+   "date_kst": "2027-01-02 11:09"
+  },
+  {
+   "id": 19270,
+   "url": "https://t.me/cpshelter/19270",
+   "date": "2027-01-02T02:50:28+00:00",
+   "views": "53",
+   "text": "⚡️⚡️⚡️ 이란 국영매체 이스라엘 미국 폭격으로 “최고지도자 모즈타바 하메네이 부상, 부인 사망”",
+   "document": null,
+   "links": [],
+   "source": "반붐온? 방붐온?",
+   "handle": "cpshelter",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.86,
+   "date_kst": "2027-01-02 11:50"
+  },
+  {
+   "id": 24981,
+   "url": "https://t.me/bbong_tta/24981",
+   "date": "2027-01-02T02:47:11+00:00",
+   "views": "177",
+   "text": "2027 새해 돈 많이 벌자고 어제 신나게 인사 돌리고 하루만에 날벼락 쳐맞네 ㅅㅂ",
+   "document": null,
+   "links": [],
+   "source": "돼지바",
+   "handle": "bbong_tta",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.89,
+   "date_kst": "2027-01-02 11:47"
+  },
+  {
+   "id": 19263,
+   "url": "https://t.me/cpshelter/19263",
+   "date": "2027-01-01T23:04:40+00:00",
+   "views": "405",
+   "text": "이란 국영 TV, 이란 수도 테헤란에서 폭발음 들렸다고 보도 — RTRS",
+   "document": null,
+   "links": [],
+   "source": "반붐온? 방붐온?",
+   "handle": "cpshelter",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.9,
+   "date_kst": "2027-01-02 08:04"
+  },
+  {
+   "id": 96208,
+   "url": "https://t.me/Ten_level/96208",
+   "date": "2027-01-02T01:50:28+00:00",
+   "views": "531",
+   "text": "https://v.daum.net/v/20270102104854873",
+   "document": null,
+   "links": [
+    "https://v.daum.net/v/20270102104854873"
+   ],
+   "source": "텐렙",
+   "handle": "Ten_level",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.91,
+   "date_kst": "2027-01-02 10:50"
+  },
+  {
+   "id": 6711,
+   "url": "https://t.me/koreajjirasi/6711",
+   "date": "2027-01-02T02:06:21+00:00",
+   "views": "253",
+   "text": "받으라슈)\n\n정보)허겁지겁 티비 자막 자르고 다시올린 찢재명ㅋㅋ",
+   "document": null,
+   "links": [],
+   "source": "지옥에서 돌아온 받/돌았슈",
+   "handle": "koreajjirasi",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.91,
+   "date_kst": "2027-01-02 11:06"
+  },
+  {
+   "id": 19266,
+   "url": "https://t.me/cpshelter/19266",
+   "date": "2027-01-01T23:04:40+00:00",
+   "views": "423",
+   "text": "미국과 이스라엘, 이란을 상대로 대규모 공습 개시: Axios",
+   "document": null,
+   "links": [],
+   "source": "반붐온? 방붐온?",
+   "handle": "cpshelter",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.92,
+   "date_kst": "2027-01-02 08:04"
+  },
+  {
+   "id": 19264,
+   "url": "https://t.me/cpshelter/19264",
+   "date": "2027-01-01T23:04:40+00:00",
+   "views": "429",
+   "text": "이란 국영 매체, 테헤란에서 여러 차례 폭발 발생 보도",
+   "document": null,
+   "links": [],
+   "source": "반붐온? 방붐온?",
+   "handle": "cpshelter",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.93,
+   "date_kst": "2027-01-02 08:04"
+  },
+  {
+   "id": 19268,
+   "url": "https://t.me/cpshelter/19268",
+   "date": "2027-01-02T00:49:15+00:00",
+   "views": "349",
+   "text": "이란, 이스라엘에 또 다른 공격 물결 개시: IRIB",
+   "document": null,
+   "links": [],
+   "source": "반붐온? 방붐온?",
+   "handle": "cpshelter",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.93,
+   "date_kst": "2027-01-02 09:49"
+  },
+  {
+   "id": 19267,
+   "url": "https://t.me/cpshelter/19267",
+   "date": "2027-01-01T23:04:40+00:00",
+   "views": "433",
+   "text": "이스라엘 전역에 사이렌 울림: Bloomberg",
+   "document": null,
+   "links": [],
+   "source": "반붐온? 방붐온?",
+   "handle": "cpshelter",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.94,
+   "date_kst": "2027-01-02 08:04"
+  },
+  {
+   "id": 14970,
+   "url": "https://t.me/kimcharger/14970",
+   "date": "2027-01-02T02:12:55+00:00",
+   "views": "1.52K",
+   "text": "https://naver.me/GRDHGB7Q",
+   "document": null,
+   "links": [
+    "https://naver.me/GRDHGB7Q"
+   ],
+   "source": "김찰저의 관심과 생각 저장소",
+   "handle": "kimcharger",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.94,
+   "date_kst": "2027-01-02 11:12"
+  },
+  {
+   "id": 97831,
+   "url": "https://t.me/jump0000/97831",
+   "date": "2027-01-02T02:23:20+00:00",
+   "views": "183",
+   "text": "삼전-닉스 해외 실시간 추정가 📉",
+   "document": null,
+   "links": [],
+   "source": "점프",
+   "handle": "jump0000",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.96,
+   "date_kst": "2027-01-02 11:23"
+  },
+  {
+   "id": 6650,
+   "url": "https://t.me/ym_research/6650",
+   "date": "2027-01-02T02:43:18+00:00",
+   "views": "1.02K",
+   "text": "믿거나 말거나지만",
+   "document": null,
+   "links": [],
+   "source": "YM리서치",
+   "handle": "ym_research",
+   "kind": "telegram",
+   "tier": "individual",
+   "topics": [],
+   "score": -0.98,
+   "date_kst": "2027-01-02 11:43"
+  },
+  {
+   "id": 117650,
+   "url": "https://t.me/companyreport/117650",
+   "date": "2027-01-01T22:00:00+00:00",
+   "views": "96",
+   "text": "오늘의 주요 주식 일정\n https://stockinfo7.com/stock/event/list",
+   "document": null,
+   "links": [
+    "https://stockinfo7.com/stock/event/list"
+   ],
+   "source": "[주식] 증권사 리포트",
+   "handle": "companyreport",
+   "kind": "telegram",
+   "tier": "aggregator",
+   "topics": [],
+   "score": -1.87,
+   "date_kst": "2027-01-02 07:00"
+  }
+ ]
+}
